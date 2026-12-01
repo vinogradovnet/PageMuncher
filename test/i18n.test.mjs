@@ -90,3 +90,57 @@ test('every supported UI locale exists and has exactly the English key structure
   assert.deepEqual(mismatched, []);
   assert.deepEqual(emptyValues, []);
 });
+
+test('every supported UI language has a localized README with valid links and table', () => {
+  const readmeMap = {
+    en: 'README.md',
+    ru: 'docs/README.ru.md',
+    lav: 'docs/README.lv.md',
+    deu: 'docs/README.de.md',
+    fra: 'docs/README.fr.md',
+    spa: 'docs/README.es.md',
+    ita: 'docs/README.it.md',
+    por: 'docs/README.pt.md',
+    nld: 'docs/README.nl.md',
+    pol: 'docs/README.pl.md',
+    ces: 'docs/README.cs.md',
+    ukr: 'docs/README.uk.md',
+    swe: 'docs/README.sv.md',
+    dan: 'docs/README.da.md',
+    nor: 'docs/README.no.md',
+    fin: 'docs/README.fi.md',
+    tur: 'docs/README.tr.md',
+    jpn: 'docs/README.ja.md'
+  };
+
+  const broken = [];
+  for (const { code } of SUPPORTED_LOCALES) {
+    const rel = readmeMap[code];
+    assert.ok(rel, `Missing README mapping for locale ${code}`);
+    const fullPath = path.join(process.cwd(), rel);
+    assert.ok(fs.existsSync(fullPath), `Missing README file ${rel}`);
+
+    const content = fs.readFileSync(fullPath, 'utf8');
+    const lines = content.split('\n');
+    const tableRows = lines.filter((line) => line.startsWith('|'));
+    assert.equal(tableRows.length, 13, `${rel}: expected 13 table rows`);
+    assert.equal(
+      tableRows.filter((line) => line.startsWith('||') || line.split('|').length !== 5).length,
+      0,
+      `${rel}: malformed markdown table`
+    );
+
+    for (const match of content.matchAll(/\[[^\]]+\]\(([^)]+)\)/g)) {
+      const href = match[1];
+      if (href.startsWith('http://') || href.startsWith('https://') || href.startsWith('#') || href.endsWith('/releases')) {
+        continue;
+      }
+      const target = path.resolve(path.dirname(fullPath), href);
+      if (!fs.existsSync(target)) {
+        broken.push(`${rel} -> ${href}`);
+      }
+    }
+  }
+
+  assert.deepEqual(broken, []);
+});

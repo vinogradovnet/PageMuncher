@@ -6,7 +6,7 @@ All notable changes to PageMuncher are documented in this file.
 
 ### Added
 - Bundled `LiberationSans-Regular.ttf` (SIL OFL 1.1) in `assets/fonts/` so `npm run build` works identically on Linux, macOS, Windows, and GitHub Actions without system font dependencies.
-- GitHub repository files: English `README.md`, Russian `README.ru.md`, `LICENSE` (MIT), `THIRD_PARTY_NOTICES.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `.gitignore`, and GitHub Actions workflows (`ci.yml`, `release.yml`).
+- GitHub repository files: English `README.md` + 17 localized READMEs in `docs/README.<lang>.md` (all 18 UI languages with cross-links), `LICENSE` (MIT), `THIRD_PARTY_NOTICES.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `.gitignore`, and GitHub Actions workflows (`ci.yml`, `release.yml`).
 
 ### Changed
 - Default fallback UI locale for unrecognized browser languages changed from `ru` to `en` (all 18 supported languages continue to auto-detect from `navigator.languages`).

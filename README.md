@@ -2,7 +2,9 @@
 
 **Free, unlimited, local-first Chrome extension (Manifest V3) alternative to [TextMuncher](https://textmuncher.com/).**
 
-[Русская версия (README.ru.md)](README.ru.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [License (MIT)](LICENSE)
+**Languages:** **English** · [Русский](docs/README.ru.md) · [Latviešu](docs/README.lv.md) · [Deutsch](docs/README.de.md) · [Français](docs/README.fr.md) · [Español](docs/README.es.md) · [Italiano](docs/README.it.md) · [Português](docs/README.pt.md) · [Nederlands](docs/README.nl.md) · [Polski](docs/README.pl.md) · [Čeština](docs/README.cs.md) · [Українська](docs/README.uk.md) · [Svenska](docs/README.sv.md) · [Dansk](docs/README.da.md) · [Norsk](docs/README.no.md) · [Suomi](docs/README.fi.md) · [Türkçe](docs/README.tr.md) · [日本語](docs/README.ja.md)
+
+[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Third-Party Notices](THIRD_PARTY_NOTICES.md) · [License (MIT)](LICENSE)
 
 PageMuncher automates page capture in Kindle Cloud Reader and other web readers, runs parallel in-browser OCR with Tesseract.js v6 (WASM), extracts EPUB files directly, and exports clean **TXT**, **Markdown**, **Searchable PDF**, or **ZIP** archives — with **no page limits, no subscriptions, no accounts, and zero telemetry**.
 
@@ -98,6 +100,7 @@ Load `dist/extension/` in `chrome://extensions/` via **Load unpacked**, or distr
 ```text
 pagemuncher/
 ├── assets/fonts/           # Bundled LiberationSans-Regular.ttf (SIL OFL 1.1) for Searchable PDF
+├── docs/                   # Localized README translations (17 languages)
 ├── src/
 │   ├── background/         # MV3 service worker (messaging, Studio tab, badge)
 │   ├── content/            # Kindle DOM selectors (dom.js), turn probing, capture & HUD
