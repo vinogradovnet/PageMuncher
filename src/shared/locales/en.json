@@ -116,6 +116,7 @@
     "pdfNeedsImages": "Searchable PDF requires page images. For EPUB, use .TXT or .MD export.",
     "downloadZip": "Download .ZIP",
     "tokens": "{words} words · {chars} chars · ~{tokens} tokens",
+    "textTab": "Combined text",
     "flaggedOnly": "Problem pages only",
     "noPages": "No pages to display",
     "page": "Page #{count}",

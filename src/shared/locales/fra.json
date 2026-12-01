@@ -116,6 +116,7 @@
     "pdfNeedsImages": "Un PDF consultable nécessite les images des pages. Pour un EPUB, utilisez l’export .TXT ou .MD.",
     "downloadZip": "Télécharger .ZIP",
     "tokens": "{words} mots · {chars} caractères · ~{tokens} tokens",
+    "textTab": "Texte combiné",
     "flaggedOnly": "Pages problématiques uniquement",
     "noPages": "Aucune page à afficher",
     "page": "Page n° {count}",

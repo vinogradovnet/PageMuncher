@@ -21,6 +21,7 @@
   ],
   "scripts": {
     "build": "node build.mjs",
+    "build:site": "node build-site.mjs",
     "test": "node --test test/*.test.mjs",
     "pack": "node build.mjs && node pack.mjs"
   },

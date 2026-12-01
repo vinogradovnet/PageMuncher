@@ -19,6 +19,7 @@ import {
   setSetting
 } from '../shared/db.js';
 import { cleanOcrText, analyzePageDamage } from '../shared/text-clean.js';
+import { assetUrl } from '../shared/runtime.js';
 import { extractEpub } from '../shared/epub.js';
 import { DEFAULT_VISION_CONFIG, VISION_PRESETS, visionReReadPage } from '../shared/vision-ocr.js';
 import {
@@ -168,15 +169,15 @@ function resolveLangPath(langStr) {
   const langs = langStr.split('+').map((s) => s.trim()).filter(Boolean);
   const allOffline = langs.every((l) => OFFLINE_LANGS.has(l));
   return allOffline
-    ? chrome.runtime.getURL('vendor/tesseract/lang')
+    ? assetUrl('vendor/tesseract/lang')
     : undefined;
 }
 
 async function createLocalWorker(langStr) {
   const langPath = resolveLangPath(langStr);
   const opts = {
-    workerPath: chrome.runtime.getURL('vendor/tesseract/worker.min.js'),
-    corePath: chrome.runtime.getURL('vendor/tesseract'),
+    workerPath: assetUrl('vendor/tesseract/worker.min.js'),
+    corePath: assetUrl('vendor/tesseract'),
     workerBlobURL: false,
     gzip: true
   };
@@ -745,7 +746,7 @@ els.btnExportPdf.addEventListener('click', async () => {
   setProgress(true, 0, imgPages.length, t('studio.buildingPdf'));
   try {
     if (!cachedFontBytes) {
-      const fontRes = await fetch(chrome.runtime.getURL('vendor/fonts/LiberationSans-Regular.ttf'));
+      const fontRes = await fetch(assetUrl('vendor/fonts/LiberationSans-Regular.ttf'));
       cachedFontBytes = new Uint8Array(await fontRes.arrayBuffer());
     }
     const pdfBytes = await buildSearchablePdf(imgPages, {

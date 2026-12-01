@@ -115,6 +115,7 @@
     "pdfNeedsImages": "Aranabilir PDF için sayfa görselleri gerekir. EPUB için .TXT veya .MD dışa aktarımını kullanın.",
     "downloadZip": ".ZIP indir",
     "tokens": "{words} kelime · {chars} karakter · ~{tokens} token",
+    "textTab": "Birleştirilmiş metin",
     "flaggedOnly": "Yalnızca sorunlu sayfalar",
     "noPages": "Görüntülenecek sayfa yok",
     "page": "Sayfa #{count}",

@@ -115,6 +115,7 @@
     "pdfNeedsImages": "Søgbar PDF kræver sidebilleder. Brug .TXT- eller .MD-eksport til EPUB.",
     "downloadZip": "Download .ZIP",
     "tokens": "{words} ord · {chars} tegn · ~{tokens} tokens",
+    "textTab": "Samlet tekst",
     "flaggedOnly": "Kun problemsider",
     "noPages": "Ingen sider at vise",
     "page": "Side #{count}",

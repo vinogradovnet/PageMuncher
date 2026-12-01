@@ -116,6 +116,7 @@
     "pdfNeedsImages": "Für eine durchsuchbare PDF werden Seitenbilder benötigt. Nutze bei EPUB den Export als .TXT oder .MD.",
     "downloadZip": ".ZIP herunterladen",
     "tokens": "{words} Wörter · {chars} Zeichen · ~{tokens} Tokens",
+    "textTab": "Gesamttext",
     "flaggedOnly": "Nur problematische Seiten",
     "noPages": "Keine Seiten zum Anzeigen",
     "page": "Seite #{count}",

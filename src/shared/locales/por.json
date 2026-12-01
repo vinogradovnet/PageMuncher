@@ -116,6 +116,7 @@
     "pdfNeedsImages": "O PDF pesquisável requer imagens das páginas. Para EPUB, use a exportação .TXT ou .MD.",
     "downloadZip": "Baixar .ZIP",
     "tokens": "{words} palavras · {chars} caracteres · ~{tokens} tokens",
+    "textTab": "Texto combinado",
     "flaggedOnly": "Somente páginas problemáticas",
     "noPages": "Nenhuma página para exibir",
     "page": "Página n.º {count}",

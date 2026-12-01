@@ -7,6 +7,10 @@ All notable changes to PageMuncher are documented in this file.
 ### Added
 - Bundled `LiberationSans-Regular.ttf` (SIL OFL 1.1) in `assets/fonts/` so `npm run build` works identically on Linux, macOS, Windows, and GitHub Actions without system font dependencies.
 - GitHub repository files: English `README.md` + 17 localized READMEs in `docs/README.<lang>.md` (all 18 UI languages with cross-links), `LICENSE` (MIT), `THIRD_PARTY_NOTICES.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `.gitignore`, and GitHub Actions workflows (`ci.yml`, `release.yml`).
+- Public website (`site/`) and build script (`npm run build:site` → `dist/site/`) for Cloudflare Pages (`pagemuncher.org`): landing page with EN/RU copy and 18-language switcher, live local-first OCR Studio at `/extract/` sharing `src/studio/studio.js` via `src/shared/runtime.js`, `/privacy/`, CSP `_headers`, `robots.txt`, `sitemap.xml`, Pages Function `site/functions/[[path]].js`, and `docs/DEPLOY.md`.
+
+### Fixed
+- Restored missing `studio.textTab` localization key across all 18 UI locales and added an automated test verifying every `data-i18n*` attribute in HTML exists in `en.json`.
 
 ### Changed
 - Default fallback UI locale for unrecognized browser languages changed from `ru` to `en` (all 18 supported languages continue to auto-detect from `navigator.languages`).

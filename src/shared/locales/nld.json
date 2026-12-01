@@ -115,6 +115,7 @@
     "pdfNeedsImages": "Een doorzoekbare PDF vereist pagina-afbeeldingen. Gebruik voor EPUB de export naar .TXT of .MD.",
     "downloadZip": ".ZIP downloaden",
     "tokens": "{words} woorden · {chars} tekens · ~{tokens} tokens",
+    "textTab": "Gecombineerde tekst",
     "flaggedOnly": "Alleen probleempagina's",
     "noPages": "Geen pagina's om weer te geven",
     "page": "Pagina #{count}",

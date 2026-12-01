@@ -115,6 +115,7 @@
     "pdfNeedsImages": "Przeszukiwalny PDF wymaga obrazów stron. W przypadku EPUB użyj eksportu .TXT lub .MD.",
     "downloadZip": "Pobierz .ZIP",
     "tokens": "{words} słów · {chars} znaków · ~{tokens} tokenów",
+    "textTab": "Połączony tekst",
     "flaggedOnly": "Tylko strony z problemami",
     "noPages": "Brak stron do wyświetlenia",
     "page": "Strona #{count}",

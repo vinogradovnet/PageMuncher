@@ -115,6 +115,7 @@
     "pdfNeedsImages": "Meklējamam PDF nepieciešami lapu attēli. Priekš EPUB izmantojiet .TXT vai .MD eksportu.",
     "downloadZip": "Lejupielādēt .ZIP",
     "tokens": "{words} vārdi · {chars} rakstzīmes · ~{tokens} tokeni",
+    "textTab": "Apvienotais teksts",
     "flaggedOnly": "Tikai problemātiskās lapas",
     "noPages": "Nav lapu, ko parādīt",
     "page": "Lapa #{count}",

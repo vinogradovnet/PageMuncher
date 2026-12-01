@@ -67,7 +67,7 @@ export function normalizeLocale(value) {
   return BROWSER_TO_TESSERACT[base] || 'en';
 }
 
-async function loadLocale(code) {
+export async function loadLocale(code) {
   if (cache.has(code)) return cache.get(code);
   const fileCode = code === 'ru' ? 'rus' : code;
   const localeUrl = globalThis.chrome?.runtime?.getURL

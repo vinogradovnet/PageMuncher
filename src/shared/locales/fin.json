@@ -115,6 +115,7 @@
     "pdfNeedsImages": "Haettava PDF vaatii sivukuvat. EPUB:n kanssa käytä .TXT- tai .MD-vientiä.",
     "downloadZip": "Lataa .ZIP",
     "tokens": "{words} sanaa · {chars} merkkiä · ~{tokens} tokenia",
+    "textTab": "Yhdistetty teksti",
     "flaggedOnly": "Vain ongelmasivut",
     "noPages": "Ei näytettäviä sivuja",
     "page": "Sivu #{count}",

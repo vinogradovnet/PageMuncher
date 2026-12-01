@@ -115,6 +115,7 @@
     "pdfNeedsImages": "Prohledávatelné PDF vyžaduje obrázky stran. U EPUB použijte export .TXT nebo .MD.",
     "downloadZip": "Stáhnout .ZIP",
     "tokens": "{words} slov · {chars} znaků · ~{tokens} tokenů",
+    "textTab": "Spojený text",
     "flaggedOnly": "Pouze problematické strany",
     "noPages": "Žádné strany k zobrazení",
     "page": "Strana #{count}",

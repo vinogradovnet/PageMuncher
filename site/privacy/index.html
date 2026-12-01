@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy — PageMuncher</title>
+  <meta name="description" content="PageMuncher processes your files locally. No account, telemetry or server-side document storage.">
+  <link rel="canonical" href="https://pagemuncher.org/privacy/">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+  <header class="site-header"><a class="wordmark" href="/">PageMuncher<span>.</span></a><a class="header-link" href="/extract/">Open Extract</a></header>
+  <main class="legal">
+    <p class="eyebrow">Privacy policy · 1 December 2026</p>
+    <h1>Your pages stay yours.</h1>
+    <p>PageMuncher is a local-first tool. Images, EPUB files, extracted text and OCR results are processed in your browser. PageMuncher does not require an account and does not send document contents to a PageMuncher server.</p>
+    <h2>What stays on your device</h2>
+    <p>The website at pagemuncher.org/extract/ stores books, page images, OCR text, settings and downloaded language models in your browser's IndexedDB. The Chrome extension uses its own browser storage. Clearing site data or extension storage removes these files.</p>
+    <h2>Network requests</h2>
+    <p>English and Russian OCR models are included with the application. Selecting another language downloads its Tesseract model from the jsDelivr CDN once; subsequent recognition can use the cached model. The site itself is served by Cloudflare.</p>
+    <h2>Optional Vision AI</h2>
+    <p>Vision AI is disabled by default. If you enable it and save an endpoint and API key, only the problem pages you choose to re-read are sent directly to that endpoint. Local Ollama keeps this processing on your device. API keys are stored in your browser and are not sent to PageMuncher.</p>
+    <h2>Cookies and analytics</h2>
+    <p>PageMuncher sets no advertising cookies and includes no analytics or telemetry scripts. Hosting providers may process standard request logs, such as IP address and user agent, to deliver and protect the site.</p>
+    <h2>Your choices</h2>
+    <p>Use the Clear all storage control in Extract, delete individual books, or clear this site's data in your browser settings. To ask about this policy, open an issue in the project's public GitHub repository.</p>
+    <p><a href="/">Back to PageMuncher</a> · <a href="/extract/">Open Extract</a></p>
+  </main>
+</body>
+</html>

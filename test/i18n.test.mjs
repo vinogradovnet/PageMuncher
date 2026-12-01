@@ -144,3 +144,24 @@ test('every supported UI language has a localized README with valid links and ta
 
   assert.deepEqual(broken, []);
 });
+
+test('every data-i18n attribute in HTML exists in en.json', () => {
+  const en = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'src/shared/locales/en.json'), 'utf8'));
+  const htmlFiles = [
+    'src/popup/popup.html',
+    'src/studio/studio.html',
+    'site/extract/index.html'
+  ];
+  const missing = [];
+  for (const rel of htmlFiles) {
+    const html = fs.readFileSync(path.join(process.cwd(), rel), 'utf8');
+    for (const match of html.matchAll(/data-i18n(?:-[a-z]+)?="([^"]+)"/g)) {
+      const key = match[1];
+      const value = key.split('.').reduce((acc, part) => (acc && acc[part] !== undefined ? acc[part] : undefined), en);
+      if (typeof value !== 'string') {
+        missing.push(`${rel}: ${key}`);
+      }
+    }
+  }
+  assert.deepEqual(missing, []);
+});

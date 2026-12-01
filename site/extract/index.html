@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PageMuncher Extract — Free local OCR, EPUB and PDF export</title>
+  <meta name="description" content="Recognize screenshots, ZIP archives and EPUB files locally in your browser. Unlimited, private and free OCR Studio with TXT, Markdown, Searchable PDF and ZIP export.">
+  <meta name="theme-color" content="#f6f3ec">
+  <meta property="og:title" content="PageMuncher Extract — free local OCR Studio">
+  <meta property="og:description" content="No upload to a server. No page limits. Your files stay in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pagemuncher.org/extract/">
+  <link rel="canonical" href="https://pagemuncher.org/extract/">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="web.css">
+</head>
+<body>
+  <noscript><div class="noscript">PageMuncher Extract needs JavaScript for local OCR. Enable JavaScript and reload this page.</div></noscript>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="PageMuncher" class="logo">
+        <div>
+          <h1>PageMuncher Studio</h1>
+          <span class="badge-local" data-i18n="studio.subtitle">100% Local · Unlimited · Free</span>
+        <a class="back-home" href="/">← PageMuncher.org</a>
+          <select id="uiLanguage" data-locale-select class="locale-select" aria-label="Interface language"></select>
+        </div>
+      </div>
+
+      <div class="upload-card" id="dropZone">
+        <input type="file" id="fileInput" multiple accept=".png,.jpg,.jpeg,.webp,.zip,.epub,image/png,image/jpeg,image/webp,application/zip,application/epub+zip" hidden>
+        <div class="upload-title" data-i18n="studio.uploadTitle">Upload files</div>
+        <div class="upload-sub" data-i18n="studio.uploadSub">Drop PNG, JPG, WEBP, ZIP or EPUB</div>
+        <div class="upload-row">
+          <button id="btnPickFiles" class="btn btn-primary btn-sm" data-i18n="studio.pickFiles">Choose files</button>
+          <select id="epubMode" title="Режим извлечения EPUB">
+            <option value="structured" data-i18n="studio.epubStructured">EPUB: Markdown</option>
+            <option value="raw" data-i18n="studio.epubRaw">EPUB: Raw text</option>
+          </select>
+        </div>
+        <div id="uploadStatus" class="upload-status"></div>
+      </div>
+
+      <div class="sidebar-head">
+        <span data-i18n="studio.myBooks">My books</span>
+        <button id="btnRefreshBooks" class="icon-btn" title="Обновить список">↻</button>
+      </div>
+
+      <div id="bookList" class="book-list"></div>
+
+      <div class="sidebar-footer">
+        <button id="btnDeleteAll" class="btn btn-ghost-danger btn-sm" data-i18n="studio.deleteAll">Clear all storage</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div id="emptyState" class="empty-state">
+        <h2 data-i18n="studio.emptyTitle">Select a book on the left or drop files</h2>
+        <p data-i18n="studio.emptyDescription">Capture books in Kindle Cloud Reader without page limits, or upload screenshots, ZIP archives and EPUB files. Everything is recognized locally in your browser by 4 parallel Tesseract.js workers.</p>
+      </div>
+
+      <div id="workspace" class="workspace hidden">
+        <header class="book-header">
+          <div class="book-title-wrap">
+            <input id="bookTitleInput" class="book-title-input" type="text" data-i18n-placeholder="studio.bookTitlePlaceholder" placeholder="Book title">
+            <div id="bookMeta" class="book-meta"></div>
+          </div>
+          <div class="header-actions">
+            <button id="btnDeleteBook" class="btn btn-ghost-danger btn-sm" data-i18n="studio.deleteBook">Delete book</button>
+          </div>
+        </header>
+
+        <section class="panel ocr-panel">
+          <div class="panel-row">
+            <div class="control-group">
+              <label for="ocrLang" data-i18n="studio.ocrLanguage">OCR language</label>
+              <select id="ocrLang">
+                <option value="eng" selected>English (eng · offline)</option>
+                <option value="rus">Русский (rus · offline)</option>
+                <option value="eng+rus">English + Русский (offline)</option>
+                <option value="lav">Latviešu (lav)</option>
+                <option value="eng+lav">English + Latviešu</option>
+                <option value="deu">Deutsch (deu)</option>
+                <option value="fra">Français (fra)</option>
+                <option value="spa">Español (spa)</option>
+                <option value="ita">Italiano (ita)</option>
+                <option value="por">Português (por)</option>
+                <option value="nld">Nederlands (nld)</option>
+                <option value="pol">Polski (pol)</option>
+                <option value="ces">Čeština (ces)</option>
+                <option value="ukr">Українська (ukr)</option>
+                <option value="jpn">日本語 (jpn)</option>
+                <option value="swe">Svenska (swe)</option>
+                <option value="dan">Dansk (dan)</option>
+                <option value="nor">Norsk (nor)</option>
+                <option value="fin">Suomi (fin)</option>
+                <option value="tur">Türkçe (tur)</option>
+              </select>
+            </div>
+
+            <div class="control-group">
+              <label for="workerCount" data-i18n="studio.workers">Workers</label>
+              <select id="workerCount">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="4" selected>4 (recommended)</option>
+                <option value="6">6</option>
+              </select>
+            </div>
+
+            <div class="control-checks">
+              <label><input type="checkbox" id="optDehyphen" checked> <span data-i18n="studio.dehyphenate">Join hyphenation</span></label>
+              <label><input type="checkbox" id="optStripChrome" checked> <span data-i18n="studio.stripChrome">Remove headers/footers</span></label>
+              <label><input type="checkbox" id="optUnwrap"> <span data-i18n="studio.unwrapLines">Join paragraph lines</span></label>
+            </div>
+
+            <div class="ocr-buttons">
+              <button id="btnRunOcr" class="btn btn-primary" data-i18n="studio.runOcr">Start OCR</button>
+              <button id="btnReRunAll" class="btn btn-secondary" data-i18n="studio.rerunAll">Recognize all again</button>
+              <button id="btnStopOcr" class="btn btn-danger hidden" data-i18n="studio.stop">Stop</button>
+            </div>
+          </div>
+
+          <div id="ocrProgressWrap" class="progress-wrap hidden">
+            <div class="progress-bar"><div id="ocrProgressFill" class="progress-fill"></div></div>
+            <div id="ocrProgressText" class="progress-text"></div>
+          </div>
+
+          <details class="quality-details" id="qualityDetails">
+            <summary data-i18n="studio.qualityMode">Quality Mode (optional · BYOK AI Vision for problem pages — disabled by default)</summary>
+            <div class="quality-grid">
+              <div class="control-group">
+                <label for="visionPreset" data-i18n="studio.provider">Provider preset</label>
+                <select id="visionPreset">
+                  <option value="ollama">Local Ollama</option>
+                  <option value="gemini">Google Gemini (OpenAI compat)</option>
+                  <option value="openrouter">OpenRouter</option>
+                  <option value="openai">OpenAI</option>
+                  <option value="custom">Custom OpenAI-compatible</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="visionEndpoint" data-i18n="studio.visionEndpoint">Endpoint URL</label>
+                <input id="visionEndpoint" type="text" placeholder="http://localhost:11434/v1/chat/completions">
+              </div>
+              <div class="control-group">
+                <label for="visionModel" data-i18n="studio.visionModel">Model</label>
+                <input id="visionModel" type="text" placeholder="qwen2.5vl:7b">
+              </div>
+              <div class="control-group">
+                <label for="visionApiKey" data-i18n="studio.visionApiKey">API Key (empty for Ollama)</label>
+                <input id="visionApiKey" type="password" placeholder="sk-... (хранится локально)">
+              </div>
+              <div class="control-group">
+                <label for="visionThreshold" data-i18n="studio.visionThreshold">Confidence threshold (%)</label>
+                <input id="visionThreshold" type="number" min="40" max="98" value="78">
+              </div>
+              <div class="quality-actions">
+                <label><input type="checkbox" id="visionHybrid" checked> <span data-i18n="studio.visionHybrid">Hybrid mode (image + OCR draft)</span></label>
+                <div class="btn-row">
+                  <button id="btnSaveVision" class="btn btn-secondary btn-sm" data-i18n="studio.saveConfig">Save config</button>
+                  <button id="btnVisionFlagged" class="btn btn-accent btn-sm"><span data-i18n="studio.visionFlagged">Re-read problem pages</span> (<span id="flaggedCount">0</span>)</button>
+                </div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <section class="panel export-panel">
+          <div class="export-left">
+            <button id="btnCopyText" class="btn btn-success" data-i18n="studio.copyText">Copy all text</button>
+            <button id="btnExportTxt" class="btn btn-secondary" data-i18n="studio.downloadTxt">Download .TXT</button>
+            <button id="btnExportMd" class="btn btn-secondary" data-i18n="studio.downloadMd">Download .MD</button>
+            <div class="pdf-group">
+              <select id="pdfPageSize" title="Размер листа PDF">
+                <option value="match" data-i18n="studio.pdfOriginal">PDF: Original</option>
+                <option value="a4" data-i18n="studio.pdfA4">PDF: A4</option>
+                <option value="letter" data-i18n="studio.pdfLetter">PDF: US Letter</option>
+              </select>
+              <button id="btnExportPdf" class="btn btn-secondary" data-i18n="studio.searchablePdf">Searchable .PDF</button>
+            </div>
+            <button id="btnExportZip" class="btn btn-secondary" data-i18n="studio.downloadZip">Download .ZIP</button>
+          </div>
+          <div id="textStats" class="text-stats"></div>
+        </section>
+
+        <div class="tabs">
+          <button class="tab active" data-tab="pages"><span data-i18n="studio.pagesCountShort">Pages</span> (<span id="tabPagesCount">0</span>)</button>
+          <button class="tab" data-tab="text" data-i18n="studio.textTab">Combined text</button>
+          <div class="tab-filter">
+            <label><input type="checkbox" id="filterFlaggedOnly"> <span data-i18n="studio.flaggedOnly">Problem pages only</span></label>
+          </div>
+        </div>
+
+        <section id="viewPages" class="pages-grid"></section>
+
+        <section id="viewText" class="text-view hidden">
+          <div class="text-toolbar">
+            <label><input type="checkbox" id="optPageHeaders"> <span data-i18n="studio.pageHeaders">Add page headers</span></label>
+            <span id="copyToast" class="toast"></span>
+          </div>
+          <textarea id="combinedText" readonly data-i18n-placeholder="studio.placeholder"></textarea>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Page Inspector Modal -->
+  <div id="pageModal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <strong id="modalTitle">Страница</strong>
+        <div class="modal-actions">
+          <button id="btnModalOcr" class="btn btn-secondary btn-sm" data-i18n="studio.ocrThisPage">OCR this page</button>
+          <button id="btnModalVision" class="btn btn-accent btn-sm" data-i18n="studio.visionThisPage">AI Vision re-read</button>
+          <button id="btnModalSave" class="btn btn-primary btn-sm" data-i18n="studio.saveEdits">Save edits</button>
+          <button id="btnModalClose" class="icon-btn">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-img-wrap">
+          <img id="modalImg" alt="Page preview" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=">
+        </div>
+        <div class="modal-text-wrap">
+          <div id="modalMeta" class="modal-meta"></div>
+          <textarea id="modalTextarea" placeholder="Текст страницы…"></textarea>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="studio.js"></script>
+</body>
+</html>

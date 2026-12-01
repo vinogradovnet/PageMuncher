@@ -115,6 +115,7 @@
     "pdfNeedsImages": "検索可能な PDF にはページ画像が必要です。EPUB の場合は .TXT または .MD でエクスポートしてください。",
     "downloadZip": ".ZIP をダウンロード",
     "tokens": "{words} 語 · {chars} 文字 · 約 {tokens} トークン",
+    "textTab": "結合テキスト",
     "flaggedOnly": "問題のあるページのみ",
     "noPages": "表示するページがありません",
     "page": "ページ #{count}",

@@ -115,6 +115,7 @@
     "pdfNeedsImages": "En sökbar PDF kräver sidbilder. För EPUB använder du export till .TXT eller .MD.",
     "downloadZip": "Ladda ner .ZIP",
     "tokens": "{words} ord · {chars} tecken · ~{tokens} token",
+    "textTab": "Samlad text",
     "flaggedOnly": "Endast problemsidor",
     "noPages": "Inga sidor att visa",
     "page": "Sida #{count}",

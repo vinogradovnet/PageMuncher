@@ -116,6 +116,7 @@
     "pdfNeedsImages": "El PDF con búsqueda de texto requiere imágenes de las páginas. Para EPUB, usa la exportación .TXT o .MD.",
     "downloadZip": "Descargar .ZIP",
     "tokens": "{words} palabras · {chars} caracteres · ~{tokens} tokens",
+    "textTab": "Texto combinado",
     "flaggedOnly": "Solo páginas problemáticas",
     "noPages": "No hay páginas que mostrar",
     "page": "Página n.º {count}",
