@@ -1,0 +1,31 @@
+# Changelog
+
+All notable changes to PageMuncher are documented in this file.
+
+## [1.1.1] - 2026-12-01
+
+### Added
+- Bundled `LiberationSans-Regular.ttf` (SIL OFL 1.1) in `assets/fonts/` so `npm run build` works identically on Linux, macOS, Windows, and GitHub Actions without system font dependencies.
+- GitHub repository files: English `README.md`, Russian `README.ru.md`, `LICENSE` (MIT), `THIRD_PARTY_NOTICES.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `.gitignore`, and GitHub Actions workflows (`ci.yml`, `release.yml`).
+
+### Changed
+- Default fallback UI locale for unrecognized browser languages changed from `ru` to `en` (all 18 supported languages continue to auto-detect from `navigator.languages`).
+- Removed 5 unused duplicate locale alias JSON files (`eng.json`, `lv.json`, `pt.json`, `nb.json`, `nn.json`) already handled via `BROWSER_TO_TESSERACT` mapping in `src/shared/i18n.js`.
+
+## [1.1.0] - 2026-12-01
+
+### Added
+- Full local-first i18n for popup, OCR Studio, and capture HUD across 18 languages (`ru`, `en`, `lav`, `deu`, `fra`, `spa`, `ita`, `por`, `nld`, `pol`, `ces`, `ukr`, `swe`, `dan`, `nor`, `fin`, `tur`, `jpn`).
+- Automatic browser language detection via `navigator.languages` and manual language selector in popup and OCR Studio header, persisted in `chrome.storage.local`.
+- Automated i18n unit tests verifying locale resolution, key parity with `en.json`, and non-empty strings.
+
+## [1.0.0] - 2026-12-01
+
+### Added
+- Initial release of PageMuncher (Manifest V3 Chrome extension).
+- Unlimited Kindle Cloud Reader auto-capture across 20 `read.amazon.*` domains with 6 page-turn strategies, spread splitting, LTR/RTL support, FNV-1a deduplication, and IndexedDB resume.
+- Universal web-reader capture mode (keyboard or CSS selector).
+- Built-in local OCR Studio powered by Tesseract.js v6 WASM (4–6 parallel workers) with offline `eng` + `rus` models and on-demand caching for 16 additional languages.
+- Direct EPUB extraction (Structured Markdown & Raw Plain Text) plus screenshot/ZIP import.
+- Damage detector and optional BYOK Vision AI re-read (off by default; Ollama, Gemini, OpenRouter, OpenAI, custom endpoints).
+- Export to clipboard (with token estimate), `.TXT`, `.MD`, Searchable Unicode `.PDF`, and `.ZIP`.

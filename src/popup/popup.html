@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>PageMuncher</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <img src="icons/icon32.png" alt="PageMuncher" class="logo">
+      <div>
+        <h1>PageMuncher</h1>
+        <span class="subtitle">Free Local eBook Capture &amp; OCR</span>
+      </div>
+    </div>
+    <span class="pill-free">UNLIMITED</span>
+  </header>
+
+  <section id="tabStatus" class="status-card">
+    <div class="status-row">
+      <span id="statusDot" class="dot"></span>
+      <strong id="statusTitle">Проверка вкладки…</strong>
+    </div>
+    <div id="statusMeta" class="status-meta"></div>
+  </section>
+
+  <section class="controls">
+    <div class="field-row">
+      <label for="uiLanguage" data-i18n="popup.language">Interface language</label>
+      <select id="uiLanguage" data-locale-select></select>
+    </div>
+    <div class="field-row">
+      <label for="maxPages" data-i18n="popup.maxPages">Max pages</label>
+      <input id="maxPages" type="number" min="0" max="5000" value="0">
+    </div>
+
+    <div class="field-row">
+      <label for="delayMs"><span data-i18n="popup.delayLabel">Delay:</span> <strong id="delayVal">900</strong> ms</label>
+      <input id="delayMs" type="range" min="350" max="2500" step="50" value="900">
+    </div>
+
+    <div class="field-grid">
+      <div class="field">
+        <label for="qualityMode" data-i18n="popup.quality">Quality</label>
+        <select id="qualityMode">
+          <option value="balanced" data-i18n="popup.qualityBalanced">Balanced (JPEG 88%)</option>
+          <option value="high" selected data-i18n="popup.qualityHigh">High (JPEG 94%)</option>
+          <option value="lossless" data-i18n="popup.qualityLossless">Lossless (PNG)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="direction" data-i18n="popup.direction">Direction</label>
+        <select id="direction">
+          <option value="ltr" selected data-i18n="popup.ltr">LTR (→)</option>
+          <option value="rtl" data-i18n="popup.rtl">RTL / Manga (←)</option>
+        </select>
+      </div>
+    </div>
+
+    <label class="checkbox-row">
+      <input id="splitSpreads" type="checkbox" checked>
+      <span data-i18n="popup.splitSpreads">Split two-page spreads</span>
+    </label>
+
+    <details id="universalBox" class="universal-box">
+      <summary data-i18n="popup.universalSettings">Other web reader settings</summary>
+      <div class="field-grid" style="margin-top:8px">
+        <div class="field">
+          <label for="turnKey" data-i18n="popup.turnKey">Key</label>
+          <select id="turnKey">
+            <option value="ArrowRight">ArrowRight</option>
+            <option value="ArrowLeft">ArrowLeft</option>
+            <option value="PageDown">PageDown</option>
+            <option value="Space">Space</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="nextSelector" data-i18n="popup.nextSelector">Next CSS selector</label>
+          <input id="nextSelector" type="text" placeholder=".next-btn">
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <section class="actions">
+    <button id="btnCapture" class="btn btn-primary">Start / resume capture</button>
+    <button id="btnStudio" class="btn btn-secondary" data-i18n="popup.studio">Open OCR Studio &amp; Export</button>
+  </section>
+
+  <section id="liveBox" class="live-box hidden">
+    <div id="liveText">Захват…</div>
+  </section>
+
+  <section class="books-section">
+    <div class="section-head">
+      <span data-i18n="popup.savedBooks">Saved books (local)</span>
+      <button id="btnClearAll" class="link-danger" data-i18n="popup.clearAll">Clear all</button>
+    </div>
+    <div id="booksList" class="books-list">
+      <div class="empty" data-i18n="popup.noBooks">No saved books yet</div>
+    </div>
+  </section>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
