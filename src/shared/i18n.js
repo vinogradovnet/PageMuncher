@@ -51,7 +51,8 @@ function getStorage() {
 }
 
 export function browserLocale() {
-  const preferred = [...(navigator.languages || []), navigator.language || ''];
+  const nav = globalThis.navigator;
+  const preferred = [...(nav?.languages || []), nav?.language || ''];
   for (const raw of preferred) {
     const base = String(raw).toLowerCase().split(/[-_]/)[0];
     if (BROWSER_TO_TESSERACT[base]) return BROWSER_TO_TESSERACT[base];
