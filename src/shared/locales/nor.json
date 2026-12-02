@@ -10,7 +10,7 @@
     "webPage": "Nettside: {host}",
     "kindleReady": "Kindle Cloud Reader (klar til å sette inn)",
     "universal": "Universell modus: {host}",
-    "maxPages": "Maks. sider {hint}",
+    "maxPages": "Maks. sider (0 = ubegrenset)",
     "maxPagesHint": "(0 = hele boken)",
     "delay": "Forsinkelse: {value} ms",
     "delayLabel": "Forsinkelse:",

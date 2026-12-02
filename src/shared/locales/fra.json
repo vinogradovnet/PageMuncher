@@ -10,7 +10,7 @@
     "webPage": "Page web : {host}",
     "kindleReady": "Kindle Cloud Reader (prêt à être injecté)",
     "universal": "Mode universel : {host}",
-    "maxPages": "Pages maximales : {hint}",
+    "maxPages": "Pages maximales : (0 = sans limite)",
     "maxPagesHint": "(0 = livre entier)",
     "delay": "Délai : {value} ms",
     "delayLabel": "Délai :",

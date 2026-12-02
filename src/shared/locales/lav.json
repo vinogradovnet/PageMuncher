@@ -10,7 +10,7 @@
     "webPage": "Tīmekļa lapa: {host}",
     "kindleReady": "Kindle Cloud Reader (gatavs ievietošanai)",
     "universal": "Universālais režīms: {host}",
-    "maxPages": "Maksimālais lapu skaits {hint}",
+    "maxPages": "Maksimālais lapu skaits (0 = bez limita)",
     "maxPagesHint": "(0 = visa grāmata)",
     "delay": "Aizkave: {value} ms",
     "delayLabel": "Aizkave:",

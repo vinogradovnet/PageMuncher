@@ -10,7 +10,7 @@
     "webPage": "Verkkosivu: {host}",
     "kindleReady": "Kindle Cloud Reader (valmis lisättäväksi)",
     "universal": "Yleinen tila: {host}",
-    "maxPages": "Enintään {hint} sivua",
+    "maxPages": "Enintään (0 = rajattomat) sivua",
     "maxPagesHint": "(0 = koko kirja)",
     "delay": "Viive: {value} ms",
     "delayLabel": "Viive:",

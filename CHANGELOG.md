@@ -2,6 +2,16 @@
 
 All notable changes to PageMuncher are documented in this file.
 
+## [1.1.2] - 2026-12-02
+
+### Changed
+- Extension display name updated to `PageMuncher — OCR & Text Extractor for Kindle & Web Readers` (59 characters, within the 75-character Chrome Web Store limit, using Amazon's referential `for` phrasing and reflecting universal web-reader support).
+- Rebuilt Chrome Web Store release package (`pagemuncher-cws-v1.1.2.zip`) to include the `src/shared/i18n.js`, `src/shared/runtime.js`, and `src/studio/studio.js` updates landed after `v1.1.1`.
+- Added automated test coverage enforcing the 75-character Chrome Web Store `manifest.name` limit in `test/legal.test.mjs`.
+
+### Fixed
+- Replaced the unrendered `{hint}` placeholder in the popup "Max pages" label in all 18 UI locales with an explicit translated "0 = no limit" explanation.
+
 ## [1.1.1] - 2026-12-02
 
 ### Added

@@ -10,7 +10,7 @@
     "webPage": "Web ページ: {host}",
     "kindleReady": "Kindle Cloud Reader（挿入準備完了）",
     "universal": "ユニバーサルモード: {host}",
-    "maxPages": "最大ページ数 {hint}",
+    "maxPages": "最大ページ数 (0 = 無制限)",
     "maxPagesHint": "（0 = 書籍全体）",
     "delay": "待機時間: {value} ms",
     "delayLabel": "待機時間:",

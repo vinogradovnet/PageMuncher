@@ -10,7 +10,7 @@
     "webPage": "Webová stránka: {host}",
     "kindleReady": "Kindle Cloud Reader (připraven ke vložení)",
     "universal": "Univerzální režim: {host}",
-    "maxPages": "Maximálně stran: {hint}",
+    "maxPages": "Maximálně stran: (0 = bez limitu)",
     "maxPagesHint": "(0 = celá kniha)",
     "delay": "Zpoždění: {value} ms",
     "delayLabel": "Zpoždění:",

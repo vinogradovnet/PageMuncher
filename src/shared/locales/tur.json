@@ -10,7 +10,7 @@
     "webPage": "Web sayfası: {host}",
     "kindleReady": "Kindle Cloud Reader (eklemeye hazır)",
     "universal": "Evrensel mod: {host}",
-    "maxPages": "En fazla {hint} sayfa",
+    "maxPages": "En fazla (0 = sınırsız) sayfa",
     "maxPagesHint": "(0 = kitabın tamamı)",
     "delay": "Gecikme: {value} ms",
     "delayLabel": "Gecikme:",

@@ -10,7 +10,7 @@
     "webPage": "Webseite: {host}",
     "kindleReady": "Kindle Cloud Reader (bereit zum Einfügen)",
     "universal": "Universeller Modus: {host}",
-    "maxPages": "Max. {hint} Seiten",
+    "maxPages": "Max. (0 = unbegrenzt) Seiten",
     "maxPagesHint": "(0 = gesamtes Buch)",
     "delay": "Verzögerung: {value} ms",
     "delayLabel": "Verzögerung:",

@@ -10,7 +10,7 @@
     "webPage": "Веб-страница: {host}",
     "kindleReady": "Kindle Cloud Reader (готов к внедрению)",
     "universal": "Универсальный режим: {host}",
-    "maxPages": "Максимум страниц {hint}",
+    "maxPages": "Максимум страниц (0 = без лимита)",
     "maxPagesHint": "(0 = вся книга)",
     "delay": "Задержка: {value} мс",
     "delayLabel": "Задержка:",

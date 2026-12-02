@@ -5,8 +5,9 @@ import path from 'node:path';
 
 const read = rel => fs.readFileSync(path.join(process.cwd(), rel), 'utf8');
 
-test('manifest description fits Chrome Web Store and avoids competitor names', () => {
+test('manifest name and description fit Chrome Web Store and avoid competitor names', () => {
   const manifest = JSON.parse(read('manifest.json'));
+  assert.ok(manifest.name.length <= 75, `name is ${manifest.name.length} characters`);
   assert.ok(manifest.description.length <= 132, `description is ${manifest.description.length} characters`);
   assert.doesNotMatch(`${manifest.name} ${manifest.description}`, /TextMuncher/i);
 });

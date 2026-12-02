@@ -10,7 +10,7 @@
     "webPage": "Webbsida: {host}",
     "kindleReady": "Kindle Cloud Reader (redo att infogas)",
     "universal": "Universellt läge: {host}",
-    "maxPages": "Högst {hint} sidor",
+    "maxPages": "Högst (0 = obegränsat) sidor",
     "maxPagesHint": "(0 = hela boken)",
     "delay": "Fördröjning: {value} ms",
     "delayLabel": "Fördröjning:",

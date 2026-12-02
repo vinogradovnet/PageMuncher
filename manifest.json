@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "PageMuncher — OCR & Text Extractor for Kindle",
+  "name": "PageMuncher — OCR & Text Extractor for Kindle & Web Readers",
   "short_name": "PageMuncher",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Capture pages in Kindle for Web and other readers, run local OCR, and export TXT, Markdown, searchable PDF or ZIP.",
   "icons": {
     "16": "icons/icon16.png",

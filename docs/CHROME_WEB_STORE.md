@@ -42,6 +42,6 @@ Give the reviewer a self-contained test that does not require an Amazon login: o
 
 ## Listing copy direction
 
-Approved name direction: `PageMuncher — OCR & Text Extractor for Kindle`.
+Approved name direction: `PageMuncher — OCR & Text Extractor for Kindle & Web Readers`.
 
 Use compatibility wording such as “capture pages in Kindle for Web” and include the notice that the project is not affiliated with Amazon. Do not use a competitor's brand in metadata or keyword fields. Keep claims accurate: OCR is local by default, but language-model downloads and optional Vision AI involve third-party endpoints.

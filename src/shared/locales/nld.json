@@ -10,7 +10,7 @@
     "webPage": "Webpagina: {host}",
     "kindleReady": "Kindle Cloud Reader (klaar om te injecteren)",
     "universal": "Universele modus: {host}",
-    "maxPages": "Maximaal {hint} pagina's",
+    "maxPages": "Maximaal (0 = onbeperkt) pagina's",
     "maxPagesHint": "(0 = hele boek)",
     "delay": "Vertraging: {value} ms",
     "delayLabel": "Vertraging:",
