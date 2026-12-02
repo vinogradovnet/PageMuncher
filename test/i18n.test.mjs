@@ -24,11 +24,13 @@ function flattenKeys(obj, prefix = '') {
 }
 
 test('browserLocale maps browser language codes to supported Tesseract-style codes', () => {
-  const originalLanguages = Object.getOwnPropertyDescriptor(navigator, 'languages');
-  const originalLanguage = Object.getOwnPropertyDescriptor(navigator, 'language');
+  const originalNavigator = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
   const set = (languages, language) => {
-    Object.defineProperty(navigator, 'languages', { configurable: true, value: languages });
-    Object.defineProperty(navigator, 'language', { configurable: true, value: language });
+    Object.defineProperty(globalThis, 'navigator', {
+      configurable: true,
+      writable: true,
+      value: { languages, language }
+    });
   };
   try {
     set(['lv-LV'], 'lv-LV');
@@ -42,8 +44,8 @@ test('browserLocale maps browser language codes to supported Tesseract-style cod
     set(['en-US', 'ru-RU'], 'en-US');
     assert.equal(browserLocale(), 'en');
   } finally {
-    if (originalLanguages) Object.defineProperty(navigator, 'languages', originalLanguages);
-    if (originalLanguage) Object.defineProperty(navigator, 'language', originalLanguage);
+    if (originalNavigator) Object.defineProperty(globalThis, 'navigator', originalNavigator);
+    else delete globalThis.navigator;
   }
 });
 
