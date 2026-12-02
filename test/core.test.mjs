@@ -122,8 +122,8 @@ test('extractEpub extracts metadata and chapters in structured and raw modes', a
 });
 
 test('buildSearchablePdf creates valid PDF with invisible Latin+Cyrillic+Latvian OCR layer', async () => {
-  const iconPng = fs.readFileSync(path.join(process.cwd(), 'dist/extension/icons/icon128.png'));
-  const fontBytes = fs.readFileSync(path.join(process.cwd(), 'dist/extension/vendor/fonts/LiberationSans-Regular.ttf'));
+  const iconPng = fs.readFileSync(path.join(process.cwd(), 'icons/icon128.png'));
+  const fontBytes = fs.readFileSync(path.join(process.cwd(), 'assets/fonts/LiberationSans-Regular.ttf'));
 
   const pdfBytes = await buildSearchablePdf([
     {
