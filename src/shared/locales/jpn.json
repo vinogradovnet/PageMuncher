@@ -134,7 +134,12 @@
     "ocrThisPage": "このページを OCR",
     "visionThisPage": "AI Vision で再読み込み",
     "saveEdits": "編集を保存",
-    "pagesCountShort": "ページ"
+    "pagesCountShort": "ページ",
+    "legalShort": "利用する権利のあるコンテンツのみを処理してください。DRM の回避には対応していません。Amazon その他の読書サービスとは提携していません。",
+    "legalNotice": "処理する権利のあるコンテンツのみを処理してください。OCR には誤りが含まれる場合があるため、重要な文字列は確認してください。ブラウザーのローカル保存はバックアップではありません。",
+    "privacyLink": "プライバシー",
+    "termsLink": "利用規約",
+    "noticesLink": "サードパーティライセンス"
   },
   "hud": {
     "ready": "PageMuncher の準備ができました",

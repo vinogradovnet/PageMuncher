@@ -134,7 +134,12 @@
     "ocrThisPage": "OCR šo lapu",
     "visionThisPage": "AI Vision atkārtotā lasīšana",
     "saveEdits": "Saglabāt labojumus",
-    "pagesCountShort": "Lapas"
+    "pagesCountShort": "Lapas",
+    "legalShort": "Apstrādā tikai saturu, kuru tev ir tiesības izmantot. DRM apļaušana nav iespējama. Nav saistība ar Amazon vai citām lasīšanas pakalpoumu vietnēm.",
+    "legalNotice": "Izmanto tikai saturu, kuru apstrādei tev ir tiesības. OCR var saturēt kļūdas; pārbaudi svarīgu tekstu. Pārlūka lokālā glabātuve nav dublējums.",
+    "privacyLink": "Privātums",
+    "termsLink": "Noteikumi",
+    "noticesLink": "Trešo pušu licences"
   },
   "hud": {
     "ready": "PageMuncher ir gatavs",

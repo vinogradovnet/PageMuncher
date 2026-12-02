@@ -11,6 +11,21 @@ PageMuncher automatisoi sivujen kaappaamisen Kindle Cloud Readerissa ja muissa v
 > **Oikeudellinen ja kohtuullisen käytön ilmoitus**
 > Käytä PageMuncheria vain henkilökohtaiseen opiskeluun, muistiinpanoihin, saavutettavuuteen ja kirjoihin, joita omistat laillisesti tai joihin sinulla on oikeus kopioida. PageMuncher **ei** poista DRM:ää tai lataa suojattuja kirjatiedostoja; se automatisoi selaimessa jo näkyvien sivujen kaappaamisen ja suorittaa paikallista OCR:ää laitteellasi.
 
+## Oikeudelliset huomautukset ja käyttöehdot
+
+PageMuncherin lähdekoodi jaetaan [MIT-lisenssillä](../LICENSE). Lisenssi koskee vain PageMuncherin lähdekoodia, ei ohjelmalla käsiteltäviä asiakirjoja. Mukana olevat kolmannen osapuolen komponentit säilyttävät omat lisenssinsä: [kolmannen osapuolen lisenssit](../THIRD_PARTY_NOTICES.md).
+
+Olet itse vastuussa oikeudestasi käyttää, kopioida, muuntaa ja viedä jokainen asiakirja. Kirjan ostaminen tai tilaus ei itsessään anna oikeutta monistaa tai levittää sisältöä. Älä käytä PageMuncheria tekijänoikeuden, lain tai palvelun käyttöehtojen rikkomiseen, DRM:n tai muiden käyttörajoitusten kiertämiseen, maksullisen sisällön tai kirjautumisen ohittamiseen tai suojatun sisällön levittämiseen ilman lupaa. PageMuncher ei myönnä oikeuksia käsiteltäviin aineistoihin.
+
+Täydet ehdot on julkaistu projektin verkkosivustolla:
+
+- [Tietosuojakäytäntö](https://pagemuncher.org/privacy/)
+- [Käyttöehdot](https://pagemuncher.org/terms/)
+
+PageMuncher on riippumaton projekti. Sillä ei ole yhteyttä Amazoniin, Googleen, OverDriveen eikä muihin sivustojen ja palveluiden ylläpitäjiin, eivätkä ne ole hyväksyneet tai valtuuttaneet sitä. Tuotenimiä käytetään vain yhteensopivuuden ilmaisemiseen. OCR-tulokset voivat sisältää virheitä: tarkista tärkeä teksti ja säilytä alkuperäiset. Selaimen tallennustila ei korvaa varmuuskopioita.
+
+**OHJELMA TOIMITETAAN ”SELLAISENAAN”, ILMAN MITÄÄN TAKUUTA. LAIN SALLIMASSA ENIMMÄISMÄÄRÄSSÄ TEKIJÄT JA OIKEUDENHALTIJAT EIVÄT OLE VASTUUSSA VAATEISTA, VAHINGOISTA, TIETOJEN MENETYKSESTÄ TAI MUISTA OHJELMAAN TAI SEN KÄYTTÖÖN LIITTYVISTÄ VELVOITTEISTA.**
+
 ## PageMuncher vs TextMuncher
 
 | Ominaisuus | TextMuncher | PageMuncher |
@@ -78,8 +93,8 @@ PageMuncher automatisoi sivujen kaappaamisen Kindle Cloud Readerissa ja muissa v
 Vaatii **Node.js >= 20**.
 
 ```bash
-git clone https://github.com/<your-username>/pagemuncher.git
-cd pagemuncher
+git clone https://github.com/vinogradovnet/PageMuncher.git
+cd PageMuncher
 npm ci
 npm test
 npm run pack

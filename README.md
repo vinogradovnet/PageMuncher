@@ -11,6 +11,21 @@ PageMuncher automates page capture in Kindle Cloud Reader and other web readers,
 > **Legal & Fair Use Notice**
 > Use PageMuncher only for personal study, note-taking, accessibility, and books you legally own or have permission to copy. PageMuncher does **not** strip DRM or download protected book files; it automates screen capture of pages already rendered in your browser and runs local OCR on your machine.
 
+## Legal notices and terms
+
+PageMuncher is provided under the [MIT License](LICENSE). That license applies to the PageMuncher source code, not to documents processed by the software. Bundled third-party components remain under their respective licenses; see [Third-Party Notices](THIRD_PARTY_NOTICES.md).
+
+You are responsible for having the necessary rights to access, capture, reproduce, convert and export any document you process. Ownership of a copy or a reading subscription does not by itself grant reproduction or redistribution rights. Do not use PageMuncher to infringe copyright, violate applicable law or a service's terms, bypass DRM or other access controls, evade paywalls or login restrictions, or redistribute protected content without authorization. PageMuncher does not grant rights in the material you process.
+
+Full policies are published on the project website:
+
+- [Privacy Policy](https://pagemuncher.org/privacy/)
+- [Terms of Use](https://pagemuncher.org/terms/)
+
+PageMuncher is independent and is not affiliated with, endorsed by or authorized by Amazon, Google, OverDrive or other website or service operators. Product names are used only to describe compatibility. OCR results may contain errors; verify important text and retain your originals. Browser storage is not a backup.
+
+**THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHORS AND COPYRIGHT HOLDERS ARE NOT LIABLE FOR ANY CLAIM, DAMAGES, DATA LOSS OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.**
+
 ## PageMuncher vs TextMuncher
 
 | Feature | TextMuncher | PageMuncher |
@@ -64,7 +79,11 @@ PageMuncher automates page capture in Kindle Cloud Reader and other web readers,
 
 ## Installation (Chrome / Edge / Brave / Arc)
 
-### Option 1: Prebuilt ZIP (Recommended)
+### Option 1: Chrome Web Store
+
+If the extension is published and available in your region, install it from its official Chrome Web Store listing. Updates are then installed automatically by Chrome.
+
+### Option 2: Prebuilt ZIP (Manual Installation)
 
 1. Download `pagemuncher-v1.1.1.zip` from [Releases](../../releases).
 2. Extract it to a permanent folder (do not delete this folder — Chrome loads the extension from it).
@@ -78,8 +97,8 @@ PageMuncher automates page capture in Kindle Cloud Reader and other web readers,
 Requires **Node.js >= 20**.
 
 ```bash
-git clone https://github.com/<your-username>/pagemuncher.git
-cd pagemuncher
+git clone https://github.com/vinogradovnet/PageMuncher.git
+cd PageMuncher
 npm ci
 npm test
 npm run pack
@@ -117,3 +136,9 @@ pagemuncher/
 ## License
 
 MIT — see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Chrome Web Store
+
+See [docs/CHROME_WEB_STORE.md](docs/CHROME_WEB_STORE.md) for package and submission preparation.
+
+The Chrome Web Store package is generated separately with `npm run pack:cws`. It writes `dist/cws/pagemuncher-cws-v<version>.zip` with `manifest.json` at the archive root, as required by the Chrome Web Store. Do not upload the sideloading ZIP or source archive.

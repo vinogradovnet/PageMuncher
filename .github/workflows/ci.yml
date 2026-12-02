@@ -31,6 +31,11 @@ jobs:
       - name: Build and pack extension
         run: npm run pack
 
+      - name: Build and verify Chrome Web Store package
+        run: |
+          npm run pack:cws
+          node verify-cws.mjs
+
       - name: Build website
         run: npm run build:site
 
@@ -40,6 +45,7 @@ jobs:
           test -f dist/site/extract/vendor/tesseract/lang/eng.traineddata.gz
           test -f dist/site/extract/vendor/tesseract/lang/rus.traineddata.gz
           test -f dist/site/privacy/index.html
+          test -f dist/site/terms/index.html
           test -f dist/site/_headers
 
       - name: Verify checksum

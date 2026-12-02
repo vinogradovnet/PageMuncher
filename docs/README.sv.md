@@ -11,6 +11,21 @@ PageMuncher automatiserar sidfångst i Kindle Cloud Reader och andra webbäs lä
 > **Juridiskt meddelande och schyst användning**
 > Använd endast PageMuncher för personligt studium, anteckningar, tillgänglighet och böcker du lagligt äger eller har tillstånd att kopiera. PageMuncher tar **inte** bort DRM eller laddar ner skyddade bokfiler; det automatiserar skärmfångst av sidor som redan renderas i din webbläsare och kör lokal OCR på din dator.
 
+## Juridiska meddelanden och villkor
+
+PageMuncher tillhandahålls enligt [MIT-licensen](../LICENSE). Denna licens gäller PageMunchers källkod, inte de dokument som programvaran bearbetar. Medföljande tredjepartskomponenter omfattas av sina respektive licenser; se [Tredjepartslicenser](../THIRD_PARTY_NOTICES.md).
+
+Du ansvarar själv för att ha nödvändiga rättigheter att komma åt, fånga, reproducera, konvertera och exportera vilket dokument som helst. Att äga en kopia av en bok eller ha en läsprenumeration ger inte i sig rätten att reproducera eller distribuera innehållet. Använd inte PageMuncher för att kränka upphovsrätt, bryta mot tillämplig lag eller en tjänsts villkor, kringgå DRM eller andra åtkomstkontroller, undvika betalväggar eller inloggningsbegränsningar, eller distribuera skyddat innehåll utan tillstånd. PageMuncher ger inga rättigheter till materialet du bearbetar.
+
+Fullständiga villkor publiceras på projektets webbplats:
+
+- [Integritetspolicy](https://pagemuncher.org/privacy/)
+- [Användarvillkor](https://pagemuncher.org/terms/)
+
+PageMuncher är ett oberoende projekt. Det är inte knutet till, godkänt av eller auktoriserat av Amazon, Google, OverDrive eller andra webbplats- eller tjänsteoperatörer. Produktnamn används endast för att beskriva kompatibilitet. OCR-resultat kan innehålla fel: kontrollera viktig text och behåll originalfilerna. Webbläsarens lagring ersätter inte en säkerhetskopia.
+
+**PROGRAMVARAN TILLHANDAHÅLLS ”I BEFINTLIGT SKICK”, UTAN NÅGRA GARANTIER. I DEN UTSTRÄCKNING SOM TILLÅTS ENLIGT LAG ÄR UPPHOVSMÄNNEN OCH UPPHOVSRÄTTSINNEHAVARE INTE ANSVARIGA FÖR NÅGRA ANSPRÅK, SKADOR, FÖRLUST AV DATA ELLER ANNAT ANSVAR SOM UPPSTÅR TILL FÖLJD AV PROGRAMVARAN ELLER DESS ANVÄNDNING.**
+
 ## PageMuncher vs TextMuncher
 
 | Funktion | TextMuncher | PageMuncher |
@@ -78,8 +93,8 @@ PageMuncher automatiserar sidfångst i Kindle Cloud Reader och andra webbäs lä
 Kräver **Node.js >= 20**.
 
 ```bash
-git clone https://github.com/<your-username>/pagemuncher.git
-cd pagemuncher
+git clone https://github.com/vinogradovnet/PageMuncher.git
+cd PageMuncher
 npm ci
 npm test
 npm run pack

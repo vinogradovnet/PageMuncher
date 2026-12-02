@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "PageMuncher — Free eBook & Kindle OCR",
+  "name": "PageMuncher — OCR & Text Extractor for Kindle",
   "short_name": "PageMuncher",
   "version": "1.1.1",
-  "description": "Free, unlimited, local-first alternative to TextMuncher: automated Kindle Cloud Reader capture, parallel Tesseract.js OCR, EPUB extractor, Searchable PDF & Markdown export.",
+  "description": "Capture pages in Kindle for Web and other readers, run local OCR, and export TXT, Markdown, searchable PDF or ZIP.",
   "icons": {
     "16": "icons/icon16.png",
     "32": "icons/icon32.png",

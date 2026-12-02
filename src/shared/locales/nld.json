@@ -134,7 +134,12 @@
     "ocrThisPage": "Deze pagina met OCR herkennen",
     "visionThisPage": "Opnieuw lezen met AI Vision",
     "saveEdits": "Wijzigingen opslaan",
-    "pagesCountShort": "Pagina's"
+    "pagesCountShort": "Pagina's",
+    "legalShort": "Verwerk alleen inhoud die je mag gebruiken. Geen DRM-omzeiling. Geen verbinding met Amazon of andere leesdiensten.",
+    "legalNotice": "Verwerk alleen inhoud die je mag verwerken. OCR kan fouten bevatten; controleer belangrijke tekst. Lokale browseropslag is geen back-up.",
+    "privacyLink": "Privacy",
+    "termsLink": "Voorwaarden",
+    "noticesLink": "Licenties van derden"
   },
   "hud": {
     "ready": "PageMuncher is klaar",

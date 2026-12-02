@@ -134,7 +134,12 @@
     "ocrThisPage": "Bu sayfayı OCR ile tanı",
     "visionThisPage": "AI Vision ile yeniden oku",
     "saveEdits": "Düzenlemeleri kaydet",
-    "pagesCountShort": "Sayfalar"
+    "pagesCountShort": "Sayfalar",
+    "legalShort": "Yalnızca kullanma hakkına sahip olduğun içerikleri işle. DRM atlanmaz. Amazon veya diğer okuma hizmetleriyle bağlantılı değildir.",
+    "legalNotice": "Yalnızca işleme hakkına sahip olduğun içerikleri işle. OCR hatalar içerebilir; önemli metni doğrula. Tarayıcı yerel depolaması yedek değildir.",
+    "privacyLink": "Gizlilik",
+    "termsLink": "Koşullar",
+    "noticesLink": "Üçüncü taraf lisansları"
   },
   "hud": {
     "ready": "PageMuncher hazır",

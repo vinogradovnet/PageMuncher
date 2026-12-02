@@ -134,7 +134,12 @@
     "ocrThisPage": "OCR-tunnista tämä sivu",
     "visionThisPage": "Lue sivu uudelleen AI Visionilla",
     "saveEdits": "Tallenna muokkaukset",
-    "pagesCountShort": "Sivut"
+    "pagesCountShort": "Sivut",
+    "legalShort": "Käsittele vain sisältöä, jota sinulla on oikeus käyttää. DRM:n ohittamista ei tueta. Ei yhteyttä Amazoniin tai muihin lukupalveluihin.",
+    "legalNotice": "Käsittele vain sisältöä, johon sinulla on oikeus. OCR voi sisältää virheitä; tarkista tärkeä teksti. Selaimen paikallinen tallennus ei ole varmuuskopio.",
+    "privacyLink": "Tietosuoja",
+    "termsLink": "Käyttöehdot",
+    "noticesLink": "Kolmannen osapuolien lisenssit"
   },
   "hud": {
     "ready": "PageMuncher on valmis",

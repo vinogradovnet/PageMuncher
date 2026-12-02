@@ -11,6 +11,21 @@ PageMuncher は Kindle Cloud Reader やその他の Web リーダーでのペー
 > **法的通知および公正利用について**
 > PageMuncher は、個人の学習、メモ取り、アクセシビリティ、および合法に所有しているか、コピーの許可を得ている本にのみ使用してください。PageMuncher は DRM を**除去したり**、保護された書籍ファイルをダウンロードしたりしません。ブラウザーですでに表示されているページの画面取得を自動化し、お使いのマシンでローカル OCR を実行するものです。
 
+## 法的通知と利用条件
+
+PageMuncher は [MIT ライセンス](../LICENSE)に基づいて配布されます。このライセンスは PageMuncher のソースコードにのみ適用され、アプリが処理するドキュメントには適用されません。同梱のサードパーティコンポーネントはそれぞれのライセンスに従います：[サードパーティライセンス](../THIRD_PARTY_NOTICES.md)。
+
+各ドキュメントへのアクセス、コピー、変換、エクスポートの権利があるかどうかは、ご自身の責任で確認してください。書籍を購入したことや、サービスに加入していることだけでは、コンテンツを複製または配布する権利は与えられません。PageMuncher を著作権、法令、またはサービスの利用規約に違反する目的、DRM やその他のアクセス制限の回避、有料コンテンツやログインの突破、許可なく保護されたコンテンツを配布する目的で使用しないでください。PageMuncher は処理対象の素材に対する権利を付与するものではありません。
+
+完全な条件はプロジェクトのウェブサイトで公開されています：
+
+- [プライバシーポリシー](https://pagemuncher.org/privacy/)
+- [利用規約](https://pagemuncher.org/terms/)
+
+PageMuncher は独立したプロジェクトです。Amazon、Google、OverDrive、その他のサイトやサービスの運営者とは関係がなく、それらによる承認や権限の付与も受けていません。製品名は互換性を示すためにのみ使用しています。OCR の結果には誤りが含まれる場合があります。重要な文章は確認し、原本を保存してください。ブラウザーのストレージはバックアップの代わりにはなりません。
+
+**本プログラムは「現状のまま」提供され、いかなる保証もありません。法律で認められる最大限の範囲において、著者および権利者は、本プログラムまたはその使用に起因する請求、損害、データの損失、その他の責任について一切責任を負いません。**
+
 ## PageMuncher と TextMuncher の比較
 
 | 機能 | TextMuncher | PageMuncher |
@@ -78,8 +93,8 @@ PageMuncher は Kindle Cloud Reader やその他の Web リーダーでのペー
 **Node.js >= 20** が必要です。
 
 ```bash
-git clone https://github.com/<your-username>/pagemuncher.git
-cd pagemuncher
+git clone https://github.com/vinogradovnet/PageMuncher.git
+cd PageMuncher
 npm ci
 npm test
 npm run pack

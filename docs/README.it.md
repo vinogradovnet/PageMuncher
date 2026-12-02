@@ -11,6 +11,21 @@ PageMuncher automatizza l'acquisizione delle pagine in Kindle Cloud Reader e in 
 > **Avviso legale e sull'uso lecito**
 > Utilizzare PageMuncher solo per studio personale, appunti, accessibilità e libri che si possiedono legalmente o che si è autorizzati a copiare. PageMuncher **non** rimuove DRM né scarica file di libri protetti: automatizza l'acquisizione delle pagine già visualizzate nel browser ed esegue l'OCR in locale sul proprio computer.
 
+## Note legali e condizioni
+
+PageMuncher è fornito secondo la [licenza MIT](../LICENSE). Tale licenza si applica al codice sorgente di PageMuncher, non ai documenti elaborati dal software. I componenti di terze parti inclusi restano soggetti alle rispettive licenze; consultare [Third-Party Notices](../THIRD_PARTY_NOTICES.md).
+
+L'utente è responsabile del possesso dei diritti necessari per accedere, acquisire, riprodurre, convertire ed esportare qualsiasi documento elaborato. Il possesso di una copia o un abbonamento di lettura non conferisce di per sé diritti di riproduzione o redistribuzione. Non utilizzare PageMuncher per violare il copyright, la legge applicabile o le condizioni di un servizio, aggirare DRM o altri controlli di accesso, eludere restrizioni di pagamento o di accesso, oppure redistribuire contenuti protetti senza autorizzazione. PageMuncher non concede diritti sui materiali elaborati.
+
+Le politiche complete sono pubblicate sul sito del progetto:
+
+- [Informativa sulla privacy](https://pagemuncher.org/privacy/)
+- [Condizioni di utilizzo](https://pagemuncher.org/terms/)
+
+PageMuncher è indipendente e non è affiliato, approvato o autorizzato da Amazon, Google, OverDrive o altri operatori di siti web e servizi. I nomi dei prodotti sono utilizzati solo per descrivere la compatibilità. I risultati OCR possono contenere errori: verificare i testi importanti e conservare gli originali. L'archiviazione del browser non è un backup.
+
+**IL SOFTWARE VIENE FORNITO «COSÌ COM'È», SENZA ALCUNA GARANZIA, ESPRESSA O IMPLICITA, INCLUSE, A TITOLO ESEMPLIFICATIVO, LE GARANZIE IMPLICITE DI COMMERCIABILITÀ, IDONEITÀ A UNO SCOPO PARTICOLARE E NON VIOLAZIONE. NELLA MASSIMA MISURA CONSENTITA DALLA LEGGE, GLI AUTORI E I TITOLARI DEL COPYRIGHT NON SONO RESPONSABILI PER RECLAMI, DANNI, PERDITE DI DATI O ALTRE RESPONSABILITÀ DERIVANTI DAL SOFTWARE O DAL SUO UTILIZZO.**
+
 ## PageMuncher contro TextMuncher
 
 | Funzionalità | TextMuncher | PageMuncher |
@@ -78,8 +93,8 @@ PageMuncher automatizza l'acquisizione delle pagine in Kindle Cloud Reader e in 
 Richiede **Node.js >= 20**.
 
 ```bash
-git clone https://github.com/<your-username>/pagemuncher.git
-cd pagemuncher
+git clone https://github.com/vinogradovnet/PageMuncher.git
+cd PageMuncher
 npm ci
 npm test
 npm run pack

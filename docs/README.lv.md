@@ -11,6 +11,21 @@ PageMuncher automatizē lapu uztveri Kindle Cloud Reader un citos tīmekļa las�
 > **Juridiskais paziņojums un godīga lietošana**
 > Izmanto PageMuncher tikai personīgai mācībai, piezīmju veikšanai, pieejamības nodrošināšanai un grāmatām, kuras tev likumīgi pieder vai kuru kopēšanai tev ir atļauja. PageMuncher **ne** noņem DRM un nelejupielādē aizsargātus grāmatu failus; tas automatizē jau pārlūkā attēlotu lapu uztveri un veic lokālu OCR tavā datorā.
 
+## Juridiskie paziņojumi un lietošanas noteikumi
+
+PageMuncher tiek izplatīts saskaņā ar [MIT licenci](../LICENSE). Šī licence attiecas tikai uz PageMuncher pirmkodu, nevis uz dokumentiem, kurus programma apstrādā. Iekļautās trešo pušu komponentes saglabā savas licences: [trešo pušu licences](../THIRD_PARTY_NOTICES.md).
+
+Tu esi atbildīgs par tiesībām piekļūt, kopēt, pārveidot un eksportēt katru dokumentu. Grāmatas iegāde vai abonements pats par sevi nedod tiesības saturu reproducēt vai izplatīt. Neizmantojiet PageMuncher, lai pārkāptu autortiesības, likumu vai pakalpojuma lietošanas noteikumus, apietu DRM vai citus piekļuves ierobežojumus, apietu maksas saturu vai pieteikšanos vai izplatītu aizsargātu saturu bez atļaujas. PageMuncher nepiedāvā tiesības uz apstrādājamiem materiāliem.
+
+Pilnie noteikumi ir publicēti projekta tīmekļa vietnē:
+
+- [Privātuma politika](https://pagemuncher.org/privacy/)
+- [Lietošanas noteikumi](https://pagemuncher.org/terms/)
+
+PageMuncher ir neatkarīgs projekts. Tam nav saiknes ar Amazon, Google, OverDrive vai citu vietņu un pakalpojumu pārziņiem, un neviens no šiem uzņēmumiem nav to apstiprinājis vai pilnvarojis. Produktu nosaukumi tiek izmantoti tikai saderības norādīšanai. OCR rezultāti var saturēt kļūdas: pārbaudi svarīgo tekstu un saglabā oriģinālus. Pārlūka glabātuves vieta nav dublējums.
+
+**PROGRAMA TIEK SNIEGTA „TĀDA, KĀDA IR”, BEZ JEBKĀDĀM GARANTIJĀM. MAKSIMĀLĀ LIKUMA ATĻAUTAJĀ APMĒRĀ AUTORI UN TIESĪBU IEŅĒMĒJI NAV ATBILDĪGI PAR PRASĪBĀM, ZAUDĒJUMIEM, DATU ZAUDĒŠANU VAI CITĀM SAISTĪBĀM AR PROGRAMMU VAI TĀS IZMANTOŠANU.**
+
 ## PageMuncher pret TextMuncher
 
 | Iespēja | TextMuncher | PageMuncher |
@@ -78,8 +93,8 @@ PageMuncher automatizē lapu uztveri Kindle Cloud Reader un citos tīmekļa las�
 Nepieciešams **Node.js >= 20**.
 
 ```bash
-git clone https://github.com/<your-username>/pagemuncher.git
-cd pagemuncher
+git clone https://github.com/vinogradovnet/PageMuncher.git
+cd PageMuncher
 npm ci
 npm test
 npm run pack

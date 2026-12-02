@@ -11,6 +11,21 @@ PageMuncher automatizuje zachytávání stránek v Kindle Cloud Reader a další
 > **Právní upozornění a férové použití**
 > PageMuncher používejte pouze pro osobní studium, psaní poznámek, zpřístupnění obsahu a knihy, které legálně vlastníte nebo máte povolení je kopírovat. PageMuncher **neodstraňuje** DRM ani nestahuje chráněné soubory knih; automatizuje zachytávání obrazovky stránek, které již prohlížeč zobrazuje, a spouští lokální OCR ve vašem počítači.
 
+## Právní upozornění a podmínky použití
+
+PageMuncher je poskytován na základě [licence MIT](../LICENSE). Tato licence se vztahuje na zdrojový kód PageMuncher, nikoli na dokumenty zpracovávané softwarem. Přibalené komponenty třetích stran podléají svým vlastním licencím; viz [Oznámení třetích stran](../THIRD_PARTY_NOTICES.md).
+
+Za získání potřebných práv k přístupu, zachytávání, rozmnožování, převodu a exportu každého zpracovávaného dokumentu odpovídáte sami. Vlastnictví výtisku nebo čtenářské předplatné samo o sobě neuděluje právo na reprodukci ani další šíření. Nepoužívejte PageMuncher k porušování autorských práv, platných zákonů nebo podmínek služby, k obcházení DRM či jiných mechanismů řízení přístupu, k vyhýbání se platebním nebo přihlašovacím omezením ani k šíření chráněného obsahu bez oprávnění. PageMuncher neposkytuje žádná práva ke zpracovávaným materiálům.
+
+Úplné zásady jsou zveřejněny na webu projektu:
+
+- [Zásady ochrany soukromí](https://pagemuncher.org/privacy/)
+- [Podmínky použití](https://pagemuncher.org/terms/)
+
+PageMuncher je nezávislý projekt. Není spojen se společnostmi Amazon, Google, OverDrive ani s jinými provozovateli webů a služeb a není jimi schválen či autorizován. Názvy produktů se používají pouze k popisu kompatibility. Výsledky OCR mohou obsahovat chyby; ověřujte důležitý text a uchovávejte originály. Úložiště prohlížeče není zálohou.
+
+**SOFTWARE JE POSKYTOVÁN „TAK, JAK JE“, BEZ JAKÉKOLI ZÁRUKY, VÝSLOVNÉ NEBO PŘEDPOKLÁDANÉ, ZEJMÉNA VŠAK BEZ PŘEDPOKLÁDANÝCH ZÁRUK OBCHODOVATELNOSTI, VHODNOSTI PRO URČITÝ ÚČEL A NEPORUŠOVÁNÍ PRÁV. V MAXIMÁLNÍM ROZSAHU POVOLENÉM PRÁVEM AUTORI A DRŽITELÉ AUTORSKÝCH PRÁV NEODPOVÍDAJÍ ZA ŽÁDNÉ NÁROKY, ŠKODY, ZTRÁTU DAT ANI JINOU ODPOVĚDNOST VYPLÝVAJÍCÍ ZE SOFTWARU NEBO JEHO POUŽITÍ.**
+
 ## PageMuncher vs TextMuncher
 
 | Funkce | TextMuncher | PageMuncher |
@@ -78,8 +93,8 @@ PageMuncher automatizuje zachytávání stránek v Kindle Cloud Reader a další
 Vyžaduje **Node.js >= 20**.
 
 ```bash
-git clone https://github.com/<your-username>/pagemuncher.git
-cd pagemuncher
+git clone https://github.com/vinogradovnet/PageMuncher.git
+cd PageMuncher
 npm ci
 npm test
 npm run pack

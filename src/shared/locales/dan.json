@@ -134,7 +134,12 @@
     "ocrThisPage": "OCR denne side",
     "visionThisPage": "Genlæs med AI Vision",
     "saveEdits": "Gem redigeringer",
-    "pagesCountShort": "Sider"
+    "pagesCountShort": "Sider",
+    "legalShort": "Behandl kun indhold, du har ret til at bruge. Ingen DRM-omgåelse. Ikke tilknyttet Amazon eller andre læsetjenester.",
+    "legalNotice": "Behandl kun indhold, du har ret til at behandle. OCR kan indeholde fejl; kontrollér vigtig tekst. Lokal browserlagring er ikke en sikkerhedskopi.",
+    "privacyLink": "Privatliv",
+    "termsLink": "Vilkår",
+    "noticesLink": "Tredjepartslicenser"
   },
   "hud": {
     "ready": "PageMuncher er klar",

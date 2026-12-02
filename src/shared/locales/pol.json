@@ -134,7 +134,12 @@
     "ocrThisPage": "Wykonaj OCR tej strony",
     "visionThisPage": "Ponowny odczyt AI Vision",
     "saveEdits": "Zapisz zmiany",
-    "pagesCountShort": "Strony"
+    "pagesCountShort": "Strony",
+    "legalShort": "Przetwarzaj tylko treści, do których masz prawa. Program nie obchodzi DRM. Nie jest powiązany z Amazon ani innymi serwisami czytelniczymi.",
+    "legalNotice": "Przetwarzaj tylko treści, do których masz prawa. OCR może zawierać błędy; sprawdzaj ważny tekst. Lokalne dane przeglądarki nie są kopią zapasową.",
+    "privacyLink": "Prywatność",
+    "termsLink": "Warunki",
+    "noticesLink": "Licencje stron trzecich"
   },
   "hud": {
     "ready": "PageMuncher gotowy",

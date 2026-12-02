@@ -134,7 +134,12 @@
     "damageFlags": " · Indicadores: {reasons}",
     "ocrThisPage": "Aplicar OCR a esta página",
     "visionThisPage": "Volver a leer con AI Vision",
-    "saveEdits": "Guardar cambios"
+    "saveEdits": "Guardar cambios",
+    "legalShort": "Procesa solo contenido que tengas derecho a usar. No evita DRM. Sin afiliación con Amazon u otros servicios de lectura.",
+    "legalNotice": "Procesa solo contenido que tengas derecho a procesar. El OCR puede contener errores; revisa los textos importantes. El almacenamiento local no es una copia de seguridad.",
+    "privacyLink": "Privacidad",
+    "termsLink": "Términos",
+    "noticesLink": "Licencias de terceros"
   },
   "hud": {
     "ready": "PageMuncher listo",

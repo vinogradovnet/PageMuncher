@@ -2,9 +2,9 @@
 
 The repository contains both the Chrome extension and the public website. Cloudflare Pages builds the website directly from GitHub; the domain `pagemuncher.org` is registered at Cloudflare Registrar.
 
-## Before first deploy
+## Repository
 
-Replace the placeholder `OWNER` in `site/index.html` GitHub links (`https://github.com/OWNER/pagemuncher`) with your GitHub username or organization after creating the repository.
+Canonical repository: `https://github.com/vinogradovnet/PageMuncher`. Make sure public links in `site/` point to it before deploying.
 
 ## Build settings
 
@@ -23,13 +23,13 @@ Cloudflare runs the build command, then publishes the contents of `dist/site`. D
 1. Open the Pages project → **Custom domains**.
 2. Add `pagemuncher.org` and `www.pagemuncher.org`.
 3. Cloudflare creates the DNS records and TLS certificate because the zone is already active.
-4. After deployment, verify `https://pagemuncher.org/`, `/extract/`, and `/privacy/`.
+4. After deployment, verify `https://pagemuncher.org/`, `/extract/`, `/privacy/`, and `/terms/`.
 
 ## Pages Function
 
-`site/functions/[[path]].js` serves the English landing page under locale prefixes (`/ru/`, `/lv/`, `/de/`, etc.) until localized website copy is published. It also preserves `/extract/` and `/privacy/` beneath those prefixes. The OCR Studio itself uses the bundled 18-language interface.
+`site/functions/[[path]].js` serves the English landing page under locale prefixes (`/ru/`, `/lv/`, `/de/`, etc.) until localized website copy is published. It also preserves `/extract/`, `/privacy/`, and `/terms/` beneath those prefixes. The OCR Studio itself uses the bundled 18-language interface.
 
-The Function is optional for the English site: without Pages Functions, `/`, `/extract/`, and `/privacy/` still work. Cloudflare includes `functions/` in the build output but does not publish it as static content.
+The Function is optional for the English site: without Pages Functions, `/`, `/extract/`, `/privacy/`, and `/terms/` still work. Cloudflare includes `functions/` in the build output but does not publish it as static content.
 
 ## Security headers
 

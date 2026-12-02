@@ -134,7 +134,12 @@
     "damageFlags": " · Indicateurs : {reasons}",
     "ocrThisPage": "Lancer l’OCR sur cette page",
     "visionThisPage": "Relire avec AI Vision",
-    "saveEdits": "Enregistrer les modifications"
+    "saveEdits": "Enregistrer les modifications",
+    "legalShort": "Traitez uniquement les contenus que vous avez le droit d’utiliser. Aucun contournement des DRM. Aucun lien avec Amazon ou d’autres services de lecture.",
+    "legalNotice": "Traitez uniquement les contenus que vous avez le droit de traiter. L’OCR peut contenir des erreurs ; vérifiez les textes importants. Le stockage local n’est pas une sauvegarde.",
+    "privacyLink": "Confidentialité",
+    "termsLink": "Conditions",
+    "noticesLink": "Licences tierces"
   },
   "hud": {
     "ready": "PageMuncher prêt",

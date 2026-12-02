@@ -11,6 +11,21 @@ PageMuncher automatiseert het vastleggen van pagina's in Kindle Cloud Reader en 
 > **Juridische kennisgeving en fair use**
 > Gebruik PageMuncher alleen voor persoonlijke studie, aantekeningen, toegankelijkheid en boeken die je rechtmatig bezit of mag kopiëren. PageMuncher verwijdert **geen** DRM en downloadt geen beschermde boekbestanden; het automatiseert het vastleggen van pagina's die al in je browser worden weergegeven en voert lokale OCR op je computer uit.
 
+## Juridische kennisgevingen en voorwaarden
+
+PageMuncher wordt aangeboden onder de [MIT-licentie](../LICENSE). Die licentie geldt voor de broncode van PageMuncher, niet voor documenten die door de software worden verwerkt. Meegeleverde componenten van derden blijven onder hun eigen licenties vallen; zie [Kennisgevingen van derden](../THIRD_PARTY_NOTICES.md).
+
+Je bent zelf verantwoordelijk voor het hebben van de nodige rechten om documenten die je verwerkt te openen, vast te leggen, te vermenigvuldigen, te converteren en te exporteren. Het bezit van een exemplaar of een leesabonnement geeft op zichzelf geen recht op reproductie of herdistributie. Gebruik PageMuncher niet om inbreuk te maken op auteursrechten, de toepasselijke wetgeving of de voorwaarden van een dienst te schenden, DRM of andere toegangscontroles te omzeilen, betaalmuur- of inlogbeperkingen te ontwijken, of beschermde inhoud zonder toestemming te herdistribueren. PageMuncher verleent geen rechten op de materialen die je verwerkt.
+
+De volledige beleidsregels zijn gepubliceerd op de website van het project:
+
+- [Privacybeleid](https://pagemuncher.org/privacy/)
+- [Gebruiksvoorwaarden](https://pagemuncher.org/terms/)
+
+PageMuncher is onafhankelijk en is niet verbonden met, goedgekeurd door of geautoriseerd door Amazon, Google, OverDrive of andere exploitanten van websites of diensten. Productnamen worden alleen gebruikt om compatibiliteit te beschrijven. OCR-resultaten kunnen fouten bevatten; controleer belangrijke tekst en bewaar je originelen. Browseropslag is geen back-up.
+
+**DE SOFTWARE WORDT “AS IS” GELEVERD, ZONDER ENIGE GARANTIE, EXPLICIET OF IMPLICIET, MET INBEGRIP VAN, MAAR NIET BEPERKT TOT, DE IMPLICIETE GARANTIES VAN VERKOOPBAARHEID, GESCHIKTHEID VOOR EEN BEPAALD DOEL EN NIET-INBREUK. VOOR ZOVER MAXIMAAL TOEGESTAAN DOOR DE WET ZIJN DE AUTEURS EN RECHTHEBBENDEN NIET AANSPRAKELIJK VOOR ENIGE VORDERING, SCHADE, DATAVERLIES OF ANDERE AANSPRAKELIJKHEID DIE VOORTVLOEIT UIT DE SOFTWARE OF HET GEBRUIK ERVAN.**
+
 ## PageMuncher versus TextMuncher
 
 | Functie | TextMuncher | PageMuncher |
@@ -78,8 +93,8 @@ PageMuncher automatiseert het vastleggen van pagina's in Kindle Cloud Reader en 
 Vereist **Node.js >= 20**.
 
 ```bash
-git clone https://github.com/<your-username>/pagemuncher.git
-cd pagemuncher
+git clone https://github.com/vinogradovnet/PageMuncher.git
+cd PageMuncher
 npm ci
 npm test
 npm run pack

@@ -11,6 +11,21 @@ PageMuncher automatyzuje przechwytywanie stron w Kindle Cloud Reader i innych cz
 > **Informacja prawna i dotycząca dozwolonego użytku**
 > Używaj PageMuncher wyłącznie do osobistej nauki, robienia notatek, zapewniania dostępności i pracy z książkami, które legalnie posiadasz lub masz zezwolenie na ich kopiowanie. PageMuncher **nie** usuwa DRM ani nie pobiera chronionych plików książek; automatyzuje przechwytywanie stron już wyświetlonych w przeglądarce i wykonuje lokalne OCR na Twoim komputerze.
 
+## Informacje prawne i warunki użytkowania
+
+PageMuncher jest udostępniany na podstawie [licencji MIT](../LICENSE). Licencja ta dotyczy kodu źródłowego PageMuncher, a nie dokumentów przetwarzanych przez oprogramowanie. Dołączone komponenty osób trzecich pozostają objęte własnymi licencjami; zobacz [Licencje stron trzecich](../THIRD_PARTY_NOTICES.md).
+
+Użytkownik odpowiada za posiadanie niezbędnych praw do dostępu, przechwytywania, powielania, konwertowania i eksportowania każdego przetwarzanego dokumentu. Posiadanie egzemplarza lub subskrypcja czytelnicza same w sobie nie przyznają prawa do reprodukcji ani redystrybucji. Nie używaj PageMuncher do naruszania praw autorskich, obowiązującego prawa lub warunków świadczenia usług, obchodzenia DRM lub innych mechanizmów kontroli dostępu, omijania płatnego dostępu lub ograniczeń logowania ani do rozpowszechniania treści chronionych bez upoważnienia. PageMuncher nie przyznaje praw do przetwarzanych materiałów.
+
+Pełne zasady zostały opublikowane w serwisie projektu:
+
+- [Polityka prywatności](https://pagemuncher.org/privacy/)
+- [Warunki korzystania](https://pagemuncher.org/terms/)
+
+PageMuncher jest niezależnym projektem. Nie jest powiązany z Amazon, Google, OverDrive ani innymi operatorami witryn i usług, nie jest przez nich zatwierdzony ani autoryzowany. Nazwy produktów służą wyłącznie do opisu zgodności. Wyniki OCR mogą zawierać błędy; sprawdzaj ważny tekst i zachowuj oryginały. Pamięć przeglądarki nie zastępuje kopii zapasowej.
+
+**OPROGRAMOWANIE JEST DOSTARCZANE „TAK, JAK JEST”, BEZ JAKIEJKOLWIEK GWARANCJI, WYRAŹNEJ LUB DOROZUMIANEJ, W TYM MIĘDZY INNYMI DOROZUMIANYCH GWARANCJI HANDLOWOŚCI, PRZYDATNOŚCI DO OKREŚLONEGO CELU I NIENARUSZANIA PRAW. W MAKSYMALNYM ZAKRESIE DOZWOLONYM PRZEZ PRAWO AUTORZY I POSIADACZE PRAW AUTORSKICH NIE PONOSZĄ ODPOWIEDZIALNOŚCI ZA JAKIEKOLWIEK ROSZCZENIA, SZKODY, UTRATĘ DANYCH LUB INNĄ ODPOWIEDZIALNOŚĆ WYNIKAJĄCĄ Z OPROGRAMOWANIA LUB JEGO KORZYSTANIA.**
+
 ## PageMuncher kontra TextMuncher
 
 | Funkcja | TextMuncher | PageMuncher |
@@ -78,8 +93,8 @@ PageMuncher automatyzuje przechwytywanie stron w Kindle Cloud Reader i innych cz
 Wymagane **Node.js >= 20**.
 
 ```bash
-git clone https://github.com/<your-username>/pagemuncher.git
-cd pagemuncher
+git clone https://github.com/vinogradovnet/PageMuncher.git
+cd PageMuncher
 npm ci
 npm test
 npm run pack

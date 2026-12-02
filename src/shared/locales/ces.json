@@ -134,7 +134,12 @@
     "ocrThisPage": "Provést OCR této stránky",
     "visionThisPage": "Opětovné načtení AI Vision",
     "saveEdits": "Uložit úpravy",
-    "pagesCountShort": "Strany"
+    "pagesCountShort": "Strany",
+    "legalShort": "Zpracovávej pouze obsah, k jehož použití máš oprávnění. Program neobchází DRM. Není spojen s Amazon ani jinými čtečskými službami.",
+    "legalNotice": "Zpracovávej pouze obsah, k jehož zpracování máš oprávnění. OCR může obsahovat chyby; důležitý text ověř. Místní úložiště prohlížeče není zálohou.",
+    "privacyLink": "Soukromí",
+    "termsLink": "Podmínky",
+    "noticesLink": "Licence třetích stran"
   },
   "hud": {
     "ready": "PageMuncher je připraven",

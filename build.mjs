@@ -7,6 +7,7 @@ import zlib from 'node:zlib';
 
 const ROOT = process.cwd();
 const OUT = path.join(ROOT, 'dist', 'extension');
+const OUT_DIR = path.join(ROOT, 'dist', 'cws');
 
 function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });
@@ -38,11 +39,12 @@ function pngChunk(type, data) {
   return Buffer.concat([lenBuf, typeBuf, data, crcBuf]);
 }
 
-function renderIconPng(size) {
+function renderIconPng(size, inset = 0) {
+  const artSize = size - inset * 2;
   const stride = size * 4 + 1;
   const raw = Buffer.alloc(stride * size);
 
-  const radius = size * 0.22;
+  const radius = artSize * 0.22;
   const inRoundedRect = (x, y, x0, y0, w, h, r) => {
     const cx = Math.max(x0 + r, Math.min(x, x0 + w - r));
     const cy = Math.max(y0 + r, Math.min(y, y0 + h - r));
@@ -55,10 +57,10 @@ function renderIconPng(size) {
     raw[y * stride] = 0; // filter None
     for (let x = 0; x < size; x++) {
       const idx = y * stride + 1 + x * 4;
-      const nx = (x + 0.5) / size;
-      const ny = (y + 0.5) / size;
+      const nx = (x - inset + 0.5) / artSize;
+      const ny = (y - inset + 0.5) / artSize;
 
-      if (!inRoundedRect(x + 0.5, y + 0.5, 0, 0, size, size, radius)) {
+      if (x < inset || x >= size - inset || y < inset || y >= size - inset || !inRoundedRect(x + 0.5, y + 0.5, inset, inset, artSize, artSize, radius)) {
         raw[idx] = 0; raw[idx + 1] = 0; raw[idx + 2] = 0; raw[idx + 3] = 0;
         continue;
       }
@@ -150,6 +152,8 @@ async function run() {
 
   // 2. Copy static extension files
   copyFile(path.join(ROOT, 'manifest.json'), path.join(OUT, 'manifest.json'));
+  copyFile(path.join(ROOT, 'LICENSE'), path.join(OUT, 'LICENSE.txt'));
+  copyFile(path.join(ROOT, 'THIRD_PARTY_NOTICES.md'), path.join(OUT, 'THIRD_PARTY_NOTICES.txt'));
   copyFile(path.join(ROOT, 'src/popup/popup.html'), path.join(OUT, 'popup.html'));
   copyFile(path.join(ROOT, 'src/popup/popup.css'), path.join(OUT, 'popup.css'));
   copyFile(path.join(ROOT, 'src/studio/studio.html'), path.join(OUT, 'studio.html'));
@@ -210,6 +214,9 @@ async function run() {
     throw new Error(`Missing LiberationSans-Regular.ttf in ${fontCandidates.join(' or ')}`);
   }
 
+  // Chrome Web Store listing icon: 96x96 artwork inside a 128x128 transparent canvas.
+  fs.mkdirSync(path.join(OUT_DIR, 'store'), { recursive: true });
+  fs.writeFileSync(path.join(OUT_DIR, 'store', 'icon-128.png'), renderIconPng(128, 16));
   console.log(`Built PageMuncher extension -> ${OUT}`);
 }
 

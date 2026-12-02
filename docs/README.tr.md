@@ -11,6 +11,21 @@ PageMuncher, Kindle Cloud Reader ve diğer web okuyucularında sayfa yakalamayı
 > **Yasal ve Adil Kullanım Bildirimi**
 > PageMuncher'ı yalnızca kişisel çalışma, not alma, erişilebilirlik ve yasal olarak sahip olduğunuz veya kopyalama izniniz olan kitaplar için kullanın. PageMuncher DRM'yi **kaldırmaz** ve korunan kitap dosyalarını indirmez; tarayıcınızda zaten görüntülenen sayfaların ekran yakalamasını otomatikleştirir ve makinenizde yerel OCR çalıştırır.
 
+## Yasal Bildirimler ve Kullanım Koşulları
+
+PageMuncher [MIT lisansı](../LICENSE) altında dağıtılır. Bu lisans yalnızca PageMuncher kaynak kodunu kapsar; uygulamanın işledtiği belgeleri kapsamaz. Üçüncü taraf bileşenler kendi lisanslarını korur: [üçüncü taraf lisansları](../THIRD_PARTY_NOTICES.md).
+
+Her belgeye erişim, kopyalama, dönüştürme ve dışa aktarma haklarından siz sorumlusunuz. Bir kitabı satın almak veya abone olmak tek başına içeriği çoğaltma veya dağıtma hakkı vermez. PageMuncher'ı telif hakkı, yasa veya hizmet kullanım koşullarını ihlal etmek, DRM'yi veya diğer erişim kısıtlamalarını aşmak, ücretli içeriği veya giriş ekranını atlamak ya da izinsiz korumalı içerik dağıtmak için kullanmayın. PageMuncher işlenen materyaller üzerinde herhangi bir hak vermez.
+
+Koşulların tamamı proje web sitesinde yayınlanmıştır:
+
+- [Gizlilik Politikası](https://pagemuncher.org/privacy/)
+- [Kullanım Koşulları](https://pagemuncher.org/terms/)
+
+PageMuncher bağımsız bir projedir. Amazon, Google, OverDrive veya diğer site ve hizmet işletmecileriyle bağlantılı değildir ve onlar tarafından onaylanmış veya yetkilendirilmiş değildir. Ürün adları yalnızca uyumluluğu belirtmek için kullanılır. OCR sonuçları hatalar içerebilir: önemli metni doğrulayın ve orijinallerini saklayın. Tarayıcı depolama alanı yedeklemenin yerini tutmaz.
+
+**PROGRAM "OLDUĞU GİBİ", HİÇBİR GARANTİ OLMAKSIZIN SUNULUR. YASANIN İZİN VERDİĞİ AZAMİ ÖLÇÜDE YAZARLAR VE TELİF HAKKI SAHİPLERİ PROGRAMDAN VEYA PROGRAMIN KULLANIMINDAN KAYNAKLANAN İDDİALAR, ZARARLAR, VERİ KAYBI VEYA DİĞER YÜKÜMLÜLÜKLER İÇİN SORUMLU DEĞİLDİR.**
+
 ## PageMuncher ve TextMuncher Karşılaştırması
 
 | Özellik | TextMuncher | PageMuncher |
@@ -78,8 +93,8 @@ PageMuncher, Kindle Cloud Reader ve diğer web okuyucularında sayfa yakalamayı
 **Node.js >= 20** gereklidir.
 
 ```bash
-git clone https://github.com/<your-username>/pagemuncher.git
-cd pagemuncher
+git clone https://github.com/vinogradovnet/PageMuncher.git
+cd PageMuncher
 npm ci
 npm test
 npm run pack

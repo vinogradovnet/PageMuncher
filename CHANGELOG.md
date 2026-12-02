@@ -2,17 +2,20 @@
 
 All notable changes to PageMuncher are documented in this file.
 
-## [1.1.1] - 2026-12-01
+## [1.1.1] - 2026-12-02
 
 ### Added
 - Bundled `LiberationSans-Regular.ttf` (SIL OFL 1.1) in `assets/fonts/` so `npm run build` works identically on Linux, macOS, Windows, and GitHub Actions without system font dependencies.
 - GitHub repository files: English `README.md` + 17 localized READMEs in `docs/README.<lang>.md` (all 18 UI languages with cross-links), `LICENSE` (MIT), `THIRD_PARTY_NOTICES.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `.gitignore`, and GitHub Actions workflows (`ci.yml`, `release.yml`).
-- Public website (`site/`) and build script (`npm run build:site` → `dist/site/`) for Cloudflare Pages (`pagemuncher.org`): landing page with EN/RU copy and 18-language switcher, live local-first OCR Studio at `/extract/` sharing `src/studio/studio.js` via `src/shared/runtime.js`, `/privacy/`, CSP `_headers`, `robots.txt`, `sitemap.xml`, Pages Function `site/functions/[[path]].js`, and `docs/DEPLOY.md`.
+- Public website (`site/`) and build script (`npm run build:site` → `dist/site/`) for Cloudflare Pages (`pagemuncher.org`): landing page with EN/RU copy and 18-language switcher, live local-first OCR Studio at `/extract/` sharing `src/studio/studio.js` via `src/shared/runtime.js`, `/privacy/`, `/terms/`, CSP `_headers`, `robots.txt`, `sitemap.xml`, Pages Function `site/functions/[[path]].js`, and `docs/DEPLOY.md`.
+- Public Terms of Use at `/terms/`, updated privacy disclosures for local storage and optional Vision AI, Chrome Web Store User Data Policy / Limited Use statement, and legal notices in the web Studio, landing page and all 18 READMEs.
+- `npm run pack:cws` and `npm run verify:cws` producing `dist/cws/pagemuncher-cws-v<version>.zip` with `manifest.json` at the archive root, bundled license files, and a separate `128x128` store icon with transparent padding; plus `docs/CHROME_WEB_STORE.md` and automated legal/CWS metadata tests.
 
 ### Fixed
 - Restored missing `studio.textTab` localization key across all 18 UI locales and added an automated test verifying every `data-i18n*` attribute in HTML exists in `en.json`.
 
 ### Changed
+- Extension display name updated to `PageMuncher — OCR & Text Extractor for Kindle`; manifest short description is 114 characters and avoids competing brand names.
 - Default fallback UI locale for unrecognized browser languages changed from `ru` to `en` (all 18 supported languages continue to auto-detect from `navigator.languages`).
 - Removed 5 unused duplicate locale alias JSON files (`eng.json`, `lv.json`, `pt.json`, `nb.json`, `nn.json`) already handled via `BROWSER_TO_TESSERACT` mapping in `src/shared/i18n.js`.
 

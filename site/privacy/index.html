@@ -3,29 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Privacy — PageMuncher</title>
-  <meta name="description" content="PageMuncher processes your files locally. No account, telemetry or server-side document storage.">
+  <title>Privacy Policy — PageMuncher</title>
+  <meta name="description" content="How PageMuncher handles documents, browser storage, OCR models and optional Vision AI requests.">
   <link rel="canonical" href="https://pagemuncher.org/privacy/">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/site.css">
 </head>
 <body>
-  <header class="site-header"><a class="wordmark" href="/">PageMuncher<span>.</span></a><a class="header-link" href="/extract/">Open Extract</a></header>
+  <header class="site-header"><a class="wordmark" href="/">PageMuncher<span>.</span></a><nav><a class="header-link" href="/terms/">Terms</a> · <a class="header-link" href="/extract/">Open Extract</a></nav></header>
   <main class="legal">
-    <p class="eyebrow">Privacy policy · 1 December 2026</p>
+    <p class="eyebrow">Privacy policy · Updated 2 December 2026</p>
     <h1>Your pages stay yours.</h1>
-    <p>PageMuncher is a local-first tool. Images, EPUB files, extracted text and OCR results are processed in your browser. PageMuncher does not require an account and does not send document contents to a PageMuncher server.</p>
-    <h2>What stays on your device</h2>
-    <p>The website at pagemuncher.org/extract/ stores books, page images, OCR text, settings and downloaded language models in your browser's IndexedDB. The Chrome extension uses its own browser storage. Clearing site data or extension storage removes these files.</p>
+    <p>PageMuncher is a local-first document and OCR tool. This policy covers the PageMuncher Chrome extension and the website at pagemuncher.org. “Documents” means the images, EPUB files, ZIP archives, page captures, extracted text, OCR results and metadata you provide or create.</p>
+
+    <h2>Default processing and storage</h2>
+    <p>PageMuncher does not require an account. Documents are processed in your browser and stored in its IndexedDB storage under <code>pagemuncher_db</code>. This includes book metadata, page images, recognized text, Vision AI settings and the Studio language choice. The extension separately stores its interface language in <code>chrome.storage.local</code>. Browser storage is not a backup: clearing site data or extension storage, uninstalling the extension, using private browsing or clearing browser data can permanently remove it. Export anything you want to keep.</p>
+    <p>The extension and website have separate storage. Clearing one does not clear the other.</p>
+
     <h2>Network requests</h2>
-    <p>English and Russian OCR models are included with the application. Selecting another language downloads its Tesseract model from the jsDelivr CDN once; subsequent recognition can use the cached model. The site itself is served by Cloudflare.</p>
+    <p>English and Russian OCR models, the OCR engine, worker and PDF font are included with the application. Selecting another language downloads its Tesseract language model from the jsDelivr CDN once; subsequent runs can use the cached model. The request identifies your IP address and browser user agent to jsDelivr. The website is served by Cloudflare, which may process standard request logs such as IP address, user agent and requested URL to deliver and protect the service.</p>
+    <p>Loading a third-party website, including Kindle Cloud Reader, is subject to that website's own privacy policy. A content script may be present on supported reader pages, but page capture starts only when you initiate it.</p>
+
     <h2>Optional Vision AI</h2>
-    <p>Vision AI is disabled by default. If you enable it and save an endpoint and API key, only the problem pages you choose to re-read are sent directly to that endpoint. Local Ollama keeps this processing on your device. API keys are stored in your browser and are not sent to PageMuncher.</p>
-    <h2>Cookies and analytics</h2>
-    <p>PageMuncher sets no advertising cookies and includes no analytics or telemetry scripts. Hosting providers may process standard request logs, such as IP address and user agent, to deliver and protect the site.</p>
-    <h2>Your choices</h2>
-    <p>Use the Clear all storage control in Extract, delete individual books, or clear this site's data in your browser settings. To ask about this policy, open an issue in the project's public GitHub repository.</p>
-    <p><a href="/">Back to PageMuncher</a> · <a href="/extract/">Open Extract</a></p>
+    <p>Vision AI is disabled by default. When you configure an endpoint, its address and model are saved locally in IndexedDB. An API key, if entered, is also saved locally in IndexedDB; it is not encrypted by PageMuncher and is not sent to a PageMuncher server. Do not use a shared browser profile if you do not want other users of that profile to access saved settings.</p>
+    <p>If you run Vision AI, PageMuncher sends the selected page image and, in Hybrid mode, its draft OCR text directly to the endpoint you configured. Selecting “Re-read problem pages” sends all currently flagged pages with images; re-reading one page sends that page. A local Ollama endpoint can keep processing on your device. A remote provider receives those documents and handles them under its own terms and privacy policy. Review your provider's retention and model-training settings before sending sensitive material.</p>
+    <p>PageMuncher does not control third-party endpoints and does not guarantee their security, availability or data practices.</p>
+
+    <h2>Cookies, analytics and advertising</h2>
+    <p>PageMuncher sets no advertising cookies and includes no analytics or telemetry scripts. It does not sell documents or personal data, and it does not use document contents for advertising. Hosting and optional AI providers process data only as described above.</p>
+
+    <h2>Chrome Web Store User Data Policy</h2>
+    <p><strong>The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.</strong></p>
+
+    <h2>Your choices and deletion</h2>
+    <p>Use “Clear all storage” in the Studio, delete an individual book, or clear this site's data and the extension's storage in your browser settings. These actions remove locally stored documents and settings. They do not delete copies you exported or copies already sent to an optional Vision provider; contact that provider separately about its copies.</p>
+
+    <h2>Children</h2>
+    <p>PageMuncher is not directed to children under 13 and does not knowingly collect personal information from them.</p>
+
+    <h2>Changes and contact</h2>
+    <p>Material changes to this policy will be dated on this page. Questions can be submitted via <a href="https://github.com/vinogradovnet/PageMuncher/issues" target="_blank" rel="noopener">GitHub Issues</a> or through the support contact listed in the Chrome Web Store listing.</p>
+    <p><a href="/">Back to PageMuncher</a> · <a href="/terms/">Terms of use</a> · <a href="/extract/">Open Extract</a></p>
   </main>
 </body>
 </html>

@@ -134,7 +134,12 @@
     "damageFlags": " · Flags: {reasons}",
     "ocrThisPage": "OCR this page",
     "visionThisPage": "AI Vision re-read",
-    "saveEdits": "Save edits"
+    "saveEdits": "Save edits",
+    "legalShort": "Process only content you have the right to use. No DRM bypass. Not affiliated with Amazon or other reader services.",
+    "legalNotice": "Use only content you have the right to process. OCR may contain errors; verify important text. Local browser storage is not a backup.",
+    "privacyLink": "Privacy",
+    "termsLink": "Terms",
+    "noticesLink": "Third-party notices"
   },
   "hud": {
     "ready": "PageMuncher ready",

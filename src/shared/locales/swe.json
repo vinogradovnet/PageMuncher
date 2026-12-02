@@ -134,7 +134,12 @@
     "ocrThisPage": "Kör OCR på den här sidan",
     "visionThisPage": "Läs igen med AI Vision",
     "saveEdits": "Spara ändringar",
-    "pagesCountShort": "Sidor"
+    "pagesCountShort": "Sidor",
+    "legalShort": "Bearbeta endast innehåll du har rätt att använda. Ingen DRM-kringgående. Inte knuten till Amazon eller andra lästjänster.",
+    "legalNotice": "Bearbeta endast innehåll du har rätt att bearbeta. OCR kan innehålla fel; kontrollera viktig text. Lokal webbläsarlagring är ingen säkerhetskopia.",
+    "privacyLink": "Integritet",
+    "termsLink": "Villkor",
+    "noticesLink": "Tredjepartslicenser"
   },
   "hud": {
     "ready": "PageMuncher är redo",

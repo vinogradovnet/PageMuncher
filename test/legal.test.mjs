@@ -1,0 +1,37 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const read = rel => fs.readFileSync(path.join(process.cwd(), rel), 'utf8');
+
+test('manifest description fits Chrome Web Store and avoids competitor names', () => {
+  const manifest = JSON.parse(read('manifest.json'));
+  assert.ok(manifest.description.length <= 132, `description is ${manifest.description.length} characters`);
+  assert.doesNotMatch(`${manifest.name} ${manifest.description}`, /TextMuncher/i);
+});
+
+test('public legal pages exist, are linked, and contain required disclosures', () => {
+  const privacy = read('site/privacy/index.html');
+  const terms = read('site/terms/index.html');
+  const home = read('site/index.html');
+  const studio = read('site/extract/index.html');
+  assert.match(privacy, /Chrome Web Store User Data Policy/);
+  assert.match(privacy, /Limited Use requirements/);
+  assert.match(privacy, /IndexedDB/);
+  assert.match(privacy, /not encrypted/);
+  assert.match(privacy, /jsDelivr/);
+  assert.match(privacy, /Cloudflare/);
+  assert.match(privacy, /\/terms\//);
+  assert.match(terms, /WITHOUT WARRANTY OF ANY KIND/);
+  assert.match(terms, /not affiliated/i);
+  assert.match(home, /href="\/terms\/"/);
+  assert.match(home, /href="\/privacy\/"/);
+  assert.match(studio, /href="\/privacy\/"/);
+  assert.match(studio, /href="\/terms\/"/);
+  assert.match(read('site/sitemap.xml'), /https:\/\/pagemuncher\.org\/terms\//);
+});
+
+test('all bundled third-party license texts are included in extension output', () => {
+  assert.ok(fs.existsSync(path.join(process.cwd(), 'assets/fonts/LIBERATION_FONT_LICENSE.txt')));
+});

@@ -11,6 +11,21 @@ PageMuncher automatisiert die Seitenerfassung in Kindle Cloud Reader und anderen
 > **Rechtlicher Hinweis und faire Nutzung**
 > Verwende PageMuncher nur zum persönlichen Lernen, für Notizen, zur Barrierefreiheit und für Bücher, die du rechtmäßig besitzt oder kopieren darfst. PageMuncher entfernt **kein** DRM und lädt keine geschützten Buchdateien herunter; es automatisiert die Bildschirmaufnahme von Seiten, die bereits in deinem Browser gerendert sind, und führt OCR lokal auf deinem Rechner aus.
 
+## Rechtliche Hinweise und Bedingungen
+
+PageMuncher wird unter der [MIT-Lizenz](../LICENSE) bereitgestellt. Diese Lizenz gilt für den Quellcode von PageMuncher, nicht für die Dokumente, die mit der Software verarbeitet werden. Mitgelieferte Komponenten von Drittanbietern stehen weiterhin unter ihren jeweiligen Lizenzen; siehe [Hinweise zu Drittanbietern](../THIRD_PARTY_NOTICES.md).
+
+Du bist dafür verantwortlich, die erforderlichen Rechte zum Zugriff auf sowie zum Erfassen, Vervielfältigen, Konvertieren und Exportieren jedes Dokuments zu besitzen, das du verarbeitest. Der Besitz eines Exemplars oder ein Leseabonnement begründet für sich allein noch kein Recht zur Vervielfältigung oder Weiterverbreitung. Verwende PageMuncher nicht, um Urheberrechte zu verletzen, geltendes Recht oder Nutzungsbedingungen eines Dienstes zu verletzen, DRM oder andere Zugriffskontrollen zu umgehen, Bezahlschranken oder Anmeldebeschränkungen zu umgehen oder geschützte Inhalte ohne Genehmigung weiterzuverbreiten. PageMuncher gewährt keine Rechte an den von dir verarbeiteten Materialien.
+
+Die vollständigen Richtlinien sind auf der Projektwebsite veröffentlicht:
+
+- [Datenschutzerklärung](https://pagemuncher.org/privacy/)
+- [Nutzungsbedingungen](https://pagemuncher.org/terms/)
+
+PageMuncher ist unabhängig und steht in keiner Verbindung zu Amazon, Google, OverDrive oder anderen Betreibern von Websites oder Diensten und wird von diesen weder unterstützt noch autorisiert. Produktnamen werden nur zur Beschreibung der Kompatibilität verwendet. OCR-Ergebnisse können Fehler enthalten; überprüfe wichtige Texte und bewahre deine Originale auf. Der Browserspeicher ist kein Backup.
+
+**DIE SOFTWARE WIRD „WIE BESEHEN“ BEREITGESTELLT, OHNE JEGLICHE AUSDRÜCKLICHE ODER STILLSCHWEIGENDE GARANTIE, EINSCHLIESSLICH, ABER NICHT BESCHRÄNKT AUF DIE STILLSCHWEIGENDEN GARANTIEN DER MARKTGÄNGIGKEIT, EIGNUNG FÜR EINEN BESTIMMTEN ZWECK UND NICHTVERLETZUNG. IM MAXIMAL GESETZLICH ZULÄSSIGEN UMFANG HAFTEN DIE AUTOREN UND URHEBERRECHTSINHABER NICHT FÜR ANSPRÜCHE, SCHÄDEN, DATENVERLUSTE ODER SONSTIGE HAFTUNG, DIE AUS DER SOFTWARE ODER IHRER NUTZUNG ENTSTEHEN.**
+
 ## PageMuncher vs. TextMuncher
 
 | Funktion | TextMuncher | PageMuncher |
@@ -78,8 +93,8 @@ PageMuncher automatisiert die Seitenerfassung in Kindle Cloud Reader und anderen
 Erfordert **Node.js >= 20**.
 
 ```bash
-git clone https://github.com/<your-username>/pagemuncher.git
-cd pagemuncher
+git clone https://github.com/vinogradovnet/PageMuncher.git
+cd PageMuncher
 npm ci
 npm test
 npm run pack
