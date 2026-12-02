@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "chooseLang": "Dil seçin",
+    "langNote": "Statik yerelleştirilmiş sayfalar 18 dilin tamamında kullanılabilir."
+  },
+  "home": {
+    "title": "PageMuncher — sayfalarınız, metniniz",
+    "description": "PageMuncher; ücretsiz, sınırsız ve yerel öncelikli bir Chrome uzantısıdır. Web okuyucuları yakalayın, sayfaları cihazınızda tanıyın ve temiz metni dışa aktarın.",
+    "brandAria": "PageMuncher ana sayfası",
+    "skip": "İçeriğe geç",
+    "mainNav": "Ana gezinme",
+    "navHow": "Nasıl çalışır",
+    "navCompare": "Karşılaştırma",
+    "navPrivacy": "Gizlilik",
+    "navFaq": "Sık sorulan sorular",
+    "githubLabel": "GitHub",
+    "repoLink": "GitHub üzerinde PageMuncher kaynak kodu",
+    "openStudio": "OCR Studio'yu aç",
+    "heroTitle": "Sizin sayfalarınız.<br><em>Sizin metniniz.</em>",
+    "heroCopy": "Web okuyucularını, ekran görüntülerini ve EPUB dosyalarını temiz, aranabilir metne dönüştürün. PageMuncher, OCR işlemini başkasının sunucusunda değil, tarayıcınızda çalıştırır.",
+    "download": "Uzantıyı indir",
+    "tryDemo": "Bir sayfanın tanınmasını izleyin",
+    "heroSource": "Kaynak kodu GitHub'da görüntüleyin",
+    "heroFine": "Chrome, Edge, Brave ve Arc. Hesap yok. Sayfa sayacı yok.",
+    "proofOffline": "Varsayılan olarak çevrimdışı",
+    "proofFormats": "TXT · MD · PDF · ZIP",
+    "proofLicense": "MIT lisanslı",
+    "bookLabel": "Etkileşimli kitap sayfası tanıma gösterimi",
+    "renderedPage": "Görüntülenen sayfa",
+    "recognizedText": "Tanınan metin",
+    "readyOnDevice": "Cihazınızda hazır",
+    "recognizingOnDevice": "Cihazınızda tanınıyor…",
+    "turnPage": "Sayfayı çevir ve tanı →",
+    "bookCaption": "Görsel bir OCR döngüsü.<br>Hiçbir şey bu sayfadan ayrılmaz.",
+    "demoNote": "Bu, canlı yükleme değil, yerleşik bir önizlemedir. Hazır olduğunuzda gerçek OCR Studio'yu deneyin.",
+    "bookSamples": [
+      {
+        "title": "Sakin bir sabahın biçimi",
+        "lines": [
+          "Işık, açık bir kitabın kenarlarını bularak yazı masasına yayıldı.",
+          "Bir resim olan şey, saklanmaya hazır bir cümleye dönüştü."
+        ]
+      },
+      {
+        "title": "Kenar boşluğundan notlar",
+        "lines": [
+          "Yararlı bir araç işi sizin ellerinizde bırakmalıdır.",
+          "Kaynağı, bağlamı ve sözleri koruyun."
+        ]
+      },
+      {
+        "title": "Açık kapılardan oluşan bir raf",
+        "lines": [
+          "Her sayfa, bir fikre geri dönmenin başka bir yoludur.",
+          "Yavaş okuyun. Önemli olanı çıkarın. Gerektiğinde geri dönün."
+        ]
+      }
+    ],
+    "howLabel": "Çalışma yöntemi",
+    "howTitle": "Görüntülenen bir sayfadan<br><em>kullanılabilir sözlere.</em>",
+    "howIntro": "Sayfayı önünüzde tutun. PageMuncher tarayıcınızın zaten gösterdiklerini yakalar, yerel olarak tanır ve sonucu gerçekten kullanabileceğiniz bir biçimde sunar.",
+    "demoAside": "Bu minyatör örnek fikri gösterir: solda basılı bir sayfa, sağda çıkarılan metin. Çalıştırın veya kendi görsellerinizle çalışmak için OCR Studio'yu açın.",
+    "demoCta": "OCR Studio'yu aç",
+    "sampleLabel": "Yerleşik örnek",
+    "sampleTitle": "Yararlı araçlara bir saha kılavuzu",
+    "sampleBody1": "İyi bir araç işin içinde kaybolur. Az şey ister, kendini açıklar ve size saklayabileceğiniz bir şey bırakır.",
+    "sampleBody2": "Makinenizde kalan metin, yine de size ait olan metindir.",
+    "outputLabel": "Çıktı · tanınan metin",
+    "outputWaiting": "Tanınan metin burada görünecek.",
+    "runSample": "Bu sayfayı tanı",
+    "demoWaiting": "Çalıştırılmayı bekliyor",
+    "demoRecognizing": "Tanınıyor…",
+    "demoDone": "Tamamlandı · 3 metin bloğu",
+    "compareLabel": "Net bir karşılaştırma",
+    "compareTitle": "Farklı varsayılanlar.<br><em>Farklı ödünler.</em>",
+    "compareIntro": "TextMuncher, ücretsiz bir katmanı ve ücretli planları olan yetenekli bir web uygulamasıdır. PageMuncher başka bir yol seçer: sayfa sınırı veya hesap gerektirmeyen, bilgisayarınızda çalışan bir uzantı.",
+    "scrollHint": "Karşılaştırmak için kaydırın →",
+    "tableLabel": "Özellik karşılaştırması; küçük ekranlarda yatay olarak kaydırın",
+    "compareCaption": "Karşılaştırma, PageMuncher'ın herkese açık README dosyasına, sürüm 1.1.1'e dayanır. Ürün ayrıntıları değişebilir.",
+    "feature": "Özellik",
+    "rowLimit": "Sayfa sınırı",
+    "tmLimit": "30 sayfa ücretsiz; Pro ayda 9,99 USD veya yılda 48 USD",
+    "pmLimit": "Sınırsız, ücretsiz",
+    "rowAccount": "Hesap",
+    "tmAccount": "Tüm iş akışı ve Pro için gerekli",
+    "pmAccount": "Hesap veya giriş yok",
+    "rowOffline": "Çevrimdışı çalışma",
+    "tmOffline": "textmuncher.com web uygulaması gerekir",
+    "pmOffline": "İngilizce ve Rusça OCR çevrimdışı kullanım için yerleşiktir",
+    "rowReaders": "Web okuyucuları",
+    "tmReaders": "Kindle Cloud Reader otomatik yakalama",
+    "pmReaders": "Kindle, Libby, Google Play Books ve tuşlar veya CSS seçici aracılığıyla web PDF'leri",
+    "rowExport": "Dışa aktarma",
+    "tmExport": "Kopyalama, TXT, aranabilir PDF",
+    "pmExport": "Kopyalama, TXT, Markdown, aranabilir Unicode PDF, ZIP",
+    "rowQuality": "Zor sayfalar",
+    "tmQuality": "Claude Vision ile ücretli bulut yeniden okuma",
+    "pmQuality": "İsteğe bağlı BYOK, varsayılan olarak kapalı; yerel Ollama desteklenir",
+    "rowLanguages": "Arayüz dilleri",
+    "tmLanguages": "İngilizce",
+    "pmLanguages": "Otomatik ve elle seçimle 18 dil",
+    "rowLicense": "Lisans",
+    "tmLicense": "Özel mülk",
+    "pmLicense": "MIT",
+    "compareFoot": "TextMuncher ve PageMuncher'ın ikisi de sayfa yakalamayı otomatikleştirir ve EPUB dosyalarını çıkarır. Fark, işin nerede yapıldığı ve neye kayıt olmanız gerektiğidir.",
+    "installLabel": "Kurulum",
+    "installTitle": "Üç adım.<br><em>Hesap yok.</em>",
+    "installIntro": "Uzantıyı Chromium tabanlı bir tarayıcıya yükleyin. Açılmış klasörü kalıcı bir yerde saklayın.",
+    "step1Title": "İndirin ve açın",
+    "step1Body": "Releases bölümünden <code>pagemuncher-v1.1.1.zip</code> dosyasını alın ve saklayacağınız bir klasöre çıkarın.",
+    "step2Title": "Uzantıları açın",
+    "step2Body": "<code>chrome://extensions/</code> adresine gidin ve <strong>Geliştirici modu</strong> seçeneğini etkinleştirin.",
+    "step3Title": "Açılmış olarak yükle",
+    "step3Body": "<strong>Açılmış olarak yükle</strong> seçeneğini seçin ve <code>manifest.json</code> dosyasını içeren <code>pagemuncher/</code> klasörünü belirleyin. PageMuncher'ı araç çubuğunuza sabitleyin.",
+    "buildNote": "Kaynaktan derlemeyi mi tercih ediyorsunuz? Node.js 20 veya daha yenisi gerekir.",
+    "sourceLink": "Kaynak kodu ve derleme yönergelerini okuyun",
+    "privacyLabel": "Varsayılan olarak gizlilik",
+    "privacyTitle": "Kitabınız bizim<br><strong>iş modelimiz</strong> değildir.",
+    "privacyIntro": "Varsayılan iş akışında telemetri veya harici sunucu yoktur. Yakalanan sayfalar ve tanınan metin, tarayıcınızın IndexedDB'sinde kalır.",
+    "privacy1Title": "Yerel OCR",
+    "privacy1Body": "İngilizce ve Rusça modeller uzantıyla birlikte gelir. Tanıma, makinenizde Tesseract.js v6 ile WebAssembly üzerinde çalışır.",
+    "privacy2Title": "Açık seçimle indirme",
+    "privacy2Body": "Diğer 16 OCR dili yalnızca siz seçtiğinizde indirilir ve ardından IndexedDB'de yerel olarak önbelleğe alınır.",
+    "privacy3Title": "İsteğe bağlı Vision, sizin kararınız",
+    "privacy3Body": "BYOK yeniden okuma varsayılan olarak kapalıdır. Etkinleştirilirse yalnızca işaretlenen sayfalar yapılandırdığınız uç noktaya gönderilir. Ollama işlemi yerel tutabilir.",
+    "privacy4Title": "Amaca uygun izinler",
+    "privacy4Body": "Daha geniş site erişimi yalnızca Universal Web Reader modu veya özel bir Vision uç noktası için istenir.",
+    "privacyCta": "Gizlilik politikasını okuyun →",
+    "extractTitle": "Sayfalarınız hazır mı?<br><em>OCR Studio ile başlayın.</em>",
+    "extractCopy": "PNG, JPG veya WEBP ekran görüntüleri ya da bir ZIP arşivi içe aktarın. Uzantıyı kurmadan metni tanıyın, inceleyin ve dışa aktarın.",
+    "extractCta": "OCR Studio'yu aç",
+    "extractFine": "Tarayıcınızda çalışır. Dosyalar cihazınızda kalır.",
+    "faqLabel": "Sorular, yanıtlar",
+    "faqTitle": "Sayfayı çevirmeden<br><em>önce.</em>",
+    "faq1Q": "PageMuncher gerçekten ücretsiz ve sınırsız mı?",
+    "faq1A": "Evet. Sayfa sayacı, abonelik veya ücretli katman yoktur. OCR bilgisayarınızın işlem gücünü kullanır; bu nedenle çok büyük kitaplar daha uzun sürebilir, ancak yazılım sayfa sınırı koymaz.",
+    "faq2Q": "Her şey çevrimdışı çalışıyor mu?",
+    "faq2A": "İngilizce ve Rusça OCR, çevrimdışı kullanım için yerleşiktir. Diğer 16 dil modeli ilk kullanımda indirilir ve sonra yerel olarak önbelleğe alınır. İsteğe bağlı Vision yeniden okuması, yerel bir Ollama sunucusu kullanmadığınız sürece seçtiğiniz uç noktayı gerektirir.",
+    "faq3Q": "Sahip olduğum kitaplarla kullanabilir miyim?",
+    "faq3A": "PageMuncher; kişisel çalışma, not alma, erişilebilirlik ve yasal olarak sahip olduğunuz veya kopyalama izniniz olan kitaplar için tasarlanmıştır. DRM'yi kaldırmaz ve korumalı kitap dosyalarını indirmez; tarayıcınızda zaten görüntülenen sayfaları yakalar.",
+    "faq4Q": "Neyi dışa aktarabilirim?",
+    "faq4A": "Kelime, karakter ve token tahminleriyle temizlenmiş metni kopyalayın veya TXT, Markdown, Unicode metin katmanlı aranabilir PDF ya da sayfa görselleri ve tanınan metni içeren ZIP dosyasını dışa aktarın.",
+    "footerTag": "Saklanmaya değer sözleri saklamak için yerel öncelikli bir araç.",
+    "footerNav": "Alt bilgi",
+    "footerProduct": "Ürün",
+    "releases": "Sürümler",
+    "install": "Kur",
+    "footerProject": "Proje",
+    "sourceCode": "Kaynak kodu",
+    "license": "MIT lisansı",
+    "notices": "Üçüncü taraf bildirimleri",
+    "footerLegal": "Yasal",
+    "footerPrivacyLink": "Gizlilik politikası",
+    "termsLink": "Kullanım koşulları",
+    "fairUse": "Adil kullanım",
+    "legalNote": "Yalnızca kopyalama hakkına sahip olduğunuz materyalleri kullanın. PageMuncher DRM'yi atlamaz. Amazon, Google veya OverDrive ile bağlantılı değildir. Yazılım ”olduğu gibi” sağlanır; {termsLink} bölümüne bakın.",
+    "footerLocal": "Tarayıcınız için geliştirildi. Cihazınızda saklandı."
+  },
+  "extract": {
+    "title": "PageMuncher Extract — ücretsiz yerel OCR, EPUB ve PDF dışa aktarma",
+    "description": "Ekran görüntülerini, ZIP arşivlerini ve EPUB dosyalarını tarayıcınızda yerel olarak tanıyın. TXT, Markdown, aranabilir PDF ve ZIP dışa aktarmalı sınırsız, gizli ve ücretsiz OCR Studio.",
+    "ogTitle": "PageMuncher Extract — ücretsiz yerel OCR Studio",
+    "ogDescription": "Sunucuya yükleme yok. Sayfa sınırı yok. Dosyalarınız tarayıcınızda kalır.",
+    "noscript": "PageMuncher Extract, yerel OCR için JavaScript gerektirir. JavaScript'i etkinleştirin ve bu sayfayı yeniden yükleyin.",
+    "sourceCode": "Kaynak kodu",
+    "interfaceLanguage": "Arayüz dili",
+    "epubModeTitle": "EPUB çıkarma modu",
+    "refreshBooksTitle": "Listeyi yenile",
+    "visionApiKeyPlaceholder": "sk-... (yerel olarak saklanır)",
+    "pdfPageSizeTitle": "PDF sayfa boyutu",
+    "modalTitle": "Sayfa",
+    "modalImgAlt": "Sayfa önizlemesi",
+    "modalPlaceholder": "Sayfa metni…"
+  },
+  "privacy": {
+    "title": "Gizlilik Politikası — PageMuncher",
+    "description": "PageMuncher'ın belgeleri, tarayıcı depolamasını, OCR modellerini ve isteğe bağlı Vision AI isteklerini nasıl ele aldığı.",
+    "githubAria": "GitHub üzerinde kaynak kodu",
+    "navTerms": "Koşullar",
+    "navExtract": "Extract'i aç",
+    "eyebrow": "Gizlilik politikası · 2 Aralık 2026'da güncellendi",
+    "h1": "Sayfalarınız sizin kalır.",
+    "governingNotice": "Bu çeviri kolaylık sağlamak amacıyla sunulmuştur. Herhangi bir tutarsızlık durumunda {enLink} hukuken bağlayıcıdır.",
+    "governingNoticeLinkText": "İngilizce sürüm",
+    "intro": "PageMuncher, yerel öncelikli bir belge ve OCR aracıdır. Bu politika, PageMuncher Chrome uzantısını ve pagemuncher.org web sitesini kapsar. ”Belgeler” ile, sağladığınız veya oluşturduğunuz görselleri, EPUB dosyalarını, ZIP arşivlerini, sayfa yakalamalarını, çıkarılan metni, OCR sonuçlarını ve meta verileri kastedilir.",
+    "sections": [
+      {
+        "heading": "Varsayılan işleme ve depolama",
+        "paragraphs": [
+          "PageMuncher hesap gerektirmez. Belgeler tarayıcınızda işlenir ve <code>pagemuncher_db</code> adlı IndexedDB deposunda saklanır. Bu kapsamda kitap meta verileri, sayfa görselleri, tanınan metin, Vision AI ayarları ve Studio dil seçimi bulunur. Uzantı, arayüz dilini ayrıca <code>chrome.storage.local</code> içinde saklar. Tarayıcı depolaması yedek değildir: site verilerinin veya uzantı deposunun temizlenmesi, uzantının kaldırılması, gizli gezinme veya tarayıcı verilerinin temizlenmesi bu verileri kalıcı olarak silebilir. Saklamak istediklerinizi dışa aktarın.",
+          "Uzantının ve web sitesinin depoları ayrıdır. Birinin temizlenmesi diğerini temizlemez."
+        ]
+      },
+      {
+        "heading": "Ağ istekleri",
+        "paragraphs": [
+          "İngilizce ve Rusça OCR modelleri, OCR motoru, çalışan ve PDF yazı tipi uygulamaya dahildir. Başka bir dil seçildiğinde, ilgili Tesseract dil modeli jsDelivr CDN'den bir kez indirilir; sonraki çalıştırmalar önbelleğe alınan modeli kullanabilir. İstek, IP adresinizi ve tarayıcı kullanıcı aracısını jsDelivr'a bildirir. Web sitesi Cloudflare tarafından sunulur; Cloudflare hizmeti sunmak ve korumak için IP adresi, kullanıcı aracısı ve istenen URL gibi standart istek günlüklerini işleyebilir.",
+          "Kindle Cloud Reader dahil üçüncü taraf bir web sitesini yüklemek, o sitenin kendi gizlilik politikasına tabidir. Desteklenen okuyucu sayfalarında bir içerik betiği bulunabilir, ancak sayfa yakalama yalnızca siz başlattığınızda başlar."
+        ]
+      },
+      {
+        "heading": "İsteğe bağlı Vision AI",
+        "paragraphs": [
+          "Vision AI varsayılan olarak devre dışıdır. Bir uç nokta yapılandırdığınızda adresi ve modeli IndexedDB'de yerel olarak saklanır. Girdiğiniz API anahtarı da IndexedDB'de yerel olarak saklanır; PageMuncher tarafından şifrelenmez ve PageMuncher sunucusuna gönderilmez. Bu profilin diğer kullanıcılarının kayıtlı ayarlara erişmesini istemiyorsanız paylaşılan bir tarayıcı profili kullanmayın.",
+          "Vision AI'ı çalıştırdığınızda PageMuncher, seçilen sayfa görselini ve Hybrid modunda OCR taslağını doğrudan yapılandırdığınız uç noktaya gönderir. ”Sorunlu sayfaları yeniden oku” seçeneği, işaretli tüm sayfaları görselleriyle gönderir; tek bir sayfayı yeniden okumak yalnızca o sayfayı gönderir. Yerel bir Ollama uç noktası işlemi cihazınızda tutabilir. Uzak bir sağlayıcı bu belgeleri alır ve kendi koşulları ve gizlilik politikası altında işler. Hassas materyali göndermeden önce sağlayıcınızın saklama ve model eğitimi ayarlarını inceleyin.",
+          "PageMuncher, üçüncü taraf uç noktalarını kontrol etmez ve güvenliklerini, kullanılabilirliğini veya veri uygulamalarını garanti etmez."
+        ]
+      },
+      {
+        "heading": "Çerezler, analiz ve reklamcılık",
+        "paragraphs": [
+          "PageMuncher reklam çerezi ayarlamaz ve analiz veya telemetri betiği içermez. Belgeleri veya kişisel verileri satmaz ve belge içeriğini reklam amacıyla kullanmaz. Barındırma ve isteğe bağlı AI sağlayıcıları, verileri yalnızca yukarıda açıklandığı şekilde işler."
+        ]
+      },
+      {
+        "heading": "Chrome Web Store User Data Policy",
+        "paragraphs": [
+          "<strong>Google API'lerinden alınan bilgilerin kullanımı, Limited Use gereklilikleri dahil olmak üzere Chrome Web Store User Data Policy'ye uyacaktır.</strong>"
+        ]
+      },
+      {
+        "heading": "Seçimleriniz ve silme",
+        "paragraphs": [
+          "Studio'da ”Tüm depolamayı temizle” seçeneğini kullanın, tek bir kitabı silin veya tarayıcı ayarlarınızdan bu sitenin verilerini ve uzantının deposunu temizleyin. Bu işlemler yerel olarak saklanan belgeleri ve ayarları kaldırır. Dışa aktardığınız kopyaları veya isteğe bağlı bir Vision sağlayıcısına zaten gönderilmiş kopyaları silmez; bu kopyalar için ilgili sağlayıcıya ayrıca başvurun."
+        ]
+      },
+      {
+        "heading": "Çocuklar",
+        "paragraphs": [
+          "PageMuncher 13 yaşın altındaki çocuklara yönelik değildir ve onlardan bilinçli olarak kişisel bilgi toplamaz."
+        ]
+      },
+      {
+        "heading": "Değişiklikler ve iletişim",
+        "paragraphs": [
+          "Bu politikadaki önemli değişiklikler bu sayfada tarih belirtilerek yayınlanır. Sorular, <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a> üzerinden veya Chrome Web Store listesinde belirtilen destek iletişim bilgileriyle gönderilebilir."
+        ]
+      }
+    ],
+    "footerBack": "PageMuncher'a dön",
+    "footerTerms": "Kullanım koşulları",
+    "footerExtract": "Extract'i aç"
+  },
+  "terms": {
+    "title": "Kullanım Koşulları — PageMuncher",
+    "description": "PageMuncher için koşullar, kabul edilebilir kullanım, telif hakkı sorumlulukları ve garanti reddi.",
+    "githubAria": "GitHub üzerinde kaynak kodu",
+    "navPrivacy": "Gizlilik",
+    "navExtract": "Extract'i aç",
+    "eyebrow": "Kullanım koşulları · 2 Aralık 2026'da güncellendi",
+    "h1": "Sorumlu bir şekilde kullanın.",
+    "governingNotice": "Bu çeviri kolaylık sağlamak amacıyla sunulmuştur. Herhangi bir tutarsızlık durumunda {enLink} hukuken bağlayıcıdır.",
+    "governingNoticeLinkText": "İngilizce sürüm",
+    "intro": "Bu koşullar PageMuncher web sitesini, web OCR Studio'yu ve Chrome uzantısını kapsar. PageMuncher'ı kullanarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız yazılımı kullanmayın.",
+    "sections": [
+      {
+        "heading": "İzin verilen kullanım",
+        "paragraphs": [
+          "PageMuncher genel amaçlı bir OCR ve belge işleme aracıdır. Oluşturduğunuz belgeler, kamu malı materyaller, yasal olarak kopyalama izniniz olan içerikler, kişisel çalışma, not alma, erişilebilirlik ve diğer yasal amaçlar için kullanabilirsiniz."
+        ]
+      },
+      {
+        "heading": "Telif hakkı ve erişim kısıtlamaları",
+        "paragraphs": [
+          "Her belgeye erişme, yakalama, çoğaltma, dönüştürme, dışa aktarma ve paylaşma hakkına sahip olduğunuzdan yalnızca siz sorumlusunuz. Bir kitaba sahip olmak veya bir okuma hizmetine abone olmak, tek başına içeriği çoğaltma, yeniden dağıtma veya erişim denetimlerini kaldırma izni vermez. Geçerli telif hakkı istisnaları yargı yetkisine göre değişir.",
+          "PageMuncher'ı fikri mülkiyet haklarını ihlal etmek, bir web sitesinin koşullarını veya geçerli yasayı ihlal etmek, DRM'yi veya diğer erişim denetimlerini atlamak, ücretli içerik veya giriş kısıtlamalarından kaçınmak ya da izinsiz olarak telif hakkıyla korunan içerik dağıtmak için kullanmayın. PageMuncher, işlediğiniz belgelerde size herhangi bir hak vermez."
+        ]
+      },
+      {
+        "heading": "Bağlantı veya onay yoktur",
+        "paragraphs": [
+          "PageMuncher bağımsız bir projedir. Amazon, Google, OverDrive veya başka herhangi bir web sitesi veya hizmet işletmecisiyle bağlantılı değildir ve onlar tarafından onaylanmış, desteklenmemiş veya yetkilendirilmemiştir. Ürün ve şirket adları yalnızca uyumluluğu veya üçüncü taraf bileşenleri belirtmek için kullanılır. Tüm ticari markalar ilgili sahiplerine aittir."
+        ]
+      },
+      {
+        "heading": "Üçüncü taraf hizmetler",
+        "paragraphs": [
+          "İsteğe bağlı Vision AI ve dil modeli indirmeleri üçüncü taraf sağlayıcılara bağlıdır. Bu hizmetleri kullanımınız kendi koşullarına ve gizlilik politikalarına tabidir ve ayrı ücretler doğurabilir. Yapılandırdığınız uç noktalar ve kimlik bilgilerinden siz sorumlusunuz."
+        ]
+      },
+      {
+        "heading": "Doğruluk ve yedekler",
+        "paragraphs": [
+          "OCR ve çıkarılan metin hata, eksiklik veya uydurma karakterler içerebilir. Sonuçlara güvenmeden önce gözden geçirin. Orijinalleri saklayın ve önemli belgelerin yedeğini alın. Tarayıcı depolaması otomatik olarak temizlenebilir ve proje bulut yedekleme veya kurtarma sunmaz."
+        ]
+      },
+      {
+        "heading": "Garanti yoktur",
+        "paragraphs": [
+          "YAZILIM, AÇIK VEYA ZIMNİ, SATILABİLİRLİK, BELİRLİ BİR AMACA UYGUNLUK VE İHLAL ETMEME GARANTİLERİ DAHİL ANCAK BUNLARLA SINIRLI OLMAMAK ÜZERE HİÇBİR GARANTİ OLMAKSIZIN ”OLDUĞU GİBİ” SAĞLANIR. YASANIN İZİN VERDİĞİ AZAMİ ÖLÇÜDE YAZARLAR VE TELİF HAKKI SAHİPLERİ, YAZILIMDAN VEYA KULLANIMINDAN KAYNAKLANAN HERHANGİ BİR İDDİA, ZARAR, VERİ KAYBI VEYA DİĞER SORUMLULUKTAN SORUMLU DEĞİLDİR. Bu koşulların hiçbir hükmü, geçerli yasanın hariç tutılmasına izin vermediği hakları veya sorumlulukları hariç tutmaz."
+        ]
+      },
+      {
+        "heading": "Açık kaynak lisansı",
+        "paragraphs": [
+          "PageMuncher kaynak kodu MIT Lisansı altında yayınlanır. MIT Lisansı kodu kopyalama, değiştirme ve dağıtma haklarınızı yönetir; yazılımın işlediği belgeler üzerindeki haklarınızı genişletmez. Paketlenmiş üçüncü taraf bileşenler, projenin Üçüncü Taraf Bildirimleri'nde açıklandığı gibi kendi lisansları altında kalır."
+        ]
+      },
+      {
+        "heading": "Değişiklikler",
+        "paragraphs": [
+          "Bu koşullar proje veya yasal gereklilikler değiştikçe güncellenebilir. Yukarıdaki güncelleme tarihi geçerli sürümü belirtir. Bir güncellemeden sonra kullanmaya devam etmeniz, değiştirilmiş koşulları kabul ettiğiniz anlamına gelir."
+        ]
+      },
+      {
+        "heading": "İletişim",
+        "paragraphs": [
+          "Sorular, <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a> üzerinden veya Chrome Web Store listesinde belirtilen destek iletişim bilgileriyle gönderilebilir."
+        ]
+      }
+    ],
+    "footerBack": "PageMuncher'a dön",
+    "footerPrivacy": "Gizlilik politikası",
+    "footerExtract": "Extract'i aç"
+  }
+}

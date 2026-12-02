@@ -2,7 +2,7 @@
 // Damage Detector, optional BYOK Vision AI second-pass, and TXT/MD/Searchable PDF/ZIP export).
 
 import { createWorker, createScheduler, OEM } from 'tesseract.js';
-import { initI18n, setLocale, t } from '../shared/i18n.js';
+import { initI18n, setLocale, toBcp47, t } from '../shared/i18n.js';
 import JSZip from 'jszip';
 import {
   listBooks,
@@ -640,7 +640,17 @@ function closePageModal() {
 
 // Event bindings
 els.uiLanguage.addEventListener('change', async () => {
-  await setLocale(els.uiLanguage.value);
+  const next = els.uiLanguage.value;
+  if (!globalThis.chrome?.runtime?.id && document.documentElement.dataset.pageLocale && !ocrBusy) {
+    const bcp = toBcp47(next);
+    const targetPath = bcp === 'en' ? '/extract/' : `/${bcp}/extract/`;
+    if (location.pathname !== targetPath) {
+      await setLocale(next);
+      location.assign(`${targetPath}${location.search}${location.hash}`);
+      return;
+    }
+  }
+  await setLocale(next);
   await loadBookList(activeBookId);
   if (activeModalPage) closePageModal();
 });

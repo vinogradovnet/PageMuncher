@@ -1,0 +1,220 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { SITE_LOCALES, SITE_PAGES, localePath, localeUrl } from '../site/i18n/config.mjs';
+import { toBcp47 } from '../src/shared/i18n.js';
+import { assetUrl } from '../src/shared/runtime.js';
+
+const ROOT = process.cwd();
+const I18N_DIR = path.join(ROOT, 'site', 'i18n');
+const DIST_SITE = path.join(ROOT, 'dist', 'site');
+
+function schemaShape(value) {
+  if (Array.isArray(value)) {
+    return value.map((item) => schemaShape(item));
+  }
+  if (value && typeof value === 'object') {
+    const out = {};
+    for (const key of Object.keys(value).sort()) {
+      out[key] = schemaShape(value[key]);
+    }
+    return out;
+  }
+  return typeof value;
+}
+
+function collectStrings(value, prefix = '', out = []) {
+  if (Array.isArray(value)) {
+    value.forEach((item, idx) => collectStrings(item, `${prefix}[${idx}]`, out));
+  } else if (value && typeof value === 'object') {
+    for (const [k, v] of Object.entries(value)) {
+      collectStrings(v, prefix ? `${prefix}.${k}` : k, out);
+    }
+  } else if (typeof value === 'string') {
+    out.push([prefix, value]);
+  }
+  return out;
+}
+
+test('no Pages Function intercepts static localized routes', () => {
+  assert.equal(fs.existsSync(path.join(ROOT, 'functions/[[path]].js')), false);
+  assert.equal(fs.existsSync(path.join(ROOT, 'site/functions/[[path]].js')), false);
+});
+
+test('toBcp47 maps all 18 Tesseract locale codes to standard BCP-47 tags', () => {
+  for (const loc of SITE_LOCALES) {
+    assert.equal(toBcp47(loc.tesseract), loc.code);
+  }
+});
+
+test('assetUrl resolves against data-asset-base for localized /<lang>/extract/ pages', () => {
+  const prevDoc = Object.getOwnPropertyDescriptor(globalThis, 'document');
+  Object.defineProperty(globalThis, 'document', {
+    configurable: true,
+    writable: true,
+    value: {
+      baseURI: 'https://pagemuncher.org/ru/extract/',
+      documentElement: { dataset: { assetBase: '/extract/' } }
+    }
+  });
+  try {
+    assert.equal(
+      assetUrl('vendor/tesseract/worker.min.js'),
+      'https://pagemuncher.org/extract/vendor/tesseract/worker.min.js'
+    );
+    assert.equal(
+      assetUrl('locales/rus.json'),
+      'https://pagemuncher.org/extract/locales/rus.json'
+    );
+  } finally {
+    if (prevDoc) Object.defineProperty(globalThis, 'document', prevDoc);
+    else delete globalThis.document;
+  }
+});
+
+test('all 18 site translation files match en.json schema, placeholders, and non-empty strings', () => {
+  const en = JSON.parse(fs.readFileSync(path.join(I18N_DIR, 'en.json'), 'utf8'));
+  const expectedShape = JSON.stringify(schemaShape(en));
+
+  for (const loc of SITE_LOCALES) {
+    const filePath = path.join(I18N_DIR, `${loc.code}.json`);
+    assert.ok(fs.existsSync(filePath), `Missing translation file: ${filePath}`);
+    const data = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+    assert.equal(
+      JSON.stringify(schemaShape(data)),
+      expectedShape,
+      `Schema mismatch in site/i18n/${loc.code}.json`
+    );
+
+    for (const [key, val] of collectStrings(data)) {
+      assert.ok(val.trim().length > 0, `Empty string in ${loc.code}.json at ${key}`);
+    }
+
+    assert.ok(
+      data.home.legalNote.includes('{termsLink}'),
+      `${loc.code}.json home.legalNote must contain {termsLink}`
+    );
+
+    if (loc.code !== 'en') {
+      assert.ok(
+        data.privacy.governingNotice.includes('{enLink}'),
+        `${loc.code}.json privacy.governingNotice must contain {enLink}`
+      );
+      assert.ok(
+        data.terms.governingNotice.includes('{enLink}'),
+        `${loc.code}.json terms.governingNotice must contain {enLink}`
+      );
+      assert.notEqual(
+        data.home.title,
+        en.home.title,
+        `${loc.code}.json home.title should be localized`
+      );
+      assert.notEqual(
+        data.privacy.h1,
+        en.privacy.h1,
+        `${loc.code}.json privacy.h1 should be localized`
+      );
+      assert.notEqual(
+        data.terms.h1,
+        en.terms.h1,
+        `${loc.code}.json terms.h1 should be localized`
+      );
+    }
+  }
+});
+
+test('build:site generates all 72 static localized pages with correct lang, canonical, hreflang, legal notices, and sitemap', () => {
+  execFileSync(process.execPath, [path.join(ROOT, 'build-site.mjs')], {
+    cwd: ROOT,
+    stdio: 'pipe'
+  });
+
+  // Internal build-only files must not leak into dist/site
+  assert.equal(fs.existsSync(path.join(DIST_SITE, 'i18n')), false);
+  assert.equal(fs.existsSync(path.join(DIST_SITE, 'home.css')), false);
+  assert.equal(fs.existsSync(path.join(DIST_SITE, 'functions')), false);
+  assert.equal(fs.existsSync(path.join(DIST_SITE, '_redirects')), true);
+
+  for (const loc of SITE_LOCALES) {
+    const strings = JSON.parse(fs.readFileSync(path.join(I18N_DIR, `${loc.code}.json`), 'utf8'));
+
+    for (const page of SITE_PAGES) {
+      const rel = localePath(loc, page.path).replace(/^\/+/, '');
+      const htmlPath = path.join(DIST_SITE, rel, 'index.html');
+      assert.ok(fs.existsSync(htmlPath), `Missing built page: ${htmlPath}`);
+      const html = fs.readFileSync(htmlPath, 'utf8');
+
+      // Correct <html lang="...">
+      assert.match(html, new RegExp(`<html lang="${loc.code}"(?:\\s|>)`), `${htmlPath}: wrong html lang`);
+
+      // Self-referencing canonical
+      const canonical = localeUrl(loc, page.path);
+      assert.ok(
+        html.includes(`<link rel="canonical" href="${canonical}">`),
+        `${htmlPath}: missing canonical ${canonical}`
+      );
+
+      // Bidirectional hreflang for all 18 locales + x-default
+      for (const alt of SITE_LOCALES) {
+        const altTag = `<link rel="alternate" hreflang="${alt.code}" href="${localeUrl(alt, page.path)}">`;
+        assert.ok(html.includes(altTag), `${htmlPath}: missing hreflang ${alt.code}`);
+      }
+      const xDefaultTag = `<link rel="alternate" hreflang="x-default" href="${localeUrl(SITE_LOCALES[0], page.path)}">`;
+      assert.ok(html.includes(xDefaultTag), `${htmlPath}: missing hreflang x-default`);
+
+      // Page-specific checks
+      if (page.id === 'home') {
+        assert.ok(html.includes(`<title>${strings.home.title}</title>`), `${htmlPath}: missing localized title`);
+        assert.ok(
+          html.includes(`href="${localePath(loc, 'extract/')}"`),
+          `${htmlPath}: missing localized extract link`
+        );
+        assert.ok(
+          html.includes(`href="${localePath(loc, 'privacy/')}"`),
+          `${htmlPath}: missing localized privacy link`
+        );
+        assert.ok(
+          html.includes(`href="${localePath(loc, 'terms/')}"`),
+          `${htmlPath}: missing localized terms link`
+        );
+        // No client-side translation dictionary
+        assert.equal(html.includes('const translations ='), false, `${htmlPath}: should not ship client-side translations`);
+      }
+
+      if (page.id === 'extract') {
+        assert.ok(html.includes(`data-page-locale="${loc.tesseract}"`), `${htmlPath}: missing data-page-locale`);
+        assert.ok(html.includes('data-asset-base="/extract/"'), `${htmlPath}: missing data-asset-base`);
+        assert.ok(html.includes('href="/extract/studio.css"'), `${htmlPath}: studio.css must be root-relative`);
+        assert.ok(html.includes('href="/extract/web.css"'), `${htmlPath}: web.css must be root-relative`);
+        assert.ok(html.includes('src="/extract/studio.js"'), `${htmlPath}: studio.js must be root-relative`);
+        assert.ok(html.includes('src="/extract/icons/icon48.png"'), `${htmlPath}: icon48.png must be root-relative`);
+        assert.ok(html.includes(`href="${localePath(loc, 'privacy/')}"`), `${htmlPath}: missing localized privacy link`);
+        assert.ok(html.includes(`href="${localePath(loc, 'terms/')}"`), `${htmlPath}: missing localized terms link`);
+      }
+
+      if (page.id === 'privacy' || page.id === 'terms') {
+        assert.ok(html.includes('<aside class="lang-notice" role="note">'), `${htmlPath}: missing governing-language notice`);
+        if (loc.code !== 'en') {
+          assert.ok(
+            html.includes(`<a href="/${page.id}/" hreflang="en">`),
+            `${htmlPath}: non-English legal page must link to English /${page.id}/`
+          );
+          assert.equal(html.includes('{enLink}'), false, `${htmlPath}: unreplaced {enLink} placeholder`);
+        }
+      }
+    }
+  }
+
+  // Sitemap contains all 72 canonical URLs and xhtml:link alternates
+  const sitemap = fs.readFileSync(path.join(DIST_SITE, 'sitemap.xml'), 'utf8');
+  assert.ok(sitemap.includes('xmlns:xhtml="http://www.w3.org/1999/xhtml"'));
+  const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  assert.equal(locs.length, SITE_LOCALES.length * SITE_PAGES.length);
+  for (const loc of SITE_LOCALES) {
+    for (const page of SITE_PAGES) {
+      assert.ok(locs.includes(localeUrl(loc, page.path)), `sitemap missing ${localeUrl(loc, page.path)}`);
+    }
+  }
+});

@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "chooseLang": "Kies een taal",
+    "langNote": "Statische gelokaliseerde pagina's zijn beschikbaar in alle 18 talen."
+  },
+  "home": {
+    "title": "PageMuncher — jouw pagina's, jouw tekst",
+    "description": "PageMuncher is een gratis, onbeperkte, lokale Chrome-extensie. Leg webreaders vast, herken pagina's op je apparaat en exporteer schone tekst.",
+    "brandAria": "Startpagina van PageMuncher",
+    "skip": "Naar de inhoud",
+    "mainNav": "Hoofdnavigatie",
+    "navHow": "Hoe het werkt",
+    "navCompare": "Vergelijken",
+    "navPrivacy": "Privacy",
+    "navFaq": "Veelgestelde vragen",
+    "githubLabel": "GitHub",
+    "repoLink": "Broncode van PageMuncher op GitHub",
+    "openStudio": "OCR Studio openen",
+    "heroTitle": "Jouw pagina's.<br><em>Jouw tekst.</em>",
+    "heroCopy": "Maak van webreaders, screenshots en EPUB-bestanden schone, doorzoekbare tekst. PageMuncher voert OCR uit in je browser, niet op de server van iemand anders.",
+    "download": "Download de extensie",
+    "tryDemo": "Bekijk hoe een pagina wordt herkend",
+    "heroSource": "Bekijk de broncode op GitHub",
+    "heroFine": "Chrome, Edge, Brave en Arc. Geen account. Geen paginateller.",
+    "proofOffline": "Standaard offline",
+    "proofFormats": "TXT · MD · PDF · ZIP",
+    "proofLicense": "MIT-licentie",
+    "bookLabel": "Interactieve demonstratie van het herkennen van een boekpagina",
+    "renderedPage": "Weergegeven pagina",
+    "recognizedText": "Herkende tekst",
+    "readyOnDevice": "Klaar op je apparaat",
+    "recognizingOnDevice": "Herkenning op je apparaat…",
+    "turnPage": "Pagina omslaan en herkennen →",
+    "bookCaption": "Een geïllustreerde OCR-cyclus.<br>Niets verlaat deze pagina.",
+    "demoNote": "Een ingebouwd voorbeeld, geen echte upload. Probeer de echte OCR Studio wanneer je daar klaar voor bent.",
+    "bookSamples": [
+      {
+        "title": "De vorm van een stille ochtend",
+        "lines": [
+          "Het licht daalde neer op het bureau en vond de randen van een open boek.",
+          "Wat een afbeelding was, werd een zin, klaar om bewaard te worden."
+        ]
+      },
+      {
+        "title": "Notities uit de marge",
+        "lines": [
+          "Een nuttig hulpmiddel moet het werk in jouw handen laten.",
+          "Bewaar de bron, de context en de woorden."
+        ]
+      },
+      {
+        "title": "Een plank vol open deuren",
+        "lines": [
+          "Elke pagina is een andere weg terug naar een idee.",
+          "Lees langzaam. Haal erop uit wat telt. Kom terug wanneer je het nodig hebt."
+        ]
+      }
+    ],
+    "howLabel": "De werkwijze",
+    "howTitle": "Van een weergegeven pagina<br>naar <em>bruikbare woorden.</em>",
+    "howIntro": "Houd de pagina voor je. PageMuncher legt vast wat je browser al toont, herkent het lokaal en zet het resultaat in een formaat dat je echt kunt gebruiken.",
+    "demoAside": "Dit miniatuurvoorbeeld laat het idee zien: links een gedrukte pagina, rechts de uitgepakte tekst. Voer het uit of open OCR Studio om met je eigen afbeeldingen te werken.",
+    "demoCta": "OCR Studio openen",
+    "sampleLabel": "Ingebouwd voorbeeld",
+    "sampleTitle": "Een praktische gids voor nuttige hulpmiddelen",
+    "sampleBody1": "Een goed hulpmiddel verdwijnt in het werk. Het vraagt weinig, legt zichzelf uit en laat je iets achter dat je kunt bewaren.",
+    "sampleBody2": "Tekst die op je computer blijft, is nog steeds tekst van jou.",
+    "outputLabel": "Uitvoer · herkende tekst",
+    "outputWaiting": "De herkende tekst verschijnt hier.",
+    "runSample": "Deze pagina herkennen",
+    "demoWaiting": "Wachten op uitvoering",
+    "demoRecognizing": "Herkenning…",
+    "demoDone": "Klaar · 3 tekstblokken",
+    "compareLabel": "Een heldere vergelijking",
+    "compareTitle": "Andere standaardinstellingen.<br><em>Andere afwegingen.</em>",
+    "compareIntro": "TextMuncher is een volwaardige webapp met een gratis abonnement en betaalde plannen. PageMuncher kiest een andere weg: een extensie die op je computer draait, zonder paginalimiet of account.",
+    "scrollHint": "Veeg om te vergelijken →",
+    "tableLabel": "Functievergelijking; veeg horizontaal op kleine schermen",
+    "compareCaption": "Vergelijking op basis van de openbare README van PageMuncher, versie 1.1.1. Productdetails kunnen veranderen.",
+    "feature": "Functie",
+    "rowLimit": "Paginalimiet",
+    "tmLimit": "30 pagina's gratis; Pro $9,99/maand of $48/jaar",
+    "pmLimit": "Onbeperkt, gratis",
+    "rowAccount": "Account",
+    "tmAccount": "Vereist voor de volledige workflow en Pro",
+    "pmAccount": "Geen account of inloggen",
+    "rowOffline": "Offline werken",
+    "tmOffline": "Vereist de webapp textmuncher.com",
+    "pmOffline": "OCR in het Engels en Russisch meegeleverd voor offline gebruik",
+    "rowReaders": "Webreaders",
+    "tmReaders": "Automatische vastlegging in Kindle Cloud Reader",
+    "pmReaders": "Kindle, Libby, Google Play Books en web-PDF's via toetsen of CSS-selector",
+    "rowExport": "Exporteren",
+    "tmExport": "Kopiëren, TXT, doorzoekbare PDF",
+    "pmExport": "Kopiëren, TXT, Markdown, doorzoekbare Unicode-PDF, ZIP",
+    "rowQuality": "Moeilijke pagina's",
+    "tmQuality": "Betaalde cloud-herlezing met Claude Vision",
+    "pmQuality": "Optionele BYOK, standaard uit; lokale Ollama ondersteund",
+    "rowLanguages": "Interfacetalen",
+    "tmLanguages": "Engels",
+    "pmLanguages": "18, met automatische en handmatige selectie",
+    "rowLicense": "Licentie",
+    "tmLicense": "Eigenaarsoftware",
+    "pmLicense": "MIT",
+    "compareFoot": "TextMuncher en PageMuncher automatiseren beide het vastleggen van pagina's en pakken EPUB-bestanden uit. Het verschil is waar het werk gebeurt en waarvoor je je moet registreren.",
+    "installLabel": "Installatie",
+    "installTitle": "Drie stappen.<br><em>Geen account.</em>",
+    "installIntro": "Laad de extensie in een browser op basis van Chromium. Bewaar de uitgepakte map op een vaste locatie.",
+    "step1Title": "Downloaden en uitpakken",
+    "step1Body": "Haal <code>pagemuncher-v1.1.1.zip</code> op uit Releases en pak het uit in een map die je bewaart.",
+    "step2Title": "Extensies openen",
+    "step2Body": "Ga naar <code>chrome://extensions/</code> en schakel de <strong>Ontwikkelaarsmodus</strong> in.",
+    "step3Title": "Uitgepakt laden",
+    "step3Body": "Kies <strong>Uitgepakte extensie laden</strong> en selecteer de map <code>pagemuncher/</code> met <code>manifest.json</code>. Maak PageMuncher vast aan je werkbalk.",
+    "buildNote": "Liever zelf bouwen vanuit de broncode? Node.js 20 of nieuwer is vereist.",
+    "sourceLink": "Lees de broncode en bouwinstructies",
+    "privacyLabel": "Privacy standaard",
+    "privacyTitle": "Jouw boek is niet<br>ons <strong>verdienmodel.</strong>",
+    "privacyIntro": "Er is geen telemetrie en geen externe server in de standaardworkflow. Vastgelegde pagina's en herkende tekst blijven in de IndexedDB van je browser.",
+    "privacy1Title": "Lokale OCR",
+    "privacy1Body": "De Engelse en Russische modellen zijn meegeleverd met de extensie. Herkenning gebeurt op je computer met Tesseract.js v6 in WebAssembly.",
+    "privacy2Title": "Downloads op verzoek",
+    "privacy2Body": "De andere 16 OCR-talen worden alleen gedownload wanneer je ze selecteert en daarna lokaal in de cache opgeslagen in IndexedDB.",
+    "privacy3Title": "Optionele Vision, jij beslist",
+    "privacy3Body": "BYOK-herlezing is standaard uit. Als je het inschakelt, gaan alleen gemarkeerde pagina's naar het ingestelde endpoint. Ollama kan alles lokaal houden.",
+    "privacy4Title": "Machtigingen met een doel",
+    "privacy4Body": "Bredere toegang tot websites wordt alleen gevraagd voor de universele webreadermodus of een eigen Vision-endpoint.",
+    "privacyCta": "Lees het privacybeleid →",
+    "extractTitle": "Heb je al pagina's?<br><em>Begin met OCR Studio.</em>",
+    "extractCopy": "Importeer PNG-, JPG- of WEBP-screenshots, of een ZIP-archief. Herken tekst, controleer die en exporteer zonder de extensie te installeren.",
+    "extractCta": "OCR Studio openen",
+    "extractFine": "Draait in je browser. Bestanden blijven op je apparaat.",
+    "faqLabel": "Vragen, beantwoord",
+    "faqTitle": "Voordat je<br><em>de pagina omslaat.</em>",
+    "faq1Q": "Is PageMuncher echt gratis en onbeperkt?",
+    "faq1A": "Ja. Er is geen paginateller, abonnement of betaald abonnement. OCR gebruikt de rekenkracht van je computer, dus zeer grote boeken kunnen langer duren, maar de software legt geen paginalimiet op.",
+    "faq2Q": "Werkt alles offline?",
+    "faq2A": "OCR in het Engels en Russisch is meegeleverd voor offline gebruik. De andere 16 taalmodellen worden bij het eerste gebruik gedownload en daarna lokaal in de cache opgeslagen. Optionele Vision-herlezing heeft het door jou gekozen endpoint nodig, tenzij je een lokale Ollama-server gebruikt.",
+    "faq3Q": "Kan ik het gebruiken met boeken die ik bezit?",
+    "faq3A": "PageMuncher is bedoeld voor persoonlijke studie, aantekeningen, toegankelijkheid en boeken die je rechtmatig bezit of mag kopiëren. Het verwijdert geen DRM en downloadt geen beschermde boekbestanden; het legt pagina's vast die al in je browser worden weergegeven.",
+    "faq4Q": "Wat kan ik exporteren?",
+    "faq4A": "Kopieer schone tekst met schattingen van woorden, tekens en tokens, of exporteer TXT, Markdown, een doorzoekbare PDF met een Unicode-tekstlaag of een ZIP met pagina-afbeeldingen en herkende tekst.",
+    "footerTag": "Een lokaal hulpmiddel om de woorden te bewaren die het waard zijn.",
+    "footerNav": "Voettekst",
+    "footerProduct": "Product",
+    "releases": "Versies",
+    "install": "Installeren",
+    "footerProject": "Project",
+    "sourceCode": "Broncode",
+    "license": "MIT-licentie",
+    "notices": "Kennisgevingen van derden",
+    "footerLegal": "Juridisch",
+    "footerPrivacyLink": "Privacybeleid",
+    "termsLink": "Gebruiksvoorwaarden",
+    "fairUse": "Fair use",
+    "legalNote": "Gebruik alleen materiaal dat je mag kopiëren. PageMuncher omzeilt geen DRM. Geen banden met Amazon, Google of OverDrive. De software wordt “as is” geleverd; zie de {termsLink}.",
+    "footerLocal": "Gemaakt voor je browser. Bewaard op je apparaat."
+  },
+  "extract": {
+    "title": "PageMuncher Extract — gratis lokale OCR, EPUB- en PDF-export",
+    "description": "Herken screenshots, ZIP-archieven en EPUB-bestanden lokaal in je browser. Onbeperkte, privé en gratis OCR Studio met export naar TXT, Markdown, doorzoekbare PDF en ZIP.",
+    "ogTitle": "PageMuncher Extract — gratis lokale OCR Studio",
+    "ogDescription": "Geen upload naar een server. Geen paginalimieten. Je bestanden blijven in je browser.",
+    "noscript": "PageMuncher Extract heeft JavaScript nodig voor lokale OCR. Schakel JavaScript in en laad deze pagina opnieuw.",
+    "sourceCode": "Broncode",
+    "interfaceLanguage": "Interfacetaal",
+    "epubModeTitle": "EPUB-extractiemodus",
+    "refreshBooksTitle": "Lijst vernieuwen",
+    "visionApiKeyPlaceholder": "sk-... (lokaal opgeslagen)",
+    "pdfPageSizeTitle": "PDF-paginaformaat",
+    "modalTitle": "Pagina",
+    "modalImgAlt": "Paginavoorbeeld",
+    "modalPlaceholder": "Paginatekst…"
+  },
+  "privacy": {
+    "title": "Privacybeleid — PageMuncher",
+    "description": "Hoe PageMuncher omgaat met documenten, browseropslag, OCR-modellen en optionele Vision AI-verzoeken.",
+    "githubAria": "Broncode op GitHub",
+    "navTerms": "Voorwaarden",
+    "navExtract": "Extract openen",
+    "eyebrow": "Privacybeleid · Bijgewerkt op 2 december 2026",
+    "h1": "Jouw pagina's blijven van jou.",
+    "governingNotice": "Deze vertaling wordt geleverd voor het gemak. Bij enige tegenstrijdigheid is de {enLink} juridisch bindend.",
+    "governingNoticeLinkText": "Engelse versie",
+    "intro": "PageMuncher is een lokaal hulpmiddel voor documenten en OCR. Dit beleid geldt voor de Chrome-extensie PageMuncher en de website pagemuncher.org. Met “documenten” bedoelen we de afbeeldingen, EPUB-bestanden, ZIP-archieven, paginavastleggingen, uitgepakte tekst, OCR-resultaten en metadata die je verstrekt of maakt.",
+    "sections": [
+      {
+        "heading": "Standaardverwerking en -opslag",
+        "paragraphs": [
+          "PageMuncher vereist geen account. Documenten worden in je browser verwerkt en opgeslagen in de IndexedDB daarvan, in de database <code>pagemuncher_db</code>. Dit omvat metadata van boeken, pagina-afbeeldingen, herkende tekst, Vision AI-instellingen en de gekozen Studio-taal. De extensie slaat de interfacetaal apart op in <code>chrome.storage.local</code>. Browseropslag is geen back-up: het wissen van sitegegevens of extensieopslag, het verwijderen van de extensie, privénavigatie of het wissen van browsergegevens kan deze gegevens permanent verwijderen. Exporteer alles wat je wilt bewaren.",
+          "De extensie en de website hebben afzonderlijke opslag. Het wissen van de een wist de ander niet."
+        ]
+      },
+      {
+        "heading": "Netwerkverzoeken",
+        "paragraphs": [
+          "De Engelse en Russische OCR-modellen, de OCR-engine, de worker en het PDF-lettertype zijn meegeleverd met de applicatie. Als je een andere taal selecteert, wordt het bijbehorende taalmodel van Tesseract eenmaal gedownload van de jsDelivr-CDN; latere runs kunnen het model uit de cache gebruiken. Het verzoek geeft je IP-adres en browser-user-agent door aan jsDelivr. De website wordt gehost door Cloudflare, dat standaard aanvraaglogboeken zoals IP-adres, user-agent en opgevraagde URL kan verwerken om de dienst aan te bieden en te beschermen.",
+          "Het laden van een website van een derde partij, waaronder Kindle Cloud Reader, valt onder het privacybeleid van die website. Op ondersteunde readerpagina's kan een inhoudsscript aanwezig zijn, maar het vastleggen van pagina's begint alleen wanneer jij dat start."
+        ]
+      },
+      {
+        "heading": "Optionele Vision AI",
+        "paragraphs": [
+          "Vision AI is standaard uitgeschakeld. Wanneer je een endpoint configureert, worden het adres en het model lokaal opgeslagen in IndexedDB. Een eventueel ingevoerde API-sleutel wordt eveneens lokaal opgeslagen in IndexedDB; PageMuncher versleutelt hem niet en stuurt hem niet naar een PageMuncher-server. Gebruik geen gedeeld browserprofiel als je niet wilt dat andere gebruikers van dat profiel toegang hebben tot de opgeslagen instellingen.",
+          "Als je Vision AI gebruikt, stuurt PageMuncher de geselecteerde pagina-afbeelding en, in hybride modus, de voorlopige OCR-tekst rechtstreeks naar het endpoint dat je hebt ingesteld. 'Probleempagina's opnieuw lezen' stuurt alle momenteel gemarkeerde pagina's met hun afbeeldingen; één pagina opnieuw lezen stuurt alleen die pagina. Een lokaal Ollama-endpoint kan de verwerking op je apparaat houden. Een externe provider ontvangt deze documenten en verwerkt ze volgens zijn eigen voorwaarden en privacybeleid. Controleer de instellingen voor bewaring en modeltraining van je provider voordat je gevoelige gegevens verstuurt.",
+          "PageMuncher heeft geen controle over endpoints van derden en garandeert hun beveiliging, beschikbaarheid of gegevenspraktijken niet."
+        ]
+      },
+      {
+        "heading": "Cookies, analyse en advertenties",
+        "paragraphs": [
+          "PageMuncher plaatst geen advertentiecookies en bevat geen analyse- of telemetriescripts. Het verkoopt geen documenten of persoonsgegevens en gebruikt de inhoud van documenten niet voor advertenties. Hosting en eventuele AI-providers verwerken gegevens alleen zoals hierboven beschreven."
+        ]
+      },
+      {
+        "heading": "Chrome Web Store User Data Policy",
+        "paragraphs": [
+          "<strong>Het gebruik van informatie die via Google API's wordt ontvangen, vindt plaats in overeenstemming met de Chrome Web Store User Data Policy, inclusief de Limited Use-vereisten.</strong>"
+        ]
+      },
+      {
+        "heading": "Jouw keuzes en verwijderen",
+        "paragraphs": [
+          "Gebruik 'Alle opslag wissen' in Studio, verwijder een afzonderlijk boek of wis de gegevens van deze site en de extensie in de instellingen van je browser. Deze acties verwijderen lokaal opgeslagen documenten en instellingen. Ze verwijderen geen kopieën die je hebt geëxporteerd of kopieën die al naar een optionele Vision-provider zijn gestuurd; neem voor die kopieën afzonderlijk contact op met die provider."
+        ]
+      },
+      {
+        "heading": "Kinderen",
+        "paragraphs": [
+          "PageMuncher is niet gericht op kinderen jonger dan 13 jaar en verzamelt niet bewust persoonsgegevens van hen."
+        ]
+      },
+      {
+        "heading": "Wijzigingen en contact",
+        "paragraphs": [
+          "Wezenlijke wijzigingen aan dit beleid worden op deze pagina gedateerd. Vragen kunnen worden ingediend via <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a> of via het contact voor ondersteuning in de vermelding in de Chrome Web Store."
+        ]
+      }
+    ],
+    "footerBack": "Terug naar PageMuncher",
+    "footerTerms": "Gebruiksvoorwaarden",
+    "footerExtract": "Extract openen"
+  },
+  "terms": {
+    "title": "Gebruiksvoorwaarden — PageMuncher",
+    "description": "Voorwaarden, toegestaan gebruik, verantwoordelijkheden op het gebied van auteursrecht en garantie disclaimer voor PageMuncher.",
+    "githubAria": "Broncode op GitHub",
+    "navPrivacy": "Privacy",
+    "navExtract": "Extract openen",
+    "eyebrow": "Gebruiksvoorwaarden · Bijgewerkt op 2 december 2026",
+    "h1": "Gebruik het verantwoord.",
+    "governingNotice": "Deze vertaling wordt geleverd voor het gemak. Bij enige tegenstrijdigheid is de {enLink} juridisch bindend.",
+    "governingNoticeLinkText": "Engelse versie",
+    "intro": "Deze voorwaarden gelden voor de PageMuncher-website, de web-OCR Studio en de Chrome-extensie. Door PageMuncher te gebruiken, ga je akkoord met deze voorwaarden. Als je niet akkoord gaat, gebruik de software dan niet.",
+    "sections": [
+      {
+        "heading": "Toegestaan gebruik",
+        "paragraphs": [
+          "PageMuncher is een algemeen hulpmiddel voor OCR en documentverwerking. Je mag het gebruiken voor documenten die je hebt gemaakt, materiaal in het publieke domein, inhoud die je wettelijk mag kopiëren, persoonlijke studie, aantekeningen, toegankelijkheid en andere wettige doeleinden."
+        ]
+      },
+      {
+        "heading": "Auteursrecht en toegangsbeperkingen",
+        "paragraphs": [
+          "Je bent er zelf verantwoordelijk voor dat je het recht hebt om elk document te openen, vast te leggen, te vermenigvuldigen, te converteren, te exporteren en te delen. Het bezit van een boek of een abonnement op een leesdienst geeft op zichzelf geen toestemming om de inhoud ervan te reproduceren, te herdistribueren of toegangscontroles te verwijderen. De toepasselijke uitzonderingen op het auteursrecht verschillen per rechtsgebied.",
+          "Gebruik PageMuncher niet om intellectueel eigendom te schenden, de voorwaarden van een website of de toepasselijke wet te overtreden, DRM of andere toegangscontroles te omzeilen, betaalmuur- of inlogbeperkingen te ontwijken of auteursrechtelijk beschermde inhoud zonder toestemming te herdistribueren. PageMuncher verleent je geen rechten op de documenten die je verwerkt."
+        ]
+      },
+      {
+        "heading": "Geen banden of goedkeuring",
+        "paragraphs": [
+          "PageMuncher is een onafhankelijk project. Het is niet verbonden met, goedgekeurd door, gesponsord door of geautoriseerd door Amazon, Google, OverDrive of enige andere exploitant van websites of diensten. Product- en bedrijfsnamen worden alleen gebruikt om compatibiliteit of componenten van derden aan te duiden. Alle handelsmerken behoren toe aan hun respectievelijke eigenaren."
+        ]
+      },
+      {
+        "heading": "Diensten van derden",
+        "paragraphs": [
+          "Optionele Vision AI en het downloaden van taalmellen zijn afhankelijk van providers van derden. Je gebruik van die diensten wordt beheerst door hun eigen voorwaarden en privacybeleid en kan aparte kosten met zich meebrengen. Je bent verantwoordelijk voor de endpoints en inloggegevens die je configureert."
+        ]
+      },
+      {
+        "heading": "Nauwkeurigheid en back-ups",
+        "paragraphs": [
+          "OCR en uitgepakte tekst kunnen fouten, omissies of verzonnen tekens bevatten. Controleer de resultaten voordat je erop vertrouwt. Bewaar de originelen en maak back-ups van belangrijke documenten. Browseropslag kan automatisch worden gewist en het project biedt geen cloudback-up of herstel."
+        ]
+      },
+      {
+        "heading": "Geen garantie",
+        "paragraphs": [
+          "DE SOFTWARE WORDT “AS IS” GELEVERD, ZONDER ENIGE GARANTIE, EXPLICIET OF IMPLICIET, MET INBEGRIP VAN, MAAR NIET BEPERKT TOT, DE IMPLICIETE GARANTIES VAN VERKOOPBAARHEID, GESCHIKTHEID VOOR EEN BEPAALD DOEL EN NIET-INBREUK. VOOR ZOVER MAXIMAAL TOEGESTAAN DOOR DE WET ZIJN DE AUTEURS EN RECHTHEBBENDEN NIET AANSPRAKELIJK VOOR ENIGE VORDERING, SCHADE, DATAVERLIES OF ANDERE AANSPRAKELIJKHEID DIE VOORTVLOEIT UIT DE SOFTWARE OF HET GEBRUIK ERVAN. Niets in deze voorwaarden sluit rechten of aansprakelijkheden uit die volgens de toepasselijke wet niet mogen worden uitgesloten."
+        ]
+      },
+      {
+        "heading": "Open-sourcelicentie",
+        "paragraphs": [
+          "De broncode van PageMuncher is uitgegeven onder de MIT-licentie. De MIT-licentie regelt je rechten om de code te kopiëren, te wijzigen en te distribueren; hij breidt je rechten op documenten die door de software worden verwerkt niet uit. Meegeleverde componenten van derden blijven onder hun eigen licenties vallen, zoals beschreven in de Kennisgevingen van derden van het project."
+        ]
+      },
+      {
+        "heading": "Wijzigingen",
+        "paragraphs": [
+          "Deze voorwaarden kunnen worden bijgewerkt naarmate het project of de juridische eisen veranderen. De bovenstaande bijwerkdatum geeft de huidige versie aan. Voortgezet gebruik na een update betekent dat je de herziene voorwaarden accepteert."
+        ]
+      },
+      {
+        "heading": "Contact",
+        "paragraphs": [
+          "Vragen kunnen worden ingediend via <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a> of via het contact voor ondersteuning in de vermelding in de Chrome Web Store."
+        ]
+      }
+    ],
+    "footerBack": "Terug naar PageMuncher",
+    "footerPrivacy": "Privacybeleid",
+    "footerExtract": "Extract openen"
+  }
+}

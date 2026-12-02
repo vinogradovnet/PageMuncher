@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "chooseLang": "Vyberte jazyk",
+    "langNote": "Statické lokalizované stránky jsou k dispozici ve všech 18 jazycích."
+  },
+  "home": {
+    "title": "PageMuncher — vaše stránky, váš text",
+    "description": "PageMuncher je bezplatné, neomezené rozšíření pro Chrome, které pracuje především lokálně. Zachytávejte webové čtečky, rozpoznávejte stránky na svém zařízení a exportujte čistý text.",
+    "brandAria": "Domovská stránka PageMuncher",
+    "skip": "Přejít k obsahu",
+    "mainNav": "Hlavní navigace",
+    "navHow": "Jak to funguje",
+    "navCompare": "Srovnání",
+    "navPrivacy": "Soukromí",
+    "navFaq": "Časté dotazy",
+    "githubLabel": "GitHub",
+    "repoLink": "Zdrojový kód PageMuncher na GitHub",
+    "openStudio": "Otevřít OCR Studio",
+    "heroTitle": "Vaše stránky.<br><em>Váš text.</em>",
+    "heroCopy": "Proměňte webové čtečky, snímky obrazovky a soubory EPUB v čistý, prohledávatelný text. PageMuncher provádí OCR ve vašem prohlížeči, nikoli na cizím serveru.",
+    "download": "Stáhnout rozšíření",
+    "tryDemo": "Prohlédnout rozpoznání stránky",
+    "heroSource": "Zobrazit zdrojový kód na GitHub",
+    "heroFine": "Chrome, Edge, Brave a Arc. Bez účtu. Bez počítadla stránek.",
+    "proofOffline": "Ve výchozím stavu offline",
+    "proofFormats": "TXT · MD · PDF · ZIP",
+    "proofLicense": "Licence MIT",
+    "bookLabel": "Interaktivní ukázka rozpoznání stránky knihy",
+    "renderedPage": "Vykreslená stránka",
+    "recognizedText": "Rozpoznaný text",
+    "readyOnDevice": "Připraveno na vašem zařízení",
+    "recognizingOnDevice": "Rozpoznávání na vašem zařízení…",
+    "turnPage": "Otočit stránku a rozpoznat →",
+    "bookCaption": "Názorná ukázka OCR.<br>Nic neopouští tuto stránku.",
+    "demoNote": "Jde o vestavěný náhled, nikoli skutečné nahrávání. Až budete připraveni, vyzkoušejte skutečné OCR Studio.",
+    "bookSamples": [
+      {
+        "title": "Podoba klidného rána",
+        "lines": [
+          "Světlo se rozprostřelo po stole a vystihlo okraje otevřené knihy.",
+          "Obrázek se stal větou, kterou lze uchovat."
+        ]
+      },
+      {
+        "title": "Poznámky na okraji",
+        "lines": [
+          "Užitečný nástroj ponechává práci ve vašich rukou.",
+          "Zachovejte si zdroj, kontext i slova."
+        ]
+      },
+      {
+        "title": "Police otevřených dveří",
+        "lines": [
+          "Každá stránka je další cestou k myšlence.",
+          "Čtěte pomalu. Vytáhněte, co je důležité. Vraťte se, když to budete potřebovat."
+        ]
+      }
+    ],
+    "howLabel": "Způsob práce",
+    "howTitle": "Z vykreslené stránky<br>k <em>použitelným slovům.</em>",
+    "howIntro": "Ponechejte si stránku před očima. PageMuncher zachytí to, co váš prohlížeč už zobrazuje, rozpozná to lokálně a výsledek uloží ve formátu, který skutečně můžete využít.",
+    "demoAside": "Tento malý příklad ukazuje myšlenku: vlevo je vytištěná stránka, vpravo z ní získaný text. Spusťte ji nebo otevřete OCR Studio a pracujte se svými obrázky.",
+    "demoCta": "Otevřít OCR Studio",
+    "sampleLabel": "Vestavěný vzorek",
+    "sampleTitle": "Průvodce užitečnými nástroji",
+    "sampleBody1": "Dobrý nástroj se v práci ztrácí. Málo vyžaduje, sám se vysvětluje a zanechá vám výsledek, který můžete uchovat.",
+    "sampleBody2": "Text, který zůstává na vašem počítači, je stále vaším textem.",
+    "outputLabel": "Výstup · rozpoznaný text",
+    "outputWaiting": "Zde se zobrazí rozpoznaný text.",
+    "runSample": "Rozpoznat tuto stránku",
+    "demoWaiting": "Čeká na spuštění",
+    "demoRecognizing": "Rozpoznávání…",
+    "demoDone": "Hotovo · 3 textové bloky",
+    "compareLabel": "Srozumitelné srovnání",
+    "compareTitle": "Jiná výchozí nastavení.<br><em>Jiné kompromisy.</em>",
+    "compareIntro": "TextMuncher je schopná webová aplikace s bezplatným plánem a placenými předplatnými. PageMuncher jde jinou cestou: jde o rozšíření spuštěné na vašem počítači, bez limitu stránek a bez účtu.",
+    "scrollHint": "Přejeďte prstem pro srovnání →",
+    "tableLabel": "Srovnání funkcí; na malých obrazovkách posouvejte vodorovně",
+    "compareCaption": "Srovnání vychází z veřejného souboru README projektu PageMuncher, verze 1.1.1. Podrobnosti o produktech se mohou změnit.",
+    "feature": "Funkce",
+    "rowLimit": "Limit stránek",
+    "tmLimit": "30 stránek zdarma; Pro 9,99 USD/měsíc nebo 48 USD/rok",
+    "pmLimit": "Neomezeně, zdarma",
+    "rowAccount": "Účet",
+    "tmAccount": "Nutný pro kompletní postup a Pro",
+    "pmAccount": "Bez účtu a přihlášení",
+    "rowOffline": "Práce offline",
+    "tmOffline": "Vyžaduje webovou aplikaci textmuncher.com",
+    "pmOffline": "Anglické a ruské OCR jsou součástí offline balíčku",
+    "rowReaders": "Webové čtečky",
+    "tmReaders": "Automatické zachytávání Kindle Cloud Reader",
+    "pmReaders": "Kindle, Libby, Google Play Books a webová PDF pomocí kláves nebo selektoru CSS",
+    "rowExport": "Export",
+    "tmExport": "Kopírování, TXT, prohledávatelné PDF",
+    "pmExport": "Kopírování, TXT, Markdown, prohledávatelné PDF s Unicode, ZIP",
+    "rowQuality": "Obtížné stránky",
+    "tmQuality": "Placené cloudové opětovné čtení s Claude Vision",
+    "pmQuality": "Volitelný BYOK, ve výchozím stavu vypnutý; podpora místního Ollama",
+    "rowLanguages": "Jazyky rozhraní",
+    "tmLanguages": "Angličtina",
+    "pmLanguages": "18, s automatickým i ručním výběrem",
+    "rowLicense": "Licence",
+    "tmLicense": "Proprietární",
+    "pmLicense": "MIT",
+    "compareFoot": "TextMuncher i PageMuncher automatizují zachytávání stránek a extrahují soubory EPUB. Rozdíl je v tom, kde se práce provádí a co vše musíte zaregistrovat.",
+    "installLabel": "Instalace",
+    "installTitle": "Tři kroky.<br><em>Bez účtu.</em>",
+    "installIntro": "Načtěte rozšíření do prohlížeče založeného na Chromiu. Rozbalenou složku si uložte na stálé místo.",
+    "step1Title": "Stáhněte a rozbalte",
+    "step1Body": "Získat soubor <code>pagemuncher-v1.1.1.zip</code> můžete v sekci Releases. Rozbalte ho do složky, kterou si uchováte.",
+    "step2Title": "Otevřete rozšíření",
+    "step2Body": "Navštivte <code>chrome://extensions/</code> a zapněte <strong>Režim pro vývojáře</strong>.",
+    "step3Title": "Načtěte rozbalené rozšíření",
+    "step3Body": "Zvolte <strong>Načíst rozbalené</strong> a vyberte složku <code>pagemuncher/</code>, která obsahuje <code>manifest.json</code>. Připněte PageMuncher na panel nástrojů.",
+    "buildNote": "Raději si sestavíte ze zdrojových kódů? Potřebujete Node.js 20 nebo novější.",
+    "sourceLink": "Přečtěte si zdrojový kód a pokyny k sestavení",
+    "privacyLabel": "Soukromí ve výchozím nastavení",
+    "privacyTitle": "Vaše kniha není<br>naším <strong>obchodním modelem.</strong>",
+    "privacyIntro": "Při běžném postupu není žádná telemetrie ani externí server. Zachytané stránky a rozpoznaný text zůstávají ve vašem prohlížeči v IndexedDB.",
+    "privacy1Title": "Lokální OCR",
+    "privacy1Body": "Anglické a ruské modely se dodávají s rozšířením. Rozpoznání běží na vašem počítači pomocí Tesseract.js v6 ve WebAssembly.",
+    "privacy2Title": "Stahování na žádost",
+    "privacy2Body": "Ostatních 16 jazyků OCR se stáhne až při jejich výběru a poté se uloží do místní mezipaměti v IndexedDB.",
+    "privacy3Title": "Volitelný Vision, rozhodnutí je vaše",
+    "privacy3Body": "Opětovné čtení BYOK je ve výchozím stavu vypnuté. Když ho zapnete, na vámi nastavený koncový bod se pošlou pouze označené stránky. Ollama může vše ponechat lokálně.",
+    "privacy4Title": "Oprávnění s jasným účelem",
+    "privacy4Body": "Širší přístup k webům se vyžaduje jen pro režim Univerzální webové čtečky nebo vlastní koncový bod Vision.",
+    "privacyCta": "Přečtěte si zásady ochrany soukromí →",
+    "extractTitle": "Už máte stránky?<br><em>Začněte v OCR Studio.</em>",
+    "extractCopy": "Importujte snímky obrazovky PNG, JPG nebo WEBP případně archiv ZIP. Rozpoznávejte text, kontrolujte ho a exportujte bez instalace rozšíření.",
+    "extractCta": "Otevřít OCR Studio",
+    "extractFine": "Běží ve vašem prohlížeči. Soubory zůstávají na vašem zařízení.",
+    "faqLabel": "Odpovědi na otázky",
+    "faqTitle": "Než<br><em>otočíte stránku.</em>",
+    "faq1Q": "Je PageMuncher opravdu bezplatný a neomezený?",
+    "faq1A": "Ano. Není zde počítadlo stránek, předplatné ani placený plán. OCR potřebuje výpočetní čas vašeho počítače, takže velmi rozsáhlé knihy zpracování trvá déle, software ale neurčuje žádný limit stránek.",
+    "faq2Q": "Funguje vše offline?",
+    "faq2A": "Anglické a ruské OCR je zabudované pro práci offline. Ostatních 16 jazykových modelů se stáhne při prvním použití a poté se uloží do místní mezipaměti. Volitelné opětovné čtení pomocí Vision potřebuje vámi zvolený koncový bod, pokud nepoužijete místní server Ollama.",
+    "faq3Q": "Mohu ho použít pro knihy, které vlastním?",
+    "faq3A": "PageMuncher je určen k osobnímu studiu, poznámkám, zpřístupnění obsahu a pro knihy, které legálně vlastníte nebo máte povolení je kopírovat. Neodstraňuje DRM ani nestahuje chráněné soubory knih; zachytává stránky, které už prohlížeč vykreslil.",
+    "faq4Q": "Co mohu exportovat?",
+    "faq4A": "Kopírujte vyčištěný text s odhadem počtu slov, znaků a tokenů nebo exportujte TXT, Markdown, prohledávatelné PDF s textovou vrstvou Unicode případně ZIP obsahující obrázky stránek a rozpoznaný text.",
+    "footerTag": "Nástroj pracující především lokálně pro uchování slov, která stojí za to.",
+    "footerNav": "Patička",
+    "footerProduct": "Produkt",
+    "releases": "Vydání",
+    "install": "Instalace",
+    "footerProject": "Projekt",
+    "sourceCode": "Zdrojový kód",
+    "license": "Licence MIT",
+    "notices": "Oznámení třetích stran",
+    "footerLegal": "Právní informace",
+    "footerPrivacyLink": "Zásady ochrany soukromí",
+    "termsLink": "Podmínky použití",
+    "fairUse": "Fair use",
+    "legalNote": "Používejte pouze materiál, který máte právo kopírovat. PageMuncher neobchází DRM. Není spojen se společnostmi Amazon, Google ani OverDrive. Software je poskytován „tak, jak je“; viz {termsLink}.",
+    "footerLocal": "Vytvořeno pro váš prohlížeč. Uchováno na vašem zařízení."
+  },
+  "extract": {
+    "title": "PageMuncher Extract — bezplatné lokální OCR a export EPUB a PDF",
+    "description": "Rozpoznávejte snímky obrazovky, archivy ZIP a soubory EPUB lokálně ve svém prohlížeči. Neomezené, soukromé a bezplatné OCR Studio s exportem TXT, Markdown, prohledávatelného PDF a ZIP.",
+    "ogTitle": "PageMuncher Extract — bezplatné lokální OCR Studio",
+    "ogDescription": "Žádné nahrávání na server. Žádný limit stránek. Vaše soubory zůstávají v prohlížeči.",
+    "noscript": "PageMuncher Extract potřebuje pro lokální OCR JavaScript. Povolte JavaScript a tuto stránku znovu načtěte.",
+    "sourceCode": "Zdrojový kód",
+    "interfaceLanguage": "Jazyk rozhraní",
+    "epubModeTitle": "Režim extrakce EPUB",
+    "refreshBooksTitle": "Obnovit seznam",
+    "visionApiKeyPlaceholder": "sk-... (uloženo lokálně)",
+    "pdfPageSizeTitle": "Velikost stránky PDF",
+    "modalTitle": "Stránka",
+    "modalImgAlt": "Náhled stránky",
+    "modalPlaceholder": "Text stránky…"
+  },
+  "privacy": {
+    "title": "Zásady ochrany soukromí — PageMuncher",
+    "description": "Jak PageMuncher nakládá s dokumenty, úložištěm prohlížeče, modely OCR a volitelnými požadavky Vision AI.",
+    "githubAria": "Zdrojový kód na GitHub",
+    "navTerms": "Podmínky",
+    "navExtract": "Otevřít Extract",
+    "eyebrow": "Zásady ochrany soukromí · Aktualizováno 2. prosince 2026",
+    "h1": "Vaše stránky zůstávají vaše.",
+    "governingNotice": "Tento překlad je poskytován pouze pro pohodlí. V případě jakýchkoli rozporů je právně závazná {enLink}.",
+    "governingNoticeLinkText": "anglická verze",
+    "intro": "PageMuncher je nástroj pro práci s dokumenty a OCR, který pracuje především lokálně. Tyto zásady se vztahují na rozšíření PageMuncher pro Chrome a webové stránky pagemuncher.org. „Dokumenty“ znamenají obrázky, soubory EPUB, archivy ZIP, zachycené stránky, extrahovaný text, výsledky OCR a metadata, která poskytnete nebo vytvoříte.",
+    "sections": [
+      {
+        "heading": "Výchozí zpracování a ukládání",
+        "paragraphs": [
+          "PageMuncher nevyžaduje účet. Dokumenty se zpracovávají ve vašem prohlížeči a ukládají do jeho úložiště IndexedDB pod názvem <code>pagemuncher_db</code>. Zahrnuje to metadata knih, obrázky stránek, rozpoznaný text, nastavení Vision AI a zvolený jazyk Studio. Rozšíření si jazyk svého rozhraní ukládá odděleně v <code>chrome.storage.local</code>. Úložiště prohlížeče není zálohou: vymazáním dat webu nebo úložiště rozšíření, odinstalováním rozšíření, použitím anonymního režimu nebo vymazáním dat prohlížeče lze data trvale odstranit. Vše, co si chcete ponechat, si exportujte.",
+          "Rozšíření a webové stránky mají oddělená úložiště. Vymazání jednoho nevymaže to druhé."
+        ]
+      },
+      {
+        "heading": "Síťové požadavky",
+        "paragraphs": [
+          "Anglické a ruské modely OCR, OCR engine, worker a písmo pro PDF jsou součástí aplikace. Výběrem jiného jazyka se jeho jazykový model Tesseract jednou stáhne z CDN jsDelivr; následné spuštění mohou používat model z mezipaměti. Požadavek sdělí službě jsDelivr vaši IP adresu a identifikaci prohlížeče (user agent). Webové stránky hostuje Cloudflare, který může pro zajištění a ochranu služby zpracovávat standardní protokoly požadavků, například IP adresu, identifikaci prohlížeče a požadovanou adresu URL.",
+          "Na načítání webových stránek třetích stran, včetně Kindle Cloud Reader, se vztahují jejich vlastní zásady ochrany soukromí. Na podporovaných stránkách čteček může být přítomen obsahový skript, ale zachytávání stránek začne až na váš podnět."
+        ]
+      },
+      {
+        "heading": "Volitelná služba Vision AI",
+        "paragraphs": [
+          "Vision AI je ve výchozím stavu vypnutá. Až nastavíte koncový bod, jeho adresa a model se uloží lokálně do IndexedDB. Případně zadaný API klíč se rovněž uloží lokálně do IndexedDB; PageMuncher ho nešifruje a neodesílá na server PageMuncher. Nepoužívejte sdílený profil prohlížeče, pokud nechcete, aby ostatní uživatelé tohoto profilu měli přístup k uloženému nastavení.",
+          "Když spustíte Vision AI, PageMuncher odešle vybraný obrázek stránky a v hybridním režimu i jeho předběžný text OCR přímo na vámi nastavený koncový bod. Volba „Znovu přečíst problematické stránky“ odešle všechny právě označené stránky s obrázky; opětovné čtení jedné stránky odešle pouze tu danou stránku. Místní koncový bod Ollama může zpracování ponechat na vašem zařízení. Vzdálený poskytovatel tyto dokumenty obdrží a nakládá s nimi podle svých podmínek a zásad ochrany soukromí. Před odesláním citlivých materiálů si u poskytovatele ověřte nastavení uchovávání dat a trénování modelů.",
+          "PageMuncher nekontroluje koncové body třetích stran a nezaručuje jejich bezpečnost, dostupnost ani postupy při nakládání s daty."
+        ]
+      },
+      {
+        "heading": "Cookies, analytika a reklama",
+        "paragraphs": [
+          "PageMuncher nenastavuje reklamní cookies a neobsahuje analytické ani telemetrické skripty. Neprodává dokumenty ani osobní údaje a nepoužívá obsah dokumentů k reklamě. Hosting a volitelní poskytovatelé AI zpracovávají data pouze výše popsaným způsobem."
+        ]
+      },
+      {
+        "heading": "Chrome Web Store User Data Policy",
+        "paragraphs": [
+          "<strong>Využívání informací získaných přes Google API se řídí zásadami Chrome Web Store User Data Policy, včetně požadavků Limited Use.</strong>"
+        ]
+      },
+      {
+        "heading": "Vaše možnosti a mazání dat",
+        "paragraphs": [
+          "Použijte v Studio příkaz „Vymazat všechna úložiště“, odstraňte konkrétní knihu nebo vymazejte data těchto webových stránek a úložiště rozšíření v nastavení prohlížeče. Tímto kroky odstraníte lokálně uložené dokumenty a nastavení. Nesmažou ale kopie, které jste exportovali, ani kopie už odeslané volitelnému poskytovateli Vision; ohledně těchto kopií kontaktujte daného poskytovatele."
+        ]
+      },
+      {
+        "heading": "Děti",
+        "paragraphs": [
+          "PageMuncher není určen dětem mladším 13 let a vědomě od nich nezhromažďuje osobní údaje."
+        ]
+      },
+      {
+        "heading": "Změny a kontakt",
+        "paragraphs": [
+          "Podstatné změny těchto zásad budou na této stránce opatřeny datem. Dotazy lze zadat přes <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a> nebo přes kontakt na podporu uvedený v popisu v Chrome Web Store."
+        ]
+      }
+    ],
+    "footerBack": "Zpět na PageMuncher",
+    "footerTerms": "Podmínky použití",
+    "footerExtract": "Otevřít Extract"
+  },
+  "terms": {
+    "title": "Podmínky použití — PageMuncher",
+    "description": "Podmínky, přípustné použití, odpovědnost za autorská práva a vyloučení záruk pro PageMuncher.",
+    "githubAria": "Zdrojový kód na GitHub",
+    "navPrivacy": "Soukromí",
+    "navExtract": "Otevřít Extract",
+    "eyebrow": "Podmínky použití · Aktualizováno 2. prosince 2026",
+    "h1": "Používejte odpovědně.",
+    "governingNotice": "Tento překlad je poskytován pouze pro pohodlí. V případě jakýchkoli rozporů jsou právně závazné {enLink}.",
+    "governingNoticeLinkText": "anglická verze",
+    "intro": "Tyto podmínky se vztahují na webové stránky PageMuncher, webové OCR Studio a rozšíření pro Chrome. Používáním PageMuncher souhlasíte s těmito podmínkami. Pokud s nimi nesouhlasíte, software nepoužívejte.",
+    "sections": [
+      {
+        "heading": "Přípustné použití",
+        "paragraphs": [
+          "PageMuncher je univerzální nástroj pro OCR a zpracování dokumentů. Můžete ho použít pro dokumenty, které jste vytvořili, materiály ve volném přístupu, obsah, který máte zákonné právo kopírovat, osobní studium, psaní poznámek, zpřístupnění obsahu a jiné zákonné účely."
+        ]
+      },
+      {
+        "heading": "Autorská práva a omezení přístupu",
+        "paragraphs": [
+          "Výhradně odpovídáte za to, že máte právo každý dokument přistupovat, zachytávat, reprodukovat, převádět, exportovat a sdílet. Vlastnictví knihy nebo předplatné čtenářské služby samo o sobě neopravňuje k reprodukci, dalšímu šíření ani odstranění prvků řízení přístupu k jejímu obsahu. Přípustné výjimky z autorského práva se liší podle právního řádu.",
+          "Nepoužívejte PageMuncher k porušování práv duševního vlastnictví, podmínek webu nebo platných právních předpisů, k obcházení DRM či jiných prvků řízení přístupu, k vyhýbání se placenému přístupu nebo přihlašovacím omezením ani k šíření obsahu chráněného autorskými právy bez svolení. PageMuncher vám neposkytuje žádná práva ke zpracovávaným dokumentům."
+        ]
+      },
+      {
+        "heading": "Žádné spojení ani podpora",
+        "paragraphs": [
+          "PageMuncher je nezávislý projekt. Není spojen se společnostmi Amazon, Google, OverDrive ani jinými provozovateli webů a služeb, není jimi podporován, sponzorován ani autorizován. Názvy produktů a společností se používají pouze k označení kompatibility nebo komponent třetích stran. Všechny ochranné známky patří svým vlastníkům."
+        ]
+      },
+      {
+        "heading": "Služby třetích stran",
+        "paragraphs": [
+          "Volitelná služba Vision AI a stahování jazykových modelů závisí na poskytovatelích třetích stran. Na používání těchto služeb se vztahují jejich vlastní podmínky a zásady ochrany soukromí a může s ním souviset samostatné účtování poplatků. Za nastavované koncové body a přihlašovací údaje odpovídáte sami."
+        ]
+      },
+      {
+        "heading": "Přesnost a zálohy",
+        "paragraphs": [
+          "OCR a extrahovaný text mohou obsahovat chyby, výpusti nebo vymyšlené znaky. Než se na výsledky spolehnete, zkontrolujte je. Originály si uchovávejte a důležité dokumenty zálohujte. Úložiště prohlížeče se může vymazat automaticky a projekt neposkytuje cloudovou zálohu ani obnovu."
+        ]
+      },
+      {
+        "heading": "Vyloučení záruk",
+        "paragraphs": [
+          "SOFTWARE JE POSKYTOVÁN „TAK, JAK JE“, BEZ JAKÝCHKOLI ZÁRUK, VÝSLOVNÝCH NEBO PŘEDPOKLÁDANÝCH, ZEJMÉNA VŠAK BEZ PŘEDPOKLÁDANÝCH ZÁRUK PRODEJNOSTI, VHODNOSTI PRO KONKRÉTNÍ ÚČEL A NEPORUŠOVÁNÍ PRÁV. V MAXIMÁLNÍM ROZSAHU PŘÍPUSTNÉM PLATNÝMI PŘEDPISY AUTOŘI A DRŽITELÉ AUTORSKÝCH PRÁV NEODPOVÍDAJÍ ZA ŽÁDNÉ NÁROKY, ŠKODY, ZTRÁTU DAT ANI JINOU ODPOVĚDNOST VYPLÝVAJÍCÍ ZE SOFTWARU NEBO JEHO POUŽITÍ. Nic v těchto podmínkách nevylučuje práva ani odpovědnost, kterou nelze podle platných právních předpisů vyloučit."
+        ]
+      },
+      {
+        "heading": "Licence otevřeného softwaru",
+        "paragraphs": [
+          "Zdrojový kód PageMuncher je zveřejněn pod licencí MIT. Licence MIT upravuje vaše právo kopírovat, upravovat a šířit kód; nerozšiřuje vaše práva k dokumentům zpracovávaným softwarem. Přibalené komponenty třetích stran zůstávají pod svými příslušnými licencemi, jak je uvedeno v oznámeních třetích stran projektu."
+        ]
+      },
+      {
+        "heading": "Změny",
+        "paragraphs": [
+          "Tyto podmínky se mohou aktualizovat s vývojem projektu nebo změnou právních požadavků. Datum aktualizace výše označuje aktuální verzi. Další používání po aktualizaci znamená souhlas s upravenými podmínkami."
+        ]
+      },
+      {
+        "heading": "Kontakt",
+        "paragraphs": [
+          "Dotazy lze zadat přes <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a> nebo přes kontakt na podporu uvedený v popisu v Chrome Web Store."
+        ]
+      }
+    ],
+    "footerBack": "Zpět na PageMuncher",
+    "footerPrivacy": "Zásady ochrany soukromí",
+    "footerExtract": "Otevřít Extract"
+  }
+}

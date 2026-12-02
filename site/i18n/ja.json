@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "chooseLang": "言語を選択",
+    "langNote": "静的な地域別ページは全18言語で利用できます。"
+  },
+  "home": {
+    "title": "PageMuncher — あなたのページ、あなたのテキスト",
+    "description": "PageMuncher は、無料・無制限・ローカルファーストの Chrome 拡張機能です。Web リーダーをキャプチャし、デバイス上でページを認識して、きれいなテキストをエクスポートできます。",
+    "brandAria": "PageMuncher ホーム",
+    "skip": "コンテンツへ移動",
+    "mainNav": "メインナビゲーション",
+    "navHow": "仕組み",
+    "navCompare": "比較",
+    "navPrivacy": "プライバシー",
+    "navFaq": "よくある質問",
+    "githubLabel": "GitHub",
+    "repoLink": "GitHub の PageMuncher ソースコード",
+    "openStudio": "OCR Studio を開く",
+    "heroTitle": "あなたのページ。<br><em>あなたのテキスト。</em>",
+    "heroCopy": "Web リーダー、スクリーンショット、EPUB ファイルを、きれいで検索可能なテキストに変換します。PageMuncher は OCR を他人のサーバーではなく、ブラウザー内で実行します。",
+    "download": "拡張機能をダウンロード",
+    "tryDemo": "ページ認識を試す",
+    "heroSource": "GitHub でソースコードを見る",
+    "heroFine": "Chrome、Edge、Brave、Arc。アカウント不要。ページ数のカウントなし。",
+    "proofOffline": "既定ではオフライン動作",
+    "proofFormats": "TXT · MD · PDF · ZIP",
+    "proofLicense": "MIT ライセンス",
+    "bookLabel": "書籍ページ認識のインタラクティブデモ",
+    "renderedPage": "表示されたページ",
+    "recognizedText": "認識されたテキスト",
+    "readyOnDevice": "デバイス上で準備完了",
+    "recognizingOnDevice": "デバイス上で認識中…",
+    "turnPage": "ページをめくって認識 →",
+    "bookCaption": "図で解説する OCR の流れ。<br>このページの外には何も送信されません。",
+    "demoNote": "これは実際のアップロードではなく、内蔵のプレビューです。準備ができたら、実際の OCR Studio をお試しください。",
+    "bookSamples": [
+      {
+        "title": "静かな朝の形",
+        "lines": [
+          "光が机の上に広がり、開いた本の端を見つけた。",
+          "絵だったものが一文になり、保存できるようになった。"
+        ]
+      },
+      {
+        "title": "余白からのメモ",
+        "lines": [
+          "便利な道具は、仕事をあなたの手に残すべきだ。",
+          "出典を保ち、文脈を保ち、言葉を保ちなさい。"
+        ]
+      },
+      {
+        "title": "開いた扉が並ぶ本棚",
+        "lines": [
+          "すべてのページは、ある考えへ戻る別の道だ。",
+          "ゆっくり読みなさい。重要なものを抜き出しなさい。必要になったら戻ってきなさい。"
+        ]
+      }
+    ],
+    "howLabel": "動作の流れ",
+    "howTitle": "表示されたページから<br><em>使える言葉へ。</em>",
+    "howIntro": "ページを目の前に置いておきましょう。PageMuncher はブラウザーがすでに表示している内容をキャプチャし、ローカルで認識して、実際に使える形式で結果を返します。",
+    "demoAside": "この小さな例が考え方を示します。左に印刷されたページ、右に抽出されたテキストです。実行するか、OCR Studio を開いて自分の画像で作業できます。",
+    "demoCta": "OCR Studio を開く",
+    "sampleLabel": "内蔵サンプル",
+    "sampleTitle": "便利な道具のフィールドガイド",
+    "sampleBody1": "良い道具は仕事の中に溶け込みます。少ししか要求せず、自らを説明し、残しておけるものをあなたに残します。",
+    "sampleBody2": "自分のマシンに残るテキストは、やはり自分のテキストです。",
+    "outputLabel": "出力 · 認識されたテキスト",
+    "outputWaiting": "認識されたテキストがここに表示されます。",
+    "runSample": "このページを認識",
+    "demoWaiting": "実行待ち",
+    "demoRecognizing": "認識中…",
+    "demoDone": "完了 · テキストブロック 3 件",
+    "compareLabel": "明確な比較",
+    "compareTitle": "異なる既定値。<br><em>異なるトレードオフ。</em>",
+    "compareIntro": "TextMuncher は、無料プランと有料プランを備えた高機能な Web アプリです。PageMuncher は別の道を選びます。ページ制限もアカウントも不要で、コンピューター上で動く拡張機能です。",
+    "scrollHint": "スワイプして比較 →",
+    "tableLabel": "機能の比較。小さい画面では横にスクロールしてください",
+    "compareCaption": "PageMuncher の公開 README（バージョン 1.1.1）に基づく比較です。製品の詳細は変更される場合があります。",
+    "feature": "機能",
+    "rowLimit": "ページ数の上限",
+    "tmLimit": "無料で 30 ページ。Pro は月額 9.99 USD、年額 48 USD",
+    "pmLimit": "無制限・無料",
+    "rowAccount": "アカウント",
+    "tmAccount": "全機能の利用と Pro に必要",
+    "pmAccount": "アカウントもログインも不要",
+    "rowOffline": "オフライン作業",
+    "tmOffline": "textmuncher.com の Web アプリが必要",
+    "pmOffline": "英語とロシア語の OCR をオフライン用に同梱",
+    "rowReaders": "Web リーダー",
+    "tmReaders": "Kindle Cloud Reader の自動キャプチャ",
+    "pmReaders": "Kindle、Libby、Google Play Books、キー操作または CSS セレクターによる Web PDF",
+    "rowExport": "エクスポート",
+    "tmExport": "コピー、TXT、検索可能な PDF",
+    "pmExport": "コピー、TXT、Markdown、検索可能な Unicode PDF、ZIP",
+    "rowQuality": "難しいページ",
+    "tmQuality": "Claude Vision による有料のクラウド再読",
+    "pmQuality": "任意の BYOK、既定では無効。ローカル Ollama に対応",
+    "rowLanguages": "インターフェースの言語",
+    "tmLanguages": "英語",
+    "pmLanguages": "18 言語。自動選択と手動選択に対応",
+    "rowLicense": "ライセンス",
+    "tmLicense": "プロプライエタリ",
+    "pmLicense": "MIT",
+    "compareFoot": "TextMuncher と PageMuncher はどちらもページキャプチャを自動化し、EPUB ファイルを抽出します。違いは、処理がどこで行われるかと、何に登録する必要があるかです。",
+    "installLabel": "インストール",
+    "installTitle": "3 ステップ。<br><em>アカウント不要。</em>",
+    "installIntro": "Chromium ベースのブラウザーに拡張機能を読み込んでください。展開したフォルダーは、恒久的な場所に置いておきます。",
+    "step1Title": "ダウンロードして展開",
+    "step1Body": "Releases から <code>pagemuncher-v1.1.1.zip</code> を取得し、保管するフォルダーに展開してください。",
+    "step2Title": "拡張機能を開く",
+    "step2Body": "<code>chrome://extensions/</code> を開き、<strong>デベロッパーモード</strong>を有効にしてください。",
+    "step3Title": "展開したフォルダーを読み込む",
+    "step3Body": "<strong>パッケージ化されていない拡張機能を読み込む</strong>を選択し、<code>manifest.json</code> を含む <code>pagemuncher/</code> フォルダーを選びます。PageMuncher をツールバーに固定してください。",
+    "buildNote": "ソースからビルドしたい場合は、Node.js 20 以降が必要です。",
+    "sourceLink": "ソースコードとビルド手順を読む",
+    "privacyLabel": "既定はプライバシー優先",
+    "privacyTitle": "あなたの本は、<br>私たちの<strong>ビジネスモデル</strong>ではありません。",
+    "privacyIntro": "通常の処理フローには、テレメトリも外部サーバーもありません。キャプチャしたページと認識したテキストは、ブラウザーの IndexedDB に保存されます。",
+    "privacy1Title": "ローカル OCR",
+    "privacy1Body": "英語とロシア語のモデルは拡張機能に同梱されています。認識は Tesseract.js v6 と WebAssembly により、お使いのマシン上で実行されます。",
+    "privacy2Title": "選択時のみダウンロード",
+    "privacy2Body": "残り 16 言語の OCR モデルは、選択したときにだけダウンロードされ、その後 IndexedDB にローカルキャッシュされます。",
+    "privacy3Title": "Vision は任意、選択はあなたに",
+    "privacy3Body": "BYOK による再読は既定では無効です。有効にしても、フラグが付いたページだけが設定したエンドポイントに送信されます。Ollama を使えばローカルで処理できます。",
+    "privacy4Title": "目的のある権限",
+    "privacy4Body": "サイトへの広いアクセス権限は、Universal Web Reader モードまたはカスタム Vision エンドポイントのためにだけ要求されます。",
+    "privacyCta": "プライバシーポリシーを読む →",
+    "extractTitle": "ページをお持ちですか？<br><em>OCR Studio から始めましょう。</em>",
+    "extractCopy": "PNG、JPG、WEBP のスクリーンショット、または ZIP アーカイブをインポートできます。拡張機能をインストールせずに、テキストの認識、確認、エクスポートができます。",
+    "extractCta": "OCR Studio を開く",
+    "extractFine": "ブラウザー内で動作します。ファイルはデバイスに残ります。",
+    "faqLabel": "質問への回答",
+    "faqTitle": "ページをめくる<br><em>前に。</em>",
+    "faq1Q": "PageMuncher は本当に無料で無制限ですか？",
+    "faq1A": "はい。ページカウンター、サブスクリプション、有料プランはありません。OCR にはコンピューターの処理時間が必要なため、非常に大きな本では時間がかかることがありますが、ソフトウェア側のページ数制限はありません。",
+    "faq2Q": "すべてオフラインで動作しますか？",
+    "faq2A": "英語とロシア語の OCR はオフライン用に同梱されています。残り 16 言語のモデルは初回使用時にダウンロードされ、その後ローカルにキャッシュされます。任意の Vision 再読には、ローカル Ollama サーバーを使う場合を除き、選択したエンドポイントが必要です。",
+    "faq3Q": "自分が所有する本でも使えますか？",
+    "faq3A": "PageMuncher は、個人の学習、メモ取り、アクセシビリティ、および合法に所有しているか、コピーの許可を得ている本を対象としています。DRM を除去したり、保護された書籍ファイルをダウンロードしたりはしません。ブラウザーですでに表示されているページをキャプチャします。",
+    "faq4Q": "何をエクスポートできますか？",
+    "faq4A": "語数、文字数、トークン数の推定付きで整理済みのテキストをコピーするか、TXT、Markdown、Unicode テキスト層を持つ検索可能な PDF、ページ画像と認識テキストを含む ZIP をエクスポートできます。",
+    "footerTag": "残しておきたい言葉を守るための、ローカルファーストのツール。",
+    "footerNav": "フッター",
+    "footerProduct": "製品",
+    "releases": "リリース",
+    "install": "インストール",
+    "footerProject": "プロジェクト",
+    "sourceCode": "ソースコード",
+    "license": "MIT ライセンス",
+    "notices": "サードパーティに関する通知",
+    "footerLegal": "法的情報",
+    "footerPrivacyLink": "プライバシーポリシー",
+    "termsLink": "利用規約",
+    "fairUse": "公正利用",
+    "legalNote": "コピーする権利のある素材のみを使用してください。PageMuncher は DRM を回避しません。Amazon、Google、OverDrive とは提携していません。ソフトウェアは「現状のまま」提供されます。{termsLink}をご覧ください。",
+    "footerLocal": "ブラウザーのために構築。デバイス上に保管。"
+  },
+  "extract": {
+    "title": "PageMuncher Extract — 無料のローカル OCR、EPUB・PDF エクスポート",
+    "description": "スクリーンショット、ZIP アーカイブ、EPUB ファイルをブラウザー内でローカルに認識。無制限・非公開・無料の OCR Studio で TXT、Markdown、検索可能な PDF、ZIP にエクスポートできます。",
+    "ogTitle": "PageMuncher Extract — 無料のローカル OCR Studio",
+    "ogDescription": "サーバーへのアップロードなし。ページ数の制限なし。ファイルはブラウザー内に残ります。",
+    "noscript": "PageMuncher Extract のローカル OCR には JavaScript が必要です。JavaScript を有効にして、このページを再読み込みしてください。",
+    "sourceCode": "ソースコード",
+    "interfaceLanguage": "インターフェースの言語",
+    "epubModeTitle": "EPUB 抽出モード",
+    "refreshBooksTitle": "リストを更新",
+    "visionApiKeyPlaceholder": "sk-...（ローカルに保存）",
+    "pdfPageSizeTitle": "PDF のページサイズ",
+    "modalTitle": "ページ",
+    "modalImgAlt": "ページのプレビュー",
+    "modalPlaceholder": "ページのテキスト…"
+  },
+  "privacy": {
+    "title": "プライバシーポリシー — PageMuncher",
+    "description": "PageMuncher がドキュメント、ブラウザーのストレージ、OCR モデル、任意の Vision AI リクエストをどのように扱うかについて。",
+    "githubAria": "GitHub のソースコード",
+    "navTerms": "利用規約",
+    "navExtract": "Extract を開く",
+    "eyebrow": "プライバシーポリシー · 2026年12月2日更新",
+    "h1": "あなたのページは、あなたのものです。",
+    "governingNotice": "この翻訳は便宜上提供されています。不一致が生じた場合、法的に効力を持つのは{enLink}です。",
+    "governingNoticeLinkText": "英語版",
+    "intro": "PageMuncher は、ローカルファーストのドキュメント・OCR ツールです。このポリシーは、PageMuncher Chrome 拡張機能と pagemuncher.org のウェブサイトに適用されます。「ドキュメント」とは、あなたが提供または作成する画像、EPUB ファイル、ZIP アーカイブ、ページキャプチャ、抽出テキスト、OCR 結果、メタデータを指します。",
+    "sections": [
+      {
+        "heading": "既定の処理と保存",
+        "paragraphs": [
+          "PageMuncher にアカウントは必要ありません。ドキュメントはブラウザー内で処理され、<code>pagemuncher_db</code> という IndexedDB に保存されます。これには、書籍のメタデータ、ページ画像、認識テキスト、Vision AI 設定、Studio の言語選択が含まれます。拡張機能のインターフェース言語は、別途 <code>chrome.storage.local</code> に保存されます。ブラウザーのストレージはバックアップではありません。サイトデータや拡張機能のストレージを消去したり、拡張機能を削除したり、プライベートブラウズを使ったり、ブラウザーデータを消去したりすると、永続的に失われる可能性があります。残しておきたいものはエクスポートしてください。",
+          "拡張機能とウェブサイトのストレージは別です。一方を消去しても、もう一方は消去されません。"
+        ]
+      },
+      {
+        "heading": "ネットワークリクエスト",
+        "paragraphs": [
+          "英語とロシア語の OCR モデル、OCR エンジン、ワーカー、PDF フォントはアプリに同梱されています。別の言語を選ぶと、その Tesseract 言語モデルが jsDelivr CDN から一度ダウンロードされ、以後の実行ではキャッシュされたモデルを使えます。このリクエストによって、IP アドレスとブラウザーのユーザーエージェントが jsDelivr に通知されます。ウェブサイトは Cloudflare が配信しており、サービスの提供と保護のために、IP アドレス、ユーザーエージェント、リクエスト URL などの標準的なリクエストログを処理する場合があります。",
+          "Kindle Cloud Reader を含む第三者のウェブサイトを読み込む場合は、そのサイト自身のプライバシーポリシーが適用されます。対応するリーダーページにはコンテンツスクリプトが存在する場合がありますが、ページキャプチャはあなたが開始したときにしか始まりません。"
+        ]
+      },
+      {
+        "heading": "任意の Vision AI",
+        "paragraphs": [
+          "Vision AI は既定では無効です。エンドポイントを設定すると、そのアドレスとモデルは IndexedDB にローカル保存されます。API キーを入力した場合も IndexedDB にローカル保存され、PageMuncher によって暗号化されたり、PageMuncher サーバーに送信されたりすることはありません。同じプロフィュの他の利用者に保存済み設定へアクセスしてほしくない場合は、共有のブラウザープロフィールを使わないでください。",
+          "Vision AI を実行すると、PageMuncher は選択したページ画像と、Hybrid モードではその OCR 下書きを、設定したエンドポイントへ直接送信します。「問題のあるページを再読」を選ぶと、現在フラグが付いたページが画像とともにすべて送信されます。1 ページだけを再読する場合は、そのページだけが送信されます。ローカルの Ollama エンドポイントなら、処理をデバイス上に保てます。リモートプロバイダーはこれらのドキュメントを受け取り、自社の条件とプライバシーポリシーに従って処理します。機密情報を送信する前に、プロバイダーの保存期間とモデル学習の設定を確認してください。",
+          "PageMuncher は第三者のエンドポイントを管理しておらず、その安全性、可用性、データの取り扱いを保証しません。"
+        ]
+      },
+      {
+        "heading": "Cookie、分析、広告",
+        "paragraphs": [
+          "PageMuncher は広告 Cookie を設定せず、分析やテレメトリのスクリプトも含みません。ドキュメントや個人データを販売することも、ドキュメントの内容を広告に使うこともありません。ホスティングおよび任意の AI プロバイダーは、上記の説明に従ってのみデータを処理します。"
+        ]
+      },
+      {
+        "heading": "Chrome Web Store User Data Policy",
+        "paragraphs": [
+          "<strong>Google API から取得した情報の使用は、Limited Use の要件を含む Chrome Web Store User Data Policy に従います。</strong>"
+        ]
+      },
+      {
+        "heading": "あなたの選択と削除",
+        "paragraphs": [
+          "Studio の「すべてのストレージを消去」を使うか、個別の書籍を削除するか、ブラウザー設定からこのサイトのデータと拡張機能のストレージを消去してください。これらの操作で、ローカル保存されたドキュメントと設定が削除されます。エクスポートしたコピーや、任意の Vision プロバイダーにすでに送信したコピーは削除されません。それらのコピーについては、各プロバイダーに直接お問い合わせください。"
+        ]
+      },
+      {
+        "heading": "子供",
+        "paragraphs": [
+          "PageMuncher は 13 歳未満の子供を対象としておらず、彼らから個人情報を意図的に収集することはありません。"
+        ]
+      },
+      {
+        "heading": "変更とお問い合わせ",
+        "paragraphs": [
+          "このポリシーの重要な変更は、このページに日付を付けて掲載します。お問い合わせは <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a> または Chrome Web Store の掲載情報にあるサポート連絡先からお送りください。"
+        ]
+      }
+    ],
+    "footerBack": "PageMuncher に戻る",
+    "footerTerms": "利用規約",
+    "footerExtract": "Extract を開く"
+  },
+  "terms": {
+    "title": "利用規約 — PageMuncher",
+    "description": "PageMuncher の条件、許容される使用、著作権に関する責任、保証の免責について。",
+    "githubAria": "GitHub のソースコード",
+    "navPrivacy": "プライバシー",
+    "navExtract": "Extract を開く",
+    "eyebrow": "利用規約 · 2026年12月2日更新",
+    "h1": "責任を持ってお使いください。",
+    "governingNotice": "この翻訳は便宜上提供されています。不一致が生じた場合、法的に効力を持つのは{enLink}です。",
+    "governingNoticeLinkText": "英語版",
+    "intro": "これらの条件は、PageMuncher のウェブサイト、Web OCR Studio、Chrome 拡張機能に適用されます。PageMuncher を使用すると、これらの条件に同意したものとみなされます。同意しない場合は、ソフトウェアを使用しないでください。",
+    "sections": [
+      {
+        "heading": "許容される使用",
+        "paragraphs": [
+          "PageMuncher は汎用の OCR・ドキュメント処理ツールです。自分で作成したドキュメント、パブリックドメインの素材、合法的にコピーする権利のあるコンテンツ、個人の学習、メモ取り、アクセシビリティ、その他の合法的な目的に使用できます。"
+        ]
+      },
+      {
+        "heading": "著作権とアクセス制限",
+        "paragraphs": [
+          "各ドキュメントへのアクセス、キャプチャ、複製、変換、エクスポート、共有の権利があるかどうかは、あなた自身の責任です。本を所有していることや読書サービスに加入していることだけでは、内容の複製、再配布、アクセス制限の解除を許可するものではありません。適用される著作権の例外は、法域によって異なります。",
+          "PageMuncher を、知的財産権の侵害、ウェブサイトの条件や適用法の違反、DRM やその他のアクセス制限の回避、有料コンテンツやログイン制限の突破、無断での著作権保護コンテンツの再配布に使用しないでください。PageMuncher は、処理対象のドキュメントに関する権利を一切付与しません。"
+        ]
+      },
+      {
+        "heading": "提携や承認がないこと",
+        "paragraphs": [
+          "PageMuncher は独立したプロジェクトです。Amazon、Google、OverDrive、その他のウェブサイトやサービスの運営者と提携しておらず、それらによる承認、後援、権限の付与も受けていません。製品名や会社名は、互換性やサードパーティのコンポーネントを示すためにのみ使用しています。すべての商標は、それぞれの所有者に帰属します。"
+        ]
+      },
+      {
+        "heading": "第三者サービス",
+        "paragraphs": [
+          "任意の Vision AI や言語モデルのダウンロードは、第三者プロバイダーに依存します。これらのサービスの利用には各社の条件とプライバシーポリシーが適用され、別途費用が発生する場合があります。設定するエンドポイントと認証情報については、あなたが責任を負います。"
+        ]
+      },
+      {
+        "heading": "正確性とバックアップ",
+        "paragraphs": [
+          "OCR や抽出テキストには、誤り、欠落、架空の文字が含まれる場合があります。結果を信用する前に確認してください。原本を保存し、重要なドキュメントのバックアップを取ってください。ブラウザーのストレージは自動的に消去される場合があり、プロジェクトはクラウドバックアップや復旧を提供していません。"
+        ]
+      },
+      {
+        "heading": "保証なし",
+        "paragraphs": [
+          "本ソフトウェアは、明示または黙示を問わず、商品性、特定目的への適合性、非侵害の保証を含むがこれらに限定されない、いかなる保証もなく「現状のまま」提供されます。法律で認められる最大限の範囲において、著者および著作権者は、本ソフトウェアまたはその使用に起因する請求、損害、データの損失、その他の責任について一切責任を負いません。これらの条件のいかなる条項も、適用法が除外を認めていない権利または責任を除外するものではありません。"
+        ]
+      },
+      {
+        "heading": "オープンソースライセンス",
+        "paragraphs": [
+          "PageMuncher のソースコードは MIT ライセンスの下で公開されています。MIT ライセンスはコードのコピー、変更、配布に関する権利を定めるものであり、ソフトウェアが処理するドキュメントに関する権利を拡張するものではありません。同梱のサードパーティコンポーネントは、プロジェクトのサードパーティに関する通知に記載されているとおり、それぞれのライセンスに従います。"
+        ]
+      },
+      {
+        "heading": "変更",
+        "paragraphs": [
+          "プロジェクトや法的要件の変更に伴い、これらの条件が更新される場合があります。上記の更新日が現行バージョンを示します。更新後も使用を続けた場合は、改訂された条件に同意したものとみなされます。"
+        ]
+      },
+      {
+        "heading": "お問い合わせ",
+        "paragraphs": [
+          "お問い合わせは <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a> または Chrome Web Store の掲載情報にあるサポート連絡先からお送りください。"
+        ]
+      }
+    ],
+    "footerBack": "PageMuncher に戻る",
+    "footerPrivacy": "プライバシーポリシー",
+    "footerExtract": "Extract を開く"
+  }
+}

@@ -46,7 +46,15 @@ jobs:
           test -f dist/site/extract/vendor/tesseract/lang/rus.traineddata.gz
           test -f dist/site/privacy/index.html
           test -f dist/site/terms/index.html
+          test -f dist/site/ru/index.html
+          test -f dist/site/ru/extract/index.html
+          test -f dist/site/ru/privacy/index.html
+          test -f dist/site/ru/terms/index.html
+          test -f dist/site/ja/index.html
+          test -f dist/site/sitemap.xml
           test -f dist/site/_headers
+          test -f dist/site/_redirects
+          test ! -d dist/site/i18n
 
       - name: Verify checksum
         run: |

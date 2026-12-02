@@ -1,5 +1,6 @@
 // Lightweight local-first i18n. Locale JSON files are bundled with the extension;
 // no remote translation service is used. The saved manual choice overrides browser language.
+import { assetUrl } from './runtime.js';
 
 export const SUPPORTED_LOCALES = [
   { code: 'ru', label: 'Русский' },
@@ -27,6 +28,16 @@ const BROWSER_TO_TESSERACT = {
   pt: 'por', nl: 'nld', pl: 'pol', cs: 'ces', uk: 'ukr', sv: 'swe', da: 'dan',
   no: 'nor', nb: 'nor', nn: 'nor', fi: 'fin', tr: 'tur', ja: 'jpn'
 };
+
+const TESSERACT_TO_BCP47 = {
+  en: 'en', ru: 'ru', lav: 'lv', deu: 'de', fra: 'fr', spa: 'es', ita: 'it',
+  por: 'pt', nld: 'nl', pol: 'pl', ces: 'cs', ukr: 'uk', swe: 'sv', dan: 'da',
+  nor: 'no', fin: 'fi', tur: 'tr', jpn: 'ja'
+};
+
+export function toBcp47(code) {
+  return TESSERACT_TO_BCP47[normalizeLocale(code)] || 'en';
+}
 
 const cache = new Map();
 let messages = {};
@@ -71,9 +82,7 @@ export function normalizeLocale(value) {
 export async function loadLocale(code) {
   if (cache.has(code)) return cache.get(code);
   const fileCode = code === 'ru' ? 'rus' : code;
-  const localeUrl = globalThis.chrome?.runtime?.getURL
-    ? globalThis.chrome.runtime.getURL(`locales/${fileCode}.json`)
-    : `./locales/${fileCode}.json`;
+  const localeUrl = assetUrl(`locales/${fileCode}.json`);
   const promise = fetch(localeUrl)
     .then((res) => {
       if (!res.ok) throw new Error(`Locale ${code}: HTTP ${res.status}`);
@@ -88,20 +97,26 @@ export async function loadLocale(code) {
 }
 
 export async function initI18n(requested = null) {
+  const isExtension = Boolean(globalThis.chrome?.runtime?.id);
+  const pageLocale = !isExtension
+    ? globalThis.document?.documentElement?.dataset?.pageLocale || null
+    : null;
   const storage = getStorage();
   let saved = null;
-  try {
-    if (storage?.get) {
-      const result = await storage.get('pagemuncherLocale');
-      saved = result?.pagemuncherLocale ?? null;
-    } else {
-      saved = storage?.getItem?.('pagemuncherLocale') || null;
+  if (!pageLocale) {
+    try {
+      if (storage?.get) {
+        const result = await storage.get('pagemuncherLocale');
+        saved = result?.pagemuncherLocale ?? null;
+      } else {
+        saved = storage?.getItem?.('pagemuncherLocale') || null;
+      }
+    } catch {
+      saved = null;
     }
-  } catch {
-    saved = null;
   }
 
-  const wanted = normalizeLocale(saved || requested);
+  const wanted = normalizeLocale(pageLocale || saved || requested);
   try {
     messages = await loadLocale(wanted);
     locale = wanted;
@@ -109,7 +124,7 @@ export async function initI18n(requested = null) {
     messages = await loadLocale('en');
     locale = 'en';
   }
-  document.documentElement.lang = locale;
+  document.documentElement.lang = toBcp47(locale);
   applyTranslations(document);
   return locale;
 }
@@ -139,7 +154,7 @@ export async function setLocale(value) {
   }
   messages = await loadLocale(next);
   locale = next;
-  document.documentElement.lang = locale;
+  document.documentElement.lang = toBcp47(locale);
   applyTranslations(document);
   return next;
 }

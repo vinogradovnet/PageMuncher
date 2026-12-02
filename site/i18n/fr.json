@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "chooseLang": "Choisir la langue",
+    "langNote": "Des pages statiques localisées sont disponibles dans les 18 langues."
+  },
+  "home": {
+    "title": "PageMuncher — tes pages, ton texte",
+    "description": "PageMuncher est une extension Chrome gratuite, illimitée et locale. Capture des lecteurs web, reconnais des pages sur ton appareil et exporte du texte propre.",
+    "brandAria": "Accueil de PageMuncher",
+    "skip": "Aller au contenu",
+    "mainNav": "Navigation principale",
+    "navHow": "Fonctionnement",
+    "navCompare": "Comparaison",
+    "navPrivacy": "Confidentialité",
+    "navFaq": "FAQ",
+    "githubLabel": "GitHub",
+    "repoLink": "Code source de PageMuncher sur GitHub",
+    "openStudio": "Ouvrir OCR Studio",
+    "heroTitle": "Tes pages.<br><em>Ton texte.</em>",
+    "heroCopy": "Transforme des lecteurs web, des captures d’écran et des fichiers EPUB en texte propre et consultable. PageMuncher exécute l’OCR dans ton navigateur, pas sur le serveur de quelqu’un d’autre.",
+    "download": "Télécharger l’extension",
+    "tryDemo": "Voir la reconnaissance d’une page",
+    "heroSource": "Voir le code source sur GitHub",
+    "heroFine": "Chrome, Edge, Brave et Arc. Sans compte. Sans compteur de pages.",
+    "proofOffline": "Hors ligne par défaut",
+    "proofFormats": "TXT · MD · PDF · ZIP",
+    "proofLicense": "Sous licence MIT",
+    "bookLabel": "Démonstration interactive de la reconnaissance d’une page de livre",
+    "renderedPage": "Page affichée",
+    "recognizedText": "Texte reconnu",
+    "readyOnDevice": "Prêt sur ton appareil",
+    "recognizingOnDevice": "Reconnaissance sur ton appareil…",
+    "turnPage": "Tourner la page et reconnaître →",
+    "bookCaption": "Une boucle OCR illustrée.<br>Rien ne quitte cette page.",
+    "demoNote": "Il s’agit d’un aperçu intégré, pas d’un téléversement réel. Essaie le véritable OCR Studio quand tu es prêt.",
+    "bookSamples": [
+      {
+        "title": "La forme d’un matin tranquille",
+        "lines": [
+          "La lumière s’est posée sur le bureau, trouvant les bords d’un livre ouvert.",
+          "Ce qui était une image est devenu une phrase, prête à être conservée."
+        ]
+      },
+      {
+        "title": "Notes dans la marge",
+        "lines": [
+          "Un outil utile devrait laisser le travail entre tes mains.",
+          "Garde la source, garde le contexte, garde les mots."
+        ]
+      },
+      {
+        "title": "Une étagère de portes ouvertes",
+        "lines": [
+          "Chaque page est une autre façon de revenir à une idée.",
+          "Lis lentement. Extrais l’essentiel. Reviens quand tu en as besoin."
+        ]
+      }
+    ],
+    "howLabel": "La méthode de travail",
+    "howTitle": "D’une page affichée<br>à des <em>mots exploitables.</em>",
+    "howIntro": "Garde la page devant toi. PageMuncher capture ce que ton navigateur affiche déjà, le reconnaît localement et le convertit dans un format réellement utilisable.",
+    "demoAside": "Cet exemple miniature montre l’idée : une page imprimée à gauche, son texte extrait à droite. Lance-le ou ouvre OCR Studio pour travailler avec tes propres images.",
+    "demoCta": "Ouvrir OCR Studio",
+    "sampleLabel": "Exemple intégré",
+    "sampleTitle": "Un guide pratique des outils utiles",
+    "sampleBody1": "Un bon outil disparaît dans le travail. Il demande peu, s’explique de lui-même et te laisse quelque chose que tu peux conserver.",
+    "sampleBody2": "Un texte qui reste sur ta machine reste un texte qui t’appartient.",
+    "outputLabel": "Sortie · texte reconnu",
+    "outputWaiting": "Le texte reconnu apparaîtra ici.",
+    "runSample": "Reconnaître cette page",
+    "demoWaiting": "En attente de lancement",
+    "demoRecognizing": "Reconnaissance…",
+    "demoDone": "Terminé · 3 blocs de texte",
+    "compareLabel": "Une comparaison claire",
+    "compareTitle": "Des valeurs par défaut différentes.<br><em>Des compromis différents.</em>",
+    "compareIntro": "TextMuncher est une application web aboutie avec une offre gratuite et des forfaits payants. PageMuncher suit une autre voie : une extension qui fonctionne sur ton ordinateur, sans limite de pages ni compte.",
+    "scrollHint": "Balayer pour comparer →",
+    "tableLabel": "Comparaison des fonctionnalités ; fais défiler horizontalement sur les petits écrans",
+    "compareCaption": "Comparaison fondée sur le README public de PageMuncher, version 1.1.1. Les détails des produits peuvent évoluer.",
+    "feature": "Fonctionnalité",
+    "rowLimit": "Limite de pages",
+    "tmLimit": "30 pages gratuites ; Pro 9,99 $/mois ou 48 $/an",
+    "pmLimit": "Illimité, gratuit",
+    "rowAccount": "Compte",
+    "tmAccount": "Requis pour le flux complet et Pro",
+    "pmAccount": "Aucun compte ni connexion",
+    "rowOffline": "Utilisation hors ligne",
+    "tmOffline": "Nécessite l’application web textmuncher.com",
+    "pmOffline": "OCR anglais et russe inclus pour le hors ligne",
+    "rowReaders": "Lecteurs web",
+    "tmReaders": "Capture automatique dans Kindle Cloud Reader",
+    "pmReaders": "Kindle, Libby, Google Play Books et documents PDF du web consultables au clavier ou par sélecteur CSS",
+    "rowExport": "Exportation",
+    "tmExport": "Copie, TXT, PDF consultable",
+    "pmExport": "Copie, TXT, Markdown, PDF Unicode consultable, ZIP",
+    "rowQuality": "Pages difficiles",
+    "tmQuality": "Relecture cloud payante avec Claude Vision",
+    "pmQuality": "BYOK facultatif, désactivé par défaut ; Ollama local pris en charge",
+    "rowLanguages": "Langues de l’interface",
+    "tmLanguages": "Anglais",
+    "pmLanguages": "18, avec sélection automatique et manuelle",
+    "rowLicense": "Licence",
+    "tmLicense": "Propriétaire",
+    "pmLicense": "MIT",
+    "compareFoot": "TextMuncher et PageMuncher automatisent tous deux la capture des pages et extraient les fichiers EPUB. La différence réside dans le lieu du traitement et dans l’inscription exigée.",
+    "installLabel": "Installation",
+    "installTitle": "Trois étapes.<br><em>Sans compte.</em>",
+    "installIntro": "Charge l’extension dans un navigateur basé sur Chromium. Conserve le dossier décompressé à un emplacement permanent.",
+    "step1Title": "Télécharger et décompresser",
+    "step1Body": "Télécharge <code>pagemuncher-v1.1.1.zip</code> depuis les Releases et extrais-le dans un dossier que tu conserveras.",
+    "step2Title": "Ouvrir les extensions",
+    "step2Body": "Ouvre <code>chrome://extensions/</code> et active le <strong>mode développeur</strong>.",
+    "step3Title": "Charger le dossier décompressé",
+    "step3Body": "Choisis <strong>Charger l’extension non empaquetée</strong> et sélectionne le dossier <code>pagemuncher/</code> contenant <code>manifest.json</code>. Épingle PageMuncher à ta barre d’outils.",
+    "buildNote": "Tu préfères compiler depuis les sources ? Node.js 20 ou une version plus récente est requis.",
+    "sourceLink": "Lire le code source et les instructions de compilation",
+    "privacyLabel": "Confidentialité par défaut",
+    "privacyTitle": "Ton livre n’est pas<br>notre <strong>modèle économique.</strong>",
+    "privacyIntro": "Le flux habituel ne comporte ni télémétrie ni serveur externe. Les pages capturées et le texte reconnu restent dans l’IndexedDB de ton navigateur.",
+    "privacy1Title": "OCR locale",
+    "privacy1Body": "Les modèles anglais et russe sont inclus dans l’extension. La reconnaissance s’exécute sur ta machine avec Tesseract.js v6 en WebAssembly.",
+    "privacy2Title": "Téléchargements explicites",
+    "privacy2Body": "Les 16 autres langues OCR ne sont téléchargées que lorsque tu les sélectionnes, puis mises en cache localement dans IndexedDB.",
+    "privacy3Title": "Vision facultative, tu décides",
+    "privacy3Body": "La relecture BYOK est désactivée par défaut. Si elle est activée, seules les pages signalées sont envoyées à l’endpoint que tu configures. Ollama peut garder le traitement local.",
+    "privacy4Title": "Des autorisations justifiées",
+    "privacy4Body": "Un accès plus large aux sites n’est demandé que pour le mode lecteur web universel ou pour un endpoint Vision personnalisé.",
+    "privacyCta": "Lire la politique de confidentialité →",
+    "extractTitle": "Tu as déjà des pages ?<br><em>Commence par OCR Studio.</em>",
+    "extractCopy": "Importe des captures PNG, JPG ou WEBP, ou une archive ZIP. Reconnais le texte, vérifie-le et exporte-le sans installer l’extension.",
+    "extractCta": "Ouvrir OCR Studio",
+    "extractFine": "Fonctionne dans ton navigateur. Les fichiers restent sur ton appareil.",
+    "faqLabel": "Questions et réponses",
+    "faqTitle": "Avant de<br><em>tourner la page.</em>",
+    "faq1Q": "PageMuncher est-il vraiment gratuit et illimité ?",
+    "faq1A": "Oui. Il n’y a ni compteur de pages, ni abonnement, ni offre payante. L’OCR utilise le temps de calcul de ton ordinateur : les très gros livres peuvent donc prendre plus de temps, mais le logiciel n’impose aucune limite de pages.",
+    "faq2Q": "Tout fonctionne-t-il hors ligne ?",
+    "faq2A": "Les OCR anglais et russe sont inclus pour une utilisation hors ligne. Les 16 autres modèles linguistiques sont téléchargés à la première utilisation, puis mis en cache localement. La relecture Vision facultative nécessite l’endpoint de ton choix, sauf si tu utilises un serveur Ollama local.",
+    "faq3Q": "Puis-je l’utiliser avec des livres qui m’appartiennent ?",
+    "faq3A": "PageMuncher est destiné à l’étude personnelle, à la prise de notes, à l’accessibilité et aux livres que tu possèdes légalement ou que tu es autorisé à copier. Il ne retire pas les DRM et ne télécharge pas de fichiers de livres protégés ; il capture les pages déjà affichées dans ton navigateur.",
+    "faq4Q": "Que puis-je exporter ?",
+    "faq4A": "Copie le texte nettoyé avec des estimations du nombre de mots, de caractères et de tokens, ou exporte en TXT, Markdown, PDF consultable avec une couche de texte Unicode, ou ZIP contenant les images des pages et le texte reconnu.",
+    "footerTag": "Un outil local pour conserver les mots qui méritent de rester.",
+    "footerNav": "Pied de page",
+    "footerProduct": "Produit",
+    "releases": "Versions publiées",
+    "install": "Installer",
+    "footerProject": "Projet",
+    "sourceCode": "Code source",
+    "license": "Licence MIT",
+    "notices": "Avis relatifs aux tiers",
+    "footerLegal": "Mentions juridiques",
+    "footerPrivacyLink": "Politique de confidentialité",
+    "termsLink": "Conditions d’utilisation",
+    "fairUse": "Usage équitable",
+    "legalNote": "Utilise uniquement des contenus que tu as le droit de copier. PageMuncher ne contourne pas les DRM. Aucune affiliation avec Amazon, Google ou OverDrive. Le logiciel est fourni « en l’état » ; voir {termsLink}.",
+    "footerLocal": "Conçu pour ton navigateur. Conservé sur ton appareil."
+  },
+  "extract": {
+    "title": "PageMuncher Extract — OCR local gratuit, export EPUB et PDF",
+    "description": "Reconnais des captures d’écran, des archives ZIP et des fichiers EPUB localement dans ton navigateur. OCR Studio gratuit, privé et illimité, avec export TXT, Markdown, PDF consultable et ZIP.",
+    "ogTitle": "PageMuncher Extract — OCR Studio local gratuit",
+    "ogDescription": "Aucun téléversement vers un serveur. Aucune limite de pages. Tes fichiers restent dans ton navigateur.",
+    "noscript": "PageMuncher Extract nécessite JavaScript pour l’OCR local. Active JavaScript et recharge cette page.",
+    "sourceCode": "Code source",
+    "interfaceLanguage": "Langue de l’interface",
+    "epubModeTitle": "Mode d’extraction EPUB",
+    "refreshBooksTitle": "Actualiser la liste",
+    "visionApiKeyPlaceholder": "sk-... (stockée localement)",
+    "pdfPageSizeTitle": "Format de page PDF",
+    "modalTitle": "Page",
+    "modalImgAlt": "Aperçu de la page",
+    "modalPlaceholder": "Texte de la page…"
+  },
+  "privacy": {
+    "title": "Politique de confidentialité — PageMuncher",
+    "description": "Comment PageMuncher traite les documents, le stockage du navigateur, les modèles OCR et les requêtes Vision AI facultatives.",
+    "githubAria": "Code source sur GitHub",
+    "navTerms": "Conditions",
+    "navExtract": "Ouvrir Extract",
+    "eyebrow": "Politique de confidentialité · Mise à jour du 2 décembre 2026",
+    "h1": "Tes pages restent tiennes.",
+    "governingNotice": "Cette traduction est fournie par commodité. En cas de divergence, la {enLink} fait juridiquement foi.",
+    "governingNoticeLinkText": "version anglaise",
+    "intro": "PageMuncher est un outil local de traitement de documents et d’OCR. Cette politique couvre l’extension Chrome PageMuncher et le site pagemuncher.org. Par « documents », on entend les images, fichiers EPUB, archives ZIP, captures de pages, textes extraits, résultats OCR et métadonnées que tu fournis ou crées.",
+    "sections": [
+      {
+        "heading": "Traitement et stockage par défaut",
+        "paragraphs": [
+          "PageMuncher n’exige pas de compte. Les documents sont traités dans ton navigateur et stockés dans son IndexedDB sous <code>pagemuncher_db</code>. Cela comprend les métadonnées des livres, les images des pages, le texte reconnu, les paramètres Vision AI et la langue choisie pour Studio. L’extension stocke séparément la langue de son interface dans <code>chrome.storage.local</code>. Le stockage du navigateur n’est pas une sauvegarde : effacer les données du site ou de l’extension, désinstaller l’extension, utiliser la navigation privée ou effacer les données du navigateur peut supprimer définitivement ces données. Exporte tout ce que tu souhaites conserver.",
+          "L’extension et le site disposent de stockages distincts. Effacer l’un n’efface pas l’autre."
+        ]
+      },
+      {
+        "heading": "Requêtes réseau",
+        "paragraphs": [
+          "Les modèles OCR anglais et russe, le moteur OCR, le worker et la police PDF sont inclus dans l’application. La sélection d’une autre langue télécharge une seule fois son modèle linguistique Tesseract depuis le CDN jsDelivr ; les exécutions suivantes peuvent utiliser le modèle en cache. La requête communique ton adresse IP et ton agent utilisateur de navigateur à jsDelivr. Le site est servi par Cloudflare, qui peut traiter des journaux de requêtes standard tels que l’adresse IP, l’agent utilisateur et l’URL demandée afin de fournir et de protéger le service.",
+          "Le chargement d’un site tiers, y compris Kindle Cloud Reader, est soumis à la politique de confidentialité de ce site. Un script de contenu peut être présent sur les pages de lecteurs prises en charge, mais la capture des pages ne commence que lorsque tu la déclenches."
+        ]
+      },
+      {
+        "heading": "Vision AI facultative",
+        "paragraphs": [
+          "Vision AI est désactivée par défaut. Lorsque tu configures un endpoint, son adresse et son modèle sont enregistrés localement dans IndexedDB. Une clé API, si elle est saisie, est également enregistrée localement dans IndexedDB ; PageMuncher ne la chiffre pas et ne l’envoie pas à un serveur PageMuncher. N’utilise pas de profil de navigateur partagé si tu ne veux pas que les autres utilisateurs de ce profil puissent accéder aux paramètres enregistrés.",
+          "Si tu utilises Vision AI, PageMuncher envoie l’image de la page sélectionnée et, en mode hybride, son brouillon OCR directement à l’endpoint que tu as configuré. L’option « Relire les pages problématiques » envoie toutes les pages actuellement signalées avec leurs images ; la relecture d’une seule page envoie uniquement celle-ci. Un endpoint Ollama local peut garder le traitement sur ton appareil. Un fournisseur distant reçoit ces documents et les traite selon ses propres conditions et sa politique de confidentialité. Vérifie les paramètres de conservation et d’entraînement des modèles de ton fournisseur avant d’envoyer des documents sensibles.",
+          "PageMuncher ne contrôle pas les endpoints tiers et ne garantit ni leur sécurité, ni leur disponibilité, ni leurs pratiques en matière de données."
+        ]
+      },
+      {
+        "heading": "Cookies, mesure d’audience et publicité",
+        "paragraphs": [
+          "PageMuncher ne dépose aucun cookie publicitaire et ne contient aucun script de mesure d’audience ou de télémétrie. Il ne vend ni documents ni données personnelles et n’utilise pas le contenu des documents à des fins publicitaires. L’hébergement et les fournisseurs IA facultatifs ne traitent les données que de la manière décrite ci-dessus."
+        ]
+      },
+      {
+        "heading": "Chrome Web Store User Data Policy",
+        "paragraphs": [
+          "<strong>L’utilisation des informations reçues des API Google respectera la Chrome Web Store User Data Policy, y compris les exigences Limited Use.</strong>"
+        ]
+      },
+      {
+        "heading": "Tes choix et la suppression des données",
+        "paragraphs": [
+          "Utilise « Vider tout le stockage » dans Studio, supprime un livre individuellement ou efface les données de ce site et le stockage de l’extension dans les paramètres de ton navigateur. Ces actions suppriment les documents et paramètres stockés localement. Elles ne suppriment ni les copies que tu as exportées ni les copies déjà envoyées à un fournisseur Vision facultatif ; contacte ce fournisseur séparément au sujet de ses copies."
+        ]
+      },
+      {
+        "heading": "Enfants",
+        "paragraphs": [
+          "PageMuncher ne s’adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment de données personnelles les concernant."
+        ]
+      },
+      {
+        "heading": "Modifications et contact",
+        "paragraphs": [
+          "Les modifications substantielles de cette politique seront datées sur cette page. Les questions peuvent être soumises via <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a> ou par le contact d’assistance indiqué dans la fiche Chrome Web Store."
+        ]
+      }
+    ],
+    "footerBack": "Retour à PageMuncher",
+    "footerTerms": "Conditions d’utilisation",
+    "footerExtract": "Ouvrir Extract"
+  },
+  "terms": {
+    "title": "Conditions d’utilisation — PageMuncher",
+    "description": "Conditions d’utilisation, usages autorisés, responsabilités en matière de droit d’auteur et exclusion de garantie pour PageMuncher.",
+    "githubAria": "Code source sur GitHub",
+    "navPrivacy": "Confidentialité",
+    "navExtract": "Ouvrir Extract",
+    "eyebrow": "Conditions d’utilisation · Mise à jour du 2 décembre 2026",
+    "h1": "Utilise-le de manière responsable.",
+    "governingNotice": "Cette traduction est fournie par commodité. En cas de divergence, la {enLink} fait juridiquement foi.",
+    "governingNoticeLinkText": "version anglaise",
+    "intro": "Ces conditions s’appliquent au site web PageMuncher, à l’OCR Studio web et à l’extension Chrome. En utilisant PageMuncher, tu acceptes ces conditions. Si tu ne les acceptes pas, n’utilise pas le logiciel.",
+    "sections": [
+      {
+        "heading": "Utilisation autorisée",
+        "paragraphs": [
+          "PageMuncher est un outil d’OCR et de traitement de documents à usage général. Tu peux l’utiliser pour des documents que tu as créés, des contenus du domaine public, des contenus que tu es légalement autorisé à copier, l’étude personnelle, la prise de notes, l’accessibilité et toute autre fin licite."
+        ]
+      },
+      {
+        "heading": "Droit d’auteur et restrictions d’accès",
+        "paragraphs": [
+          "Tu es seul responsable de l’obtention du droit d’accéder à chaque document, de le capturer, le reproduire, le convertir, l’exporter et le partager. La possession d’un livre ou un abonnement à un service de lecture ne confère pas, à elle seule, le droit de reproduire, de redistribuer ou de retirer les contrôles d’accès de son contenu. Les exceptions applicables au droit d’auteur varient selon les juridictions.",
+          "N’utilise pas PageMuncher pour enfreindre la propriété intellectuelle, les conditions d’un site ou la loi applicable, contourner des DRM ou d’autres contrôles d’accès, éluder des restrictions de paiement ou de connexion, ou redistribuer des contenus protégés sans autorisation. PageMuncher ne t’accorde aucun droit sur les documents que tu traites."
+        ]
+      },
+      {
+        "heading": "Aucune affiliation ni approbation",
+        "paragraphs": [
+          "PageMuncher est un projet indépendant. Il n’est affilié à Amazon, Google, OverDrive ni à aucun autre exploitant de sites web ou de services, et n’est ni approuvé, ni sponsorisé, ni autorisé par eux. Les noms de produits et d’entreprises servent uniquement à identifier la compatibilité ou les composants tiers. Toutes les marques appartiennent à leurs propriétaires respectifs."
+        ]
+      },
+      {
+        "heading": "Services tiers",
+        "paragraphs": [
+          "Vision AI facultative et les téléchargements de modèles linguistiques dépendent de fournisseurs tiers. Ton utilisation de ces services est régie par leurs propres conditions et politiques de confidentialité et peut entraîner des frais distincts. Tu es responsable des endpoints et des identifiants que tu configures."
+        ]
+      },
+      {
+        "heading": "Exactitude et sauvegardes",
+        "paragraphs": [
+          "L’OCR et le texte extrait peuvent contenir des erreurs, des omissions ou des caractères inventés. Vérifie les résultats avant de t’y fier. Conserve les originaux et sauvegarde les documents importants. Le stockage du navigateur peut être effacé automatiquement et le projet ne fournit ni sauvegarde cloud ni récupération."
+        ]
+      },
+      {
+        "heading": "Aucune garantie",
+        "paragraphs": [
+          "LE LOGICIEL EST FOURNI « EN L’ÉTAT », SANS AUCUNE GARANTIE EXPRESSE OU IMPLICITE, Y COMPRIS, MAIS SANS S’Y LIMITER, LES GARANTIES IMPLICITES DE QUALITÉ MARCHANDE, D’ADÉQUATION À UN USAGE PARTICULIER ET D’ABSENCE DE CONTREFAÇON. DANS LA MESURE MAXIMALE AUTORISÉE PAR LA LOI, LES AUTEURS ET LES DÉTENTEURS DU DROIT D’AUTEUR NE SONT PAS RESPONSABLES DE RÉCLAMATION, DOMMAGE, PERTE DE DONNÉES OU AUTRE RESPONSABILITÉ DÉCOULANT DU LOGICIEL OU DE SON UTILISATION. Rien dans ces conditions n’exclut des droits ou responsabilités que la loi applicable ne permet pas d’exclure."
+        ]
+      },
+      {
+        "heading": "Licence open source",
+        "paragraphs": [
+          "Le code source de PageMuncher est publié sous la licence MIT. La licence MIT régit tes droits de copier, modifier et distribuer le code ; elle n’étend pas tes droits sur les documents traités par le logiciel. Les composants tiers inclus restent soumis à leurs licences respectives, comme indiqué dans les Third-Party Notices du projet."
+        ]
+      },
+      {
+        "heading": "Modifications",
+        "paragraphs": [
+          "Ces conditions peuvent être mises à jour au fil de l’évolution du projet ou des exigences juridiques. La date de mise à jour ci-dessus identifie la version actuelle. La poursuite de l’utilisation après une mise à jour vaut acceptation des conditions révisées."
+        ]
+      },
+      {
+        "heading": "Contact",
+        "paragraphs": [
+          "Les questions peuvent être soumises via <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a> ou par le contact d’assistance indiqué dans la fiche Chrome Web Store."
+        ]
+      }
+    ],
+    "footerBack": "Retour à PageMuncher",
+    "footerPrivacy": "Politique de confidentialité",
+    "footerExtract": "Ouvrir Extract"
+  }
+}

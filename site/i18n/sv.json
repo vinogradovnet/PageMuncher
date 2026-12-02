@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "chooseLang": "Välj språk",
+    "langNote": "Statiska lokaliserade sidor finns tillgängliga på alla 18 språk."
+  },
+  "home": {
+    "title": "PageMuncher — dina sidor, din text",
+    "description": "PageMuncher är ett gratis, obegränsat Chrome-tillägg som främst arbetar lokalt. Fånga webbaserade läsare, känn igen sidor på din enhet och exportera ren text.",
+    "brandAria": "PageMunchers startsida",
+    "skip": "Hoppa till innehållet",
+    "mainNav": "Huvudnavigation",
+    "navHow": "Så fungerar det",
+    "navCompare": "Jämförelse",
+    "navPrivacy": "Integritet",
+    "navFaq": "Vanliga frågor",
+    "githubLabel": "GitHub",
+    "repoLink": "PageMunchers källkod på GitHub",
+    "openStudio": "Öppna OCR Studio",
+    "heroTitle": "Dina sidor.<br><em>Din text.</em>",
+    "heroCopy": "Förvandla webbaserade läsare, skärmbilder och EPUB-filer till ren, sökbar text. PageMuncher kör OCR i din webbläsare, inte på någon annans server.",
+    "download": "Hämta tillägget",
+    "tryDemo": "Se hur en sida känns igen",
+    "heroSource": "Visa källkoden på GitHub",
+    "heroFine": "Chrome, Edge, Brave och Arc. Inget konto. Ingen sidräknare.",
+    "proofOffline": "Offline som standard",
+    "proofFormats": "TXT · MD · PDF · ZIP",
+    "proofLicense": "MIT-licensierad",
+    "bookLabel": "Interaktiv demonstration av sidigenkänning för böcker",
+    "renderedPage": "Renderad sida",
+    "recognizedText": "Ikörd text",
+    "readyOnDevice": "Klart på din enhet",
+    "recognizingOnDevice": "Känner igen på din enhet…",
+    "turnPage": "Vänd sidan och kör igenkänning →",
+    "bookCaption": "En tydlig OCR-loop.<br>Ingenting lämnar den här sidan.",
+    "demoNote": "Det här är en inbyggd förhandsgranskning, inte en riktig uppladdning. Prova det riktiga OCR Studio när du är redo.",
+    "bookSamples": [
+      {
+        "title": "Formen av en stillsam morgon",
+        "lines": [
+          "Ljuset bredde ut sig över skrivbordet och fångade kanterna på en öppen bok.",
+          "Det som hade varit en bild blev en mening, redo att bevaras."
+        ]
+      },
+      {
+        "title": "Anteckningar från marginalen",
+        "lines": [
+          "Ett användbart verktyg lämnar arbetet i dina händer.",
+          "Behåll källan, behåll sammanhanget, behåll orden."
+        ]
+      },
+      {
+        "title": "En hylla av öppna dörrar",
+        "lines": [
+          "Varje sida är en ny väg tillbaka till en tanke.",
+          "Läs långsamt. Plocka ut det som är viktigt. Återvänd när du behöver det."
+        ]
+      }
+    ],
+    "howLabel": "Arbetssättet",
+    "howTitle": "Från en renderad sida<br>till <em>användbara ord.</em>",
+    "howIntro": "Behåll sidan framför dig. PageMuncher fångar det din webbläsare redan visar, känner igen det lokalt och ger dig resultatet i ett format du faktiskt kan använda.",
+    "demoAside": "Det här lilla exemplet visar idén: en tryckt sida till vänster och den extraherade texten till höger. Kör den eller öppna OCR Studio för att arbeta med dina egna bilder.",
+    "demoCta": "Öppna OCR Studio",
+    "sampleLabel": "Inbyggt exempel",
+    "sampleTitle": "En fälthandbok för användbara verktyg",
+    "sampleBody1": "Ett bra verktyg försvinner in i arbetet. Det kräver lite, förklarar sig självt och lämnar kvar något du kan behålla.",
+    "sampleBody2": "Text som stannar på din dator är fortfarande text du äger.",
+    "outputLabel": "Utdata · ikänd text",
+    "outputWaiting": "Ikörd text visas här.",
+    "runSample": "Känn igen sidan",
+    "demoWaiting": "Väntar på att köras",
+    "demoRecognizing": "Känner igen…",
+    "demoDone": "Klart · 3 textblock",
+    "compareLabel": "En tydlig jämförelse",
+    "compareTitle": "Olika standardvärden.<br><em>Olika avvägningar.</em>",
+    "compareIntro": "TextMuncher är en kapabel webbapp med en gratis nivå och betalda planer. PageMuncher väljer en annan väg: ett tillägg som körs på din dator, utan sidgräns eller konto.",
+    "scrollHint": "Svep för att jämföra →",
+    "tableLabel": "Funktionsjämförelse; rulla horisontellt på små skärmar",
+    "compareCaption": "Jämförelsen bygger på PageMunchers offentliga README, version 1.1.1. Produktuppgifter kan ändras.",
+    "feature": "Funktion",
+    "rowLimit": "Sidgräns",
+    "tmLimit": "30 sidor gratis; Pro 9,99 USD/månad eller 48 USD/år",
+    "pmLimit": "Obegränsat, gratis",
+    "rowAccount": "Konto",
+    "tmAccount": "Krävs för hela arbetsflödet och Pro",
+    "pmAccount": "Inget konto eller inloggning",
+    "rowOffline": "Offlinearbete",
+    "tmOffline": "Kräver webbappen textmuncher.com",
+    "pmOffline": "Engelsk och rysk OCR ingår i offlinepaketet",
+    "rowReaders": "Webbaserade läsare",
+    "tmReaders": "Automatisk fångst i Kindle Cloud Reader",
+    "pmReaders": "Kindle, Libby, Google Play Books och webb-PDF:er med tangentbord eller CSS-väljare",
+    "rowExport": "Export",
+    "tmExport": "Kopiera, TXT, sökbar PDF",
+    "pmExport": "Kopiera, TXT, Markdown, sökbar PDF med Unicode, ZIP",
+    "rowQuality": "Svåra sidor",
+    "tmQuality": "Betald molntjänst för omkörning med Claude Vision",
+    "pmQuality": "Valfri BYOK, av som standard; lokal Ollama stöds",
+    "rowLanguages": "Gränssnittsspråk",
+    "tmLanguages": "Engelska",
+    "pmLanguages": "18, med automatisk och manuell väljare",
+    "rowLicense": "Licens",
+    "tmLicense": "Proprietär",
+    "pmLicense": "MIT",
+    "compareFoot": "Både TextMuncher och PageMuncher automatiserar sidfångst och extraherar EPUB-filer. Skillnaden är var arbetet utförs och vad du behöver registrera dig för.",
+    "installLabel": "Installation",
+    "installTitle": "Tre steg.<br><em>Inget konto.</em>",
+    "installIntro": "Ladda in tillägget i en Chromium-baserad webbläsare. Förvara den uppackade mappen på en permanent plats.",
+    "step1Title": "Hämta och packa upp",
+    "step1Body": "Hämta <code>pagemuncher-v1.1.1.zip</code> under Releases och packa upp den i en mapp du kommer att behålla.",
+    "step2Title": "Öppna tillägg",
+    "step2Body": "Gå till <code>chrome://extensions/</code> och aktivera <strong>Utvecklarläge</strong>.",
+    "step3Title": "Läs in uppackat tillägg",
+    "step3Body": "Välj <strong>Läs in uppackat</strong> och välj mappen <code>pagemuncher/</code> som innehåller <code>manifest.json</code>. Fäst PageMuncher i verktygsfältet.",
+    "buildNote": "Vill du bygga från källkod? Node.js 20 eller nyare krävs.",
+    "sourceLink": "Läs källkoden och bygginstruktionerna",
+    "privacyLabel": "Integritet som standard",
+    "privacyTitle": "Din bok är inte<br>vår <strong>affärsmodell.</strong>",
+    "privacyIntro": "Det finns ingen telemetri och ingen extern server i standardarbetsflödet. Fångade sidor och ikänd text stannar i din webbläsares IndexedDB.",
+    "privacy1Title": "Lokal OCR",
+    "privacy1Body": "De engelska och ryska modellerna medföljer tillägget. Igenkänningen körs på din dator med Tesseract.js v6 i WebAssembly.",
+    "privacy2Title": "Nedladdningar på begäran",
+    "privacy2Body": "Övriga 16 OCR-språk hämtas först när du väljer dem och cachas sedan lokalt i IndexedDB.",
+    "privacy3Title": "Valfri Vision — du bestämmer",
+    "privacy3Body": "Omkörning med BYOK är av som standard. Om den aktiveras skickas endast markerade sidor till den slutpunkt du anger. Ollama kan hålla allt lokalt.",
+    "privacy4Title": "Behörigheter med ett syfte",
+    "privacy4Body": "Bredare åtkomst till webbplatser begärs endast för läget Universellt läge för webbaserade läsare eller en anpassad Vision-slutpunkt.",
+    "privacyCta": "Läs integritetspolicyn →",
+    "extractTitle": "Har du redan sidor?<br><em>Börja med OCR Studio.</em>",
+    "extractCopy": "Importera skärmbilder i PNG, JPG eller WEBP eller ett ZIP-arkiv. Känn igen text, granska den och exportera utan att installera tillägget.",
+    "extractCta": "Öppna OCR Studio",
+    "extractFine": "Körs i din webbläsare. Filerna stannar på din enhet.",
+    "faqLabel": "Svar på frågor",
+    "faqTitle": "Innan du<br><em>vänder sidan.</em>",
+    "faq1Q": "Är PageMuncher verkligen gratis och obegränsat?",
+    "faq1A": "Ja. Det finns ingen sidräknare, ingen prenumeration och ingen betald nivå. OCR behöver processorkraft från din dator, så mycket stora böcker kan ta längre tid, men programvaran sätter ingen sidgräns.",
+    "faq2Q": "Fungerar allt offline?",
+    "faq2A": "Engelsk och rysk OCR ingår för offlineanvändning. Övriga 16 språkmodellerna hämtas vid första användningen och cachas sedan lokalt. Valfri omkörning med Vision behöver den slutpunkt du väljer, om du inte använder en lokal Ollama-server.",
+    "faq3Q": "Kan jag använda det med böcker jag äger?",
+    "faq3A": "PageMuncher är avsett för personligt studium, anteckningar, tillgänglighet och böcker du lagligt äger eller har tillstånd att kopiera. Det tar inte bort DRM och hämtar inte skyddade bokfiler; det fångar sidor som redan renderas i din webbläsare.",
+    "faq4Q": "Vad kan jag exportera?",
+    "faq4A": "Kopiera ren text med uppskattningar av antal ord, tecken och token, eller exportera TXT, Markdown, en sökbar PDF med ett Unicode-textlager eller ett ZIP-arkiv med sidbilder och ikänd text.",
+    "footerTag": "Ett lokalt verktyg för att behålla orden som är värda att spara.",
+    "footerNav": "Sidfot",
+    "footerProduct": "Produkt",
+    "releases": "Utgåvor",
+    "install": "Installera",
+    "footerProject": "Projekt",
+    "sourceCode": "Källkod",
+    "license": "MIT-licens",
+    "notices": "Meddelanden från tredje part",
+    "footerLegal": "Juridik",
+    "footerPrivacyLink": "Integritetspolicy",
+    "termsLink": "Användarvillkor",
+    "fairUse": "Schyst användning",
+    "legalNote": "Använd endast material du har rätt att kopiera. PageMuncher kringgår inte DRM. Inte knutet till Amazon, Google eller OverDrive. Programvaran tillhandahålls ”i befintligt skick”; se {termsLink}.",
+    "footerLocal": "Byggt för din webbläsare. Bevarat på din enhet."
+  },
+  "extract": {
+    "title": "PageMuncher Extract — gratis lokal OCR samt export av EPUB och PDF",
+    "description": "Känn igen skärmbilder, ZIP-arkiv och EPUB-filer lokalt i din webbläsare. Obegränsat, privat och gratis OCR Studio med export till TXT, Markdown, sökbar PDF och ZIP.",
+    "ogTitle": "PageMuncher Extract — gratis lokalt OCR Studio",
+    "ogDescription": "Ingen uppladdning till en server. Inga sidgränser. Dina filer stannar i webbläsaren.",
+    "noscript": "PageMuncher Extract behöver JavaScript för lokal OCR. Aktivera JavaScript och läs in sidan igen.",
+    "sourceCode": "Källkod",
+    "interfaceLanguage": "Gränssnittsspråk",
+    "epubModeTitle": "EPUB-extraheringsläge",
+    "refreshBooksTitle": "Uppdatera listan",
+    "visionApiKeyPlaceholder": "sk-... (sparas lokalt)",
+    "pdfPageSizeTitle": "PDF-sidstorlek",
+    "modalTitle": "Sida",
+    "modalImgAlt": "Förhandsgranskning av sidan",
+    "modalPlaceholder": "Sidtext…"
+  },
+  "privacy": {
+    "title": "Integritetspolicy — PageMuncher",
+    "description": "Hur PageMuncher hanterar dokument, webbläsarlagring, OCR-modeller och valfria Vision AI-förfrågningar.",
+    "githubAria": "Källkod på GitHub",
+    "navTerms": "Villkor",
+    "navExtract": "Öppna Extract",
+    "eyebrow": "Integritetspolicy · Uppdaterad 2 december 2026",
+    "h1": "Dina sidor förblir dina.",
+    "governingNotice": "Den här översättningen tillhandahålls endast för bekvämlighet. Vid eventuella avvikelser är den {enLink} rättsligt bindande.",
+    "governingNoticeLinkText": "engelska versionen",
+    "intro": "PageMuncher är ett dokument- och OCR-verktyg som främst arbetar lokalt. Den här policyn omfattar PageMunchers Chrome-tillägg och webbplatsen pagemuncher.org. Med ”dokument” avses bilder, EPUB-filer, ZIP-arkiv, sidfångster, extraherad text, OCR-resultat och metadata som du tillhandahåller eller skapar.",
+    "sections": [
+      {
+        "heading": "Standardbearbetning och lagring",
+        "paragraphs": [
+          "PageMuncher kräver inget konto. Dokumenten bearbetas i din webbläsare och sparas i dess IndexedDB-lagring under <code>pagemuncher_db</code>. Detta omfattar bokmetadata, sidbilder, ikänd text, inställningar för Vision AI och valt språk i Studio. Tillägget sparar sitt gränssnittsspråk separat i <code>chrome.storage.local</code>. Webbläsarlagringen är inte en säkerhetskopia: om du rensar webbplatsdata eller tilläggets lagring, avinstallerar tillägget, använder privat surfning eller rensar webbläsardata kan innehållet tas bort permanent. Exportera allt du vill behålla.",
+          "Tillägget och webbplatsen har separata lagringsutrymmen. Om du rensar det ena rensas inte det andra."
+        ]
+      },
+      {
+        "heading": "Nätverksförfrågningar",
+        "paragraphs": [
+          "De engelska och ryska OCR-modellerna, OCR-motorn, workern och PDF-teckensnittet ingår i programmet. När du väljer ett annat språk hämtas dess Tesseract-språkmodell en gång från jsDelivrs CDN; senare körningar kan använda den cachade modellen. Förfrågan uppger din IP-adress och webbläsarens användaragent för jsDelivr. Webbplatsen levereras av Cloudflare, som kan bearbeta standardloggar för förfrågningar, till exempel IP-adress, användaragent och begärd URL, för att leverera och skydda tjänsten.",
+          "När en tredjepartswebbplats, inklusive Kindle Cloud Reader, läses in gäller den webbplatsens egen integritetspolicy. Ett innehållsskript kan finnas på sidor i läsare som stöds, men sidfångsten börjar först när du initierar den."
+        ]
+      },
+      {
+        "heading": "Valfri Vision AI",
+        "paragraphs": [
+          "Vision AI är inaktiverat som standard. När du konfigurerar en slutpunkt sparas dess adress och modell lokalt i IndexedDB. En API-nyckel, om du anger en, sparas också lokalt i IndexedDB; den krypteras inte av PageMuncher och skickas inte till någon PageMuncher-server. Använd inte en delad webbläsarprofil om du inte vill att andra användare av profilen ska ha åtkomst till sparade inställningar.",
+          "När du kör Vision AI skickar PageMuncher den valda sidbilden och, i hybridläge, dess preliminära OCR-text direkt till den slutpunkt du har konfigurerat. Valet ”Läs problematiska sidor igen” skickar alla för närvarande markerade sidor med bilder; om du läser igen en enda sida skickas bara den sidan. En lokal Ollama-slutpunkt kan hålla bearbetningen på din enhet. En fjärrleverantör tar emot dessa dokument och hanterar dem enligt sina egna villkor och integritetspolicy. Granska leverantörens inställningar för lagring och modellträning innan du skickar känsligt material.",
+          "PageMuncher kontrollerar inte tredjepartsslutpunkter och garanterar inte deras säkerhet, tillgänglighet eller datahantering."
+        ]
+      },
+      {
+        "heading": "Cookies, analys och reklam",
+        "paragraphs": [
+          "PageMuncher sätter inga reklamcookies och innehåller inga analys- eller telemetriskript. Det säljer inte dokument eller personuppgifter och använder inte dokumentinnehåll för reklam. Webbhosting och valfria AI-leverantörer bearbetar data endast enligt beskrivningen ovan."
+        ]
+      },
+      {
+        "heading": "Chrome Web Store User Data Policy",
+        "paragraphs": [
+          "<strong>Användningen av information som tagits emot via Google API följer Chrome Web Store User Data Policy, inklusive kraven i Limited Use.</strong>"
+        ]
+      },
+      {
+        "heading": "Dina val och radering",
+        "paragraphs": [
+          "Använd ”Rensa all lagring” i Studio, ta bort en enskild bok eller rensa webbplatsens data och tilläggets lagring i webbläsarinställningarna. Dessa åtgärder tar bort lokalt sparade dokument och inställningar. De tar inte bort kopior du har exporterat eller kopior som redan har skickats till en valfri Vision-leverantör; kontakta leverantören separat om dess kopior."
+        ]
+      },
+      {
+        "heading": "Barn",
+        "paragraphs": [
+          "PageMuncher riktar sig inte till barn under 13 år och samlar inte medvetet in personuppgifter från dem."
+        ]
+      },
+      {
+        "heading": "Ändringar och kontakt",
+        "paragraphs": [
+          "Väsentliga ändringar av den här policyn dateras på den här sidan. Frågor kan skickas via <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a> eller via supportkontakten som anges i listningen i Chrome Web Store."
+        ]
+      }
+    ],
+    "footerBack": "Tillbaka till PageMuncher",
+    "footerTerms": "Användarvillkor",
+    "footerExtract": "Öppna Extract"
+  },
+  "terms": {
+    "title": "Användarvillkor — PageMuncher",
+    "description": "Villkor, tillåten användning, ansvar för upphovsrätt och garantifriskrivning för PageMuncher.",
+    "githubAria": "Källkod på GitHub",
+    "navPrivacy": "Integritet",
+    "navExtract": "Öppna Extract",
+    "eyebrow": "Användarvillkor · Uppdaterade 2 december 2026",
+    "h1": "Använd det ansvarsfullt.",
+    "governingNotice": "Den här översättningen tillhandahålls endast för bekvämlighet. Vid eventuella avvikelser är den {enLink} rättsligt bindande.",
+    "governingNoticeLinkText": "engelska versionen",
+    "intro": "Dessa villkor gäller PageMunchers webbplats, webbaserade OCR Studio och Chrome-tillägg. Genom att använda PageMuncher godkänner du dessa villkor. Om du inte godkänner dem ska du inte använda programvaran.",
+    "sections": [
+      {
+        "heading": "Tillåten användning",
+        "paragraphs": [
+          "PageMuncher är ett allmänt verktyg för OCR och dokumentbearbetning. Du får använda det för dokument du har skapat, material i allmän egendom, innehåll du lagligt får kopiera, personligt studium, anteckningar, tillgänglighet och andra lagliga ändamål."
+        ]
+      },
+      {
+        "heading": "Upphovsrätt och åtkomstbegränsningar",
+        "paragraphs": [
+          "Du är ensamt ansvarig för att se till att du har rätt att komma åt, fånga, reproducera, konvertera, exportera och dela varje dokument. Att äga en bok eller ha en prenumeration på en lästjänst ger inte i sig rätt att reproducera, videredistribuera eller ta bort åtkomstkontroller från innehållet. Tillämpliga undantag från upphovsrätten varierar mellan jurisdiktioner.",
+          "Använd inte PageMuncher för att kränka immateriella rättigheter, bryta mot en webbplats villkor eller tillämplig lag, kringgå DRM eller andra åtkomstkontroller, undvika betalväggar eller inloggningsbegränsningar eller videredistribuera upphovsrättsskyddat innehåll utan tillstånd. PageMuncher ger dig inga rättigheter i de dokument du bearbetar."
+        ]
+      },
+      {
+        "heading": "Ingen anknytning eller godkännande",
+        "paragraphs": [
+          "PageMuncher är ett oberoende projekt. Det är inte knutet till, godkänt av, sponsrat av eller auktoriserat av Amazon, Google, OverDrive eller någon annan operatör av webbplatser eller tjänster. Produkt- och företagsnamn används endast för att ange kompatibilitet eller tredjepartskomponenter. Alla varumärken tillhör sina respektive ägare."
+        ]
+      },
+      {
+        "heading": "Tredjepartstjänster",
+        "paragraphs": [
+          "Valfri Vision AI och hämtning av språkmodeller är beroende av tredjepartsleverantörer. Din användning av dessa tjänster styrs av deras egna villkor och integritetpolicyer och kan medföra separata kostnader. Du är ansvarig för de slutpunkter och autentiseringsuppgifter du konfigurerar."
+        ]
+      },
+      {
+        "heading": "Noggrannhet och säkerhetskopior",
+        "paragraphs": [
+          "OCR och extraherad text kan innehålla fel, utelämnanden eller påhittade tecken. Granska resultaten innan du förlitar dig på dem. Behåll original och säkerhetskopiera viktiga dokument. Webbläsarlagringen kan rensas automatiskt och projektet tillhandahåller inte molnsäkerhetskopiering eller återställning."
+        ]
+      },
+      {
+        "heading": "Ingen garanti",
+        "paragraphs": [
+          "PROGRAMVARAN TILLHANDAHÅLLS ”I BEFINTLIGT SKICK”, UTAN NÅGON FORM AV GARANTI, UTTRYCKLIG ELLER UNDERFÖRSTÅDD, INKLUSIVE MEN INTE BEGRÄNSAT TILL DE UNDERFÖRSTÅDDA GARANTIERNA OM SÄLJBARHET, LÄMPLIGHET FÖR ETT VISST ÄNDAMÅL OCH ICKE-INTRÅNG. I DEN UTSTRÄCKNING SOM TILLÅTS ENLIGT LAG ÄR UPPHOVSMÄNNEN OCH INNEHAVARNA AV UPPHOVSRÄTTEN INTE ANSVARIGA FÖR NÅGRA ANSPRÅK, SKADOR, FÖRLUST AV DATA ELLER ANNAT ANSVAR SOM UPPSTÅR TILL FÖLJD AV PROGRAMVARAN ELLER DESS ANVÄNDNING. Ingenting i dessa villkor utesluter rättigheter eller ansvar som tillämplig lag inte tillåter att utesluta."
+        ]
+      },
+      {
+        "heading": "Licens för öppen källkod",
+        "paragraphs": [
+          "PageMunchers källkod släpps under MIT-licensen. MIT-licensen reglerar din rätt att kopiera, ändra och distribuera koden; den utökar inte dina rättigheter till dokument som bearbetas av programvaran. Medföljande tredjepartskomponenter omfattas fortfarande av sina respektive licenser, som beskrivs i projektets meddelanden från tredje part."
+        ]
+      },
+      {
+        "heading": "Ändringar",
+        "paragraphs": [
+          "Dessa villkor kan uppdateras allt eftersom projektet eller de rättsliga kraven förändras. Uppdateringsdatumet ovan anger den aktuella versionen. Fortsatt användning efter en uppdatering innebär att du godkänner de reviderade villkoren."
+        ]
+      },
+      {
+        "heading": "Kontakt",
+        "paragraphs": [
+          "Frågor kan skickas via <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a> eller via supportkontakten som anges i listningen i Chrome Web Store."
+        ]
+      }
+    ],
+    "footerBack": "Tillbaka till PageMuncher",
+    "footerPrivacy": "Integritetspolicy",
+    "footerExtract": "Öppna Extract"
+  }
+}

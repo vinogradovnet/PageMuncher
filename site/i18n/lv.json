@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "chooseLang": "Izvēlēties valodu",
+    "langNote": "Statiskas lokalizētas lapas ir pieejamas visās 18 valodās."
+  },
+  "home": {
+    "title": "PageMuncher — tavas lapas, tavs teksts",
+    "description": "PageMuncher ir bezmaksas, neierobežots un lokāli darbojošs Chrome paplašinājums. Uztver tīmekļa lasītājus, atpazīsti lapas savā ierīcē un eksportē tīru tekstu.",
+    "brandAria": "PageMuncher sākumlapa",
+    "skip": "Pāriet uz saturu",
+    "mainNav": "Galvenā navigācija",
+    "navHow": "Kā tas darbojas",
+    "navCompare": "Salīdzinājums",
+    "navPrivacy": "Privātums",
+    "navFaq": "BUJ",
+    "githubLabel": "GitHub",
+    "repoLink": "PageMuncher pirmkods GitHub",
+    "openStudio": "Atvērt OCR Studio",
+    "heroTitle": "Tavas lapas.<br><em>Tavs teksts.</em>",
+    "heroCopy": "Pārvērti tīmekļa lasītājus, ekrānuzņēmumus un EPUB failus par tīru, meklējamu tekstu. PageMuncher veic OCR tavā pārlūkā, nevis kāda cita serverī.",
+    "download": "Lejupielādēt paplašinājumu",
+    "tryDemo": "Skatīt lapas atpazīšanu",
+    "heroSource": "Skatīt pirmkodu GitHub",
+    "heroFine": "Chrome, Edge, Brave un Arc. Bez konta. Bez lapu skaitītāja.",
+    "proofOffline": "Pēc noklusējuma darbojas bezsaistē",
+    "proofFormats": "TXT · MD · PDF · ZIP",
+    "proofLicense": "MIT licence",
+    "bookLabel": "Interaktīva grāmatas lapas atpazīšanas demonstrācija",
+    "renderedPage": "Attēlotā lapa",
+    "recognizedText": "Atpazītais teksts",
+    "readyOnDevice": "Gatavs tavā ierīcē",
+    "recognizingOnDevice": "Atpazīst tavā ierīcē…",
+    "turnPage": "Pagriezt lapu un atpazīt →",
+    "bookCaption": "Illustrēts OCR cikls.<br>Nekas nepamet šo lapu.",
+    "demoNote": "Tas ir iebūvēts priekšskatījums, nevis īsta augšupielāde. Kad esi gatavs, izmēģini īsto OCR Studio.",
+    "bookSamples": [
+      {
+        "title": "Klusa rīta forma",
+        "lines": [
+          "Gaisma nolīās pāri galdam, atrodot atvērtas grāmatas malas.",
+          "Kas bija attēls, kļuva par teikumu, ko saglabāt."
+        ]
+      },
+      {
+        "title": "Piezīmes malā",
+        "lines": [
+          "Noderīgam rīkam jāatstāj darbs tavās rokās.",
+          "Paturi avotu, kontekstu un vārdus."
+        ]
+      },
+      {
+        "title": "Plauktas ar atvērtām durvīm",
+        "lines": [
+          "Katra lapa ir vēl viens ceļš atpakaļ pie domas.",
+          "Lasi lēni. Izvelc svarīgo. Atgriezies, kad vajag."
+        ]
+      }
+    ],
+    "howLabel": "Darba princips",
+    "howTitle": "No attēlotas lapas<br>līdz <em>lietojamiem vārdiem.</em>",
+    "howIntro": "Paturi lapu priekšā acīm. PageMuncher uztver to, ko tavs pārlūks jau parāda, atpazīst lokāli un pārvērš rezultātu īstā izmantojamā formātā.",
+    "demoAside": "Šis miniatūrais piemērs parāda ideju: drukātā lapa pa kreisi, izvilktais teksts pa labi. Palaid to vai atver OCR Studio, lai strādātu ar saviem attēliem.",
+    "demoCta": "Atvērt OCR Studio",
+    "sampleLabel": "Iebūvētais piemērs",
+    "sampleTitle": "Noderīgu rīku ceļvedis",
+    "sampleBody1": "Labs rīks izzūd darbā. Tas maz prasa, pats sevi skaidro un atstāj tev kaut ko, ko vari saglabāt.",
+    "sampleBody2": "Teksts, kas paliek tavā datorā, joprojām ir tavs teksts.",
+    "outputLabel": "Rezultāts · atpazītais teksts",
+    "outputWaiting": "Šeit parādīsies atpazītais teksts.",
+    "runSample": "Atpazīt šo lapu",
+    "demoWaiting": "Gaida palaišanu",
+    "demoRecognizing": "Atpazīst…",
+    "demoDone": "Pabeigts · 3 teksta bloki",
+    "compareLabel": "Skaidrs salīdzinājums",
+    "compareTitle": "Citi noklusējumi.<br><em>Citi kompromisi.</em>",
+    "compareIntro": "TextMuncher ir funkcionāla tīmekļa lietotne ar bezmaksas plānu un maksas abonementiem. PageMuncher izvēlas citu ceļu: paplašinājums tavā datorā bez lapu limita un konta.",
+    "scrollHint": "Velc, lai salīdzinātu →",
+    "tableLabel": "Funkciju salīdzinājums; uz maziem ekrāniem ritini horizontāli",
+    "compareCaption": "Salīdzinājums balstīts uz publisko PageMuncher README, versija 1.1.1. Produktu detalizētā informācija var mainīties.",
+    "feature": "Iespēja",
+    "rowLimit": "Lapu limits",
+    "tmLimit": "30 lapas bez maksas; Pro $9.99/mēnesī vai $48/gadā",
+    "pmLimit": "Neierobežoti, bez maksas",
+    "rowAccount": "Konts",
+    "tmAccount": "Nepieciešams pilnai darba plūsmai un Pro",
+    "pmAccount": "Konts vai pieteikšanās nav nepieciešama",
+    "rowOffline": "Darbs bezsaistē",
+    "tmOffline": "Nepieciešama textmuncher.com tīmekļa lietotne",
+    "pmOffline": "Angļu un krievu OCR iekļauti bezsaistes darbam",
+    "rowReaders": "Tīmekļa lasītāji",
+    "tmReaders": "Kindle Cloud Reader automātiskā uztvere",
+    "pmReaders": "Kindle, Libby, Google Play Books un tīmekļa PDF dokumenti, kas pārlūkojami ar taustiņiem vai CSS selektoru",
+    "rowExport": "Eksports",
+    "tmExport": "Kopēšana, TXT, meklējams PDF",
+    "pmExport": "Kopēšana, TXT, Markdown, meklējams Unicode PDF, ZIP",
+    "rowQuality": "Sarežģītās lapas",
+    "tmQuality": "Maksas mākoņa pārlasīšana ar Claude Vision",
+    "pmQuality": "Pēc izvēles BYOK, pēc noklusējuma izslēgts; atbalsts lokālam Ollama",
+    "rowLanguages": "Saskarnes valodas",
+    "tmLanguages": "Angļu valoda",
+    "pmLanguages": "18, ar automātisku un manuālu izvēli",
+    "rowLicense": "Licence",
+    "tmLicense": "Īpašumprogrammatūra",
+    "pmLicense": "MIT",
+    "compareFoot": "TextMuncher un PageMuncher abi automatizē lapu uztveri un izvelk EPUB failus. Atšķirība ir tajā, kur notiek darbs un kam jāreģistrējas.",
+    "installLabel": "Instalācija",
+    "installTitle": "Trīs soļi.<br><em>Bez konta.</em>",
+    "installIntro": "Ielādē paplašinājumu Chromium balstītā pārlūkā. Glabā izpakoto mapi pastāvīgā vietā.",
+    "step1Title": "Lejupielādē un izpako",
+    "step1Body": "Lejupielādē <code>pagemuncher-v1.1.1.zip</code> no Releases un izpako to mapē, kuru saglabāsi.",
+    "step2Title": "Atver paplašinājumus",
+    "step2Body": "Atver <code>chrome://extensions/</code> un ieslēdz <strong>Izstrādātāja režīmu</strong>.",
+    "step3Title": "Ielādē izpakoto",
+    "step3Body": "Izvēlies <strong>Ielādēt izpakotu</strong> un atlasi mapi <code>pagemuncher/</code>, kurā atrodas <code>manifest.json</code>. Piesien PageMuncher rīku joslai.",
+    "buildNote": "Vēlies būvēt no pirmkoda? Nepieciešams Node.js 20 vai jaunāka versija.",
+    "sourceLink": "Lasīt par pirmkodu un būvēšanu",
+    "privacyLabel": "Privātums pēc noklusējuma",
+    "privacyTitle": "Tava grāmata nav<br>mūsu <strong>biznesa modelis.</strong>",
+    "privacyIntro": "Parastajā darba plūsmā nav telemetrijas un ārēja servera. Uztvertās lapas un atpazītais teksts paliek tava pārlūka IndexedDB.",
+    "privacy1Title": "Lokāls OCR",
+    "privacy1Body": "Angļu un krievu modeļi iekļauti paplašinājumā. Atpazīšana notiek tavā datorā ar Tesseract.js v6 un WebAssembly.",
+    "privacy2Title": "Lejupielādes pēc izvēles",
+    "privacy2Body": "Pārējās 16 OCR valodas lejupielādē tikai tad, kad izvēlies tās, un pēc tam kešo lokāli IndexedDB.",
+    "privacy3Title": "Vision tikai pēc tava lēmuma",
+    "privacy3Body": "BYOK pārlasīšana pēc noklusējuma izslēgta. Ja to ieslēdz, uz norādīto endpoint tiek nosūtītas tikai atzīmētās lapas. Ollama var saglabāt apstrādi lokāli.",
+    "privacy4Title": "Atļaujas ar noteiktu mērķi",
+    "privacy4Body": "Plašāka piekļuve vietnēm tiek pieprasīta tikai universālā tīmekļa lasītāja režīmam vai pielāgotam Vision endpoint.",
+    "privacyCta": "Lasīt privātuma politiku →",
+    "extractTitle": "Jau ir lapas?<br><em>Sāc ar OCR Studio.</em>",
+    "extractCopy": "Importē PNG, JPG vai WEBP ekrānuzņēmumus vai ZIP arhīvu. Atpazīsti tekstu, pārbaudi to un eksportē, neinstalējot paplašinājumu.",
+    "extractCta": "Atvērt OCR Studio",
+    "extractFine": "Darbojas tavā pārlūkā. Faili paliek tavā ierīcē.",
+    "faqLabel": "Atbildes uz jautājumiem",
+    "faqTitle": "Pirms tu<br><em>pagriež lapu.</em>",
+    "faq1Q": "Vai PageMuncher tiešām ir bezmaksas un neierobežots?",
+    "faq1A": "Jā. Nav lapu skaitītāja, abonementa vai maksas plāna. OCR izmanto tava datora procesora laiku, tāpēc ļoti lielas grāmatas var apstrādāt ilgāk, taču programmatūra neierosina lapu limitu.",
+    "faq2Q": "Vai viss darbojas bezsaistē?",
+    "faq2A": "Angļu un krievu OCR iekļauti bezsaistes darbam. Pārējie 16 valodu modeļi lejupielādē pirmajā lietošanas reizē un pēc tam tiek kešoti lokāli. Pēc izvēles Vision pārlasīšanai nepieciešams izvēlētais endpoint, ja vien neizmantosi lokālu Ollama serveri.",
+    "faq3Q": "Vai to var izmantot ar manām grāmatām?",
+    "faq3A": "PageMuncher ir paredzēts personīgai mācībai, piezīmēm, pieejamības nodrošināšanai un grāmatām, kuras tev likumīgi pieder vai kuru kopēšanai tev ir atļauja. Tas noņem DRM vai lejupielādē aizsargātus grāmatu failus; tas uztver jau pārlūkā attēlotās lapas.",
+    "faq4Q": "Ko varu eksportēt?",
+    "faq4A": "Kopē attīrītu tekstu ar vārdu, rakstzīmju un tokenu aplēsi vai eksportē TXT, Markdown, meklējamu PDF ar Unicode teksta slāni vai ZIP ar lapu attēliem un atpazīto tekstu.",
+    "footerTag": "Lokāls rīks vārdiem, kurus vērts saglabāt.",
+    "footerNav": "Kājene",
+    "footerProduct": "Produkts",
+    "releases": "Laidieni",
+    "install": "Instalēt",
+    "footerProject": "Projekts",
+    "sourceCode": "Pirmkods",
+    "license": "MIT licence",
+    "notices": "Trešo pušu paziņojumi",
+    "footerLegal": "Juridiskā informācija",
+    "footerPrivacyLink": "Privātuma politika",
+    "termsLink": "Lietošanas noteikumi",
+    "fairUse": "Godīga lietošana",
+    "legalNote": "Izmanto tikai materiālus, kuru kopēšanai tev ir tiesības. PageMuncher neapļauj DRM. Nav saistība ar Amazon, Google vai OverDrive. Programmatūra tiek sniegta „tāda, kāda ir”; skati {termsLink}.",
+    "footerLocal": "Radīts tavam pārlūkam. Glabāts tavā ierīcē."
+  },
+  "extract": {
+    "title": "PageMuncher Extract — bezmaksas lokāls OCR, EPUB un PDF eksports",
+    "description": "Atpazīsti ekrānuzņēmumus, ZIP arhīvus un EPUB failus lokāli savā pārlūkā. Neierobežota, privāta un bezmaksas OCR Studio ar TXT, Markdown, meklējama PDF un ZIP eksportu.",
+    "ogTitle": "PageMuncher Extract — bezmaksas lokāla OCR Studio",
+    "ogDescription": "Bez augšupielādes serverī. Bez lapu limitu. Tavi faili paliek tavā pārlūkā.",
+    "noscript": "PageMuncher Extract lokālajam OCR nepieciešams JavaScript. Ieslēdz JavaScript un pārlādē šo lapu.",
+    "sourceCode": "Pirmkods",
+    "interfaceLanguage": "Saskarnes valoda",
+    "epubModeTitle": "EPUB izvilkšanas režīms",
+    "refreshBooksTitle": "Atsvaidzināt sarakstu",
+    "visionApiKeyPlaceholder": "sk-... (glabāts lokāli)",
+    "pdfPageSizeTitle": "PDF lapas izmērs",
+    "modalTitle": "Lapa",
+    "modalImgAlt": "Lapas priekšskatījums",
+    "modalPlaceholder": "Lapas teksts…"
+  },
+  "privacy": {
+    "title": "Privātuma politika — PageMuncher",
+    "description": "Kā PageMuncher apstrādā dokumentus, pārlūka glabātuvi, OCR modeļus un pēc izvēles veiktos Vision AI pieprasījumus.",
+    "githubAria": "Pirmkods GitHub",
+    "navTerms": "Noteikumi",
+    "navExtract": "Atvērt Extract",
+    "eyebrow": "Privātuma politika · Atjaunināta 2026. gada 2. decembrī",
+    "h1": "Tavas lapas paliek tavas.",
+    "governingNotice": "Šis tulkojums ir sniegts ērtībai. Jebkādu nesakritību gadījumā juridiski saistoša ir {enLink}.",
+    "governingNoticeLinkText": "angļu valodas versija",
+    "intro": "PageMuncher ir lokāli darbojošs dokumentu un OCR rīks. Šī politika attiecas uz PageMuncher Chrome paplašinājumu un tīmekļa vietni pagemuncher.org. Ar „dokumentiem” tiek saprasti attēli, EPUB faili, ZIP arhīvi, lapu uztveres, izvilktais teksts, OCR rezultāti un metadati, ko tu sniedz vai izveido.",
+    "sections": [
+      {
+        "heading": "Apstrāde un glabāšana pēc noklusējuma",
+        "paragraphs": [
+          "PageMuncher neprasa kontu. Dokumenti tiek apstrādāti tavā pārlūkā un glabāti tā IndexedDB glabātuvē ar nosaukumu <code>pagemuncher_db</code>. Tajā iekļauti grāmatu metadati, lapu attēli, atpazītais teksts, Vision AI iestatījumi un Studio valodas izvēle. Paplašinājums savu saskarnes valodu glabā atsevišķi <code>chrome.storage.local</code>. Pārlūka glabātuve nav dublējums: vietnes vai paplašinājuma datu notīrīšana, paplašinājuma noņemšana, privātā pārlūkošana vai pārlūka datu dzēšana var to neatgriezeniski izdzēst. Eksportē visu, ko vēlies saglabāt.",
+          "Paplašinājumam un tīmekļa vietnei ir atsevišķas glabātuves. Vienas notīrīšana neiztīra otru."
+        ]
+      },
+      {
+        "heading": "Tīkla pieprasījumi",
+        "paragraphs": [
+          "Angļu un krievu OCR modeļi, OCR dzinējs, darbinieks un PDF fonts iekļauti lietotnē. Izvēloties citu valodu, tās Tesseract valodas modelis tiek vienu reizi lejupielādēts no jsDelivr CDN; turpmākajos palaišanās var izmantot kešoto modeli. Šajā pieprasījumā jsDelivr tiek pārsūtīta tava IP adrese un pārlūka lietotāja aģents. Tīmekļa vietni nodrošina Cloudflare, kas var apstrādāt standarta pieprasījumu žurnālus, piemēram, IP adresi, lietotāja aģentu un pieprasīto URL, lai nodrošinātu un aizsargātu pakalpojumu.",
+          "Trešās puses tīmekļa vietnes, tostarp Kindle Cloud Reader, ielāde pakļauta šīs vietnes privātuma politikai. Atbalstīto lasītāju lapās var būt satura skripts, taču lapu uztvere sākas tikai pēc tava darbības."
+        ]
+      },
+      {
+        "heading": "Pēc izvēles izmantojams Vision AI",
+        "paragraphs": [
+          "Vision AI pēc noklusējuma ir izslēgts. Kad konfigurē endpoint, tā adrese un modelis tiek saglabāti lokāli IndexedDB. Ievadītais API atslēga arī tiek saglabāta lokāli IndexedDB; PageMuncher to nešifrē un nenosūta uz PageMuncher serveri. Neizmantoju kopīgu pārlūka profilu, ja nevēlies, lai pārējie šī profila lietotāji piekļūtu saglabātajiem iestatījumiem.",
+          "Izmantojot Vision AI, PageMuncher izvēlētās lapas attēlu un hibrīdajā režīmā arī tā OCR melnrakstu nosūta tieši uz tavu konfigurēto endpoint. Izvēloties „Pārlasīt problemātiskās lapas”, tiek nosūtītas visas šobrīd atzīmētās lapas ar attēliem; vienas lapas pārlasīšanas gadījumā tiek nosūtīta tikai tā lapa. Lokāls Ollama endpoint var uzturēt apstrādi tavā ierīcē. Attālinātais pakalpojuma sniedzējs saņem šos dokumentus un apstrādā tos saskaņā ar saviem noteikumiem un privātuma politiku. Pirms sensitīva materiāla nosūtīšanas pārbaudi pakalpojuma sniedzēja datu glabāšanas un modeļu apmācības iestatījumus.",
+          "PageMuncher nekontrolē trešo pušu endpoint un negarantē to drošību, pieejamību vai datu apstrādes praksi."
+        ]
+      },
+      {
+        "heading": "Sīkfaili, analītika un reklāma",
+        "paragraphs": [
+          "PageMuncher neizmanto reklāmas sīkfailus un nesatur analītikas vai telemetrijas skriptus. Tas nepārdod dokumentus vai personas datus un neizmanto dokumentu saturu reklāmai. Hostings un pēc izvēles izmantotie AI pakalpojuma sniedzēji apstrādā datus tikai tā, kā aprakstīts iepriekš."
+        ]
+      },
+      {
+        "heading": "Chrome Web Store User Data Policy",
+        "paragraphs": [
+          "<strong>Informācijas, kas saņemta no Google APIs, izmantošana atbilst Chrome Web Store User Data Policy, ieskaitot Limited Use prasības.</strong>"
+        ]
+      },
+      {
+        "heading": "Tavas izvēles un datu dzēšana",
+        "paragraphs": [
+          "Izmanto „Notīrīt visu glabātuvi” Studio, izdzēsi atsevišķu grāmatu vai notīri šīs vietnes datus un paplašinājuma glabātuvi pārlūka iestatījumos. Šīs darbības izdzēš lokāli saglabātos dokumentus un iestatījumus. Tās nedzēš eksportētās kopijas vai kopijas, kas jau nosūtītas pēc izvēles izmantotajam Vision pakalpojuma sniedzējam; par šīm kopijām vērsies pie attiecīgā pakalpojuma sniedzēja."
+        ]
+      },
+      {
+        "heading": "Bērni",
+        "paragraphs": [
+          "PageMuncher nav paredzēts bērniem, kas jaunāki par 13 gadiem, un apzināti neievāc to personu informāciju."
+        ]
+      },
+      {
+        "heading": "Izmaiņas un saziņa",
+        "paragraphs": [
+          "Būtiskas šīs politikas izmaiņas šajā lapā tiks datētas. Jautājumus var iesniegt, izmantojot <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a>, vai arī izmantojot atbalsta kontaktinformāciju Chrome Web Store ierakstā."
+        ]
+      }
+    ],
+    "footerBack": "Atpakaļ uz PageMuncher",
+    "footerTerms": "Lietošanas noteikumi",
+    "footerExtract": "Atvērt Extract"
+  },
+  "terms": {
+    "title": "Lietošanas noteikumi — PageMuncher",
+    "description": "PageMuncher lietošanas noteikumi, pieļaujama lietošana, atbildība par autortiesībām un garantiju atruna.",
+    "githubAria": "Pirmkods GitHub",
+    "navPrivacy": "Privātums",
+    "navExtract": "Atvērt Extract",
+    "eyebrow": "Lietošanas noteikumi · Atjaunināti 2026. gada 2. decembrī",
+    "h1": "Izmanto atbildīgi.",
+    "governingNotice": "Šis tulkojums ir sniegts ērtībai. Jebkādu nesakritību gadījumā juridiski saistoša ir {enLink}.",
+    "governingNoticeLinkText": "angļu valodas versija",
+    "intro": "Šie noteikumi attiecas uz PageMuncher tīmekļa vietni, tīmekļa OCR Studio un Chrome paplašinājumu. Izmantojot PageMuncher, tu piekrīti šiem noteikumiem. Ja nepiekrīti, neizmanto programmatūru.",
+    "sections": [
+      {
+        "heading": "Pieļaujama lietošana",
+        "paragraphs": [
+          "PageMuncher ir vispārēja nozīmes OCR un dokumentu apstrādes rīks. To var izmantot tavu izveidotajiem dokumentiem, sabiedrības īpašumā esošajiem materiāliem, saturam, kuru kopēšana tev ir likumīgi atļauta, personīgai mācībai, piezīmju veikšanai, pieejamības nodrošināšanai un citiem likumīgiem mērķiem."
+        ]
+      },
+      {
+        "heading": "Autortiesības un piekļuves ierobežojumi",
+        "paragraphs": [
+          "Tu esi pilnībā atbildīgs par to, lai tev būtu tiesības piekļūt, uztvert, reproducēt, pārveidot, eksportēt un kopīgot katru dokumentu. Grāmatas īpašumtiesības vai lasīšanas pakalpojuma abonements paši par sevi nedod tiesības tā saturu reproducēt, izplatīt vai noņemt piekļuves kontroles. Piemērojamie autortiesību izņēmumi dažādās jurisdikcijās atšķiras.",
+          "Neizmanto PageMuncher, lai pārkāptu intelektuālā īpašuma tiesības, tīmekļa vietnes noteikumus vai piemērojamu likumu, apļautu DRM vai citas piekļuves kontroles, apietu maksas vai pieteikšanās ierobežojumus vai izplatītu autortiesībām aizsargātu saturu bez atļaujas. PageMuncher tev nedod nekādas tiesības uz apstrādājamajiem dokumentiem."
+        ]
+      },
+      {
+        "heading": "Nav saistība vai apstiprinājuma",
+        "paragraphs": [
+          "PageMuncher ir neatkarīgs projekts. Tas nav saistīts ar Amazon, Google, OverDrive vai citiem tīmekļa vietņu un pakalpojumu pārziņiem, un nav tos apstiprinājis, sponsorējis vai pilnvarojis. Produktu un uzņēmumu nosaukumi tiek izmantoti tikai saderības vai trešo pušu komponentu identificēšanai. Visas preču zīmes pieder to attiecīgajiem īpašniekiem."
+        ]
+      },
+      {
+        "heading": "Trešo pušu pakalpojumi",
+        "paragraphs": [
+          "Pēc izvēles izmantojamais Vision AI un valodu modeļu lejupielāde ir atkarīgi no trešo pušu pakalpojuma sniedzējiem. To pakalpojumu lietošanu reglamentē to pašu noteikumi un privātuma politikas, un var rasties atsevišķas izmaksas. Tu esi atbildīgs par konfigurētajiem endpoint un akreditācijas datiem."
+        ]
+      },
+      {
+        "heading": "Precizitāte un dublējumi",
+        "paragraphs": [
+          "OCR un izvilktajā tekstā var būt kļūdas, izlaidumi vai izdomāti rakstzīmes. Pirms uz rezultātiem paļaušanās tos pārbaudi. Saglabā oriģinālus un veic svarīgu dokumentu dublējumus. Pārlūka glabātuve var tikt automātiski iztīrīta, un projekts nodrošina ne mākoņa dublējumus, ne atjaunošanu."
+        ]
+      },
+      {
+        "heading": "Garantiju atruna",
+        "paragraphs": [
+          "PROGRAMMATŪRA TIEK SNIEGTA „TĀDA, KĀDA IR”, BEZ JEBKĀDĀM AIZSTAROTAJĀM VAI NETIEŠAJĀM GARANTIJĀM, TOSTARP, BET NE TIKAI, NETIEŠAJĀM GARANTIJĀM PAR TIRDZNIECĪBU, PIEMĒROTĪBU NOTEIKTIEM MĒRĶIEM UN TIESĪBU NEIEJAUKŠANU. MAKSIMĀLĀ PIEMĒROJAMĀ LIKUMA ATĻAUTAJĀ APMĒRĀ AUTORI UN TIKSĪBU IEŅĒMĒJI NAV ATBILDĪGI PAR NEKĀDĀM PRASĪBĀM, ZAUDĒJUMIEM, DATU ZAUDĒŠANU VAI CITU SAISTĪBU, KAS RADUSIES NO PROGRAMMATŪRAS VAI TĀS LIETOŠANAS. Nekas šajos noteikumos neizslēdz tiesības vai saistības, kuras saskaņā ar piemērojamu likumu nevar izslēgt."
+        ]
+      },
+      {
+        "heading": "Atklātā pirmkoda licence",
+        "paragraphs": [
+          "PageMuncher pirmkods tiek publicēts saskaņā ar MIT licenci. MIT licence reglamentē tavas tiesības kopēt, mainīt un izplatīt kodu; tā nepaplašina tavas tiesības uz programmatūras apstrādājamajiem dokumentiem. Iekļautās trešo pušu komponentes paliek pakļautas savām licencēm, kā aprakstīts projekta Third-Party Notices."
+        ]
+      },
+      {
+        "heading": "Izmaiņas",
+        "paragraphs": [
+          "Šie noteikumi var tikt atjaunināti, mainoties projektam vai juridiskiem nosacījumiem. Iepriekš norādītais atjaunināšanas datums apzīmē aktuālo versiju. Turpmāka lietošana pēc atjaunināšanas nozīmē piekrišanu pārskatītajiem noteikumiem."
+        ]
+      },
+      {
+        "heading": "Saziņa",
+        "paragraphs": [
+          "Jautājumus var iesniegt, izmantojot <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a>, vai arī izmantojot atbalsta kontaktinformāciju Chrome Web Store ierakstā."
+        ]
+      }
+    ],
+    "footerBack": "Atpakaļ uz PageMuncher",
+    "footerPrivacy": "Privātuma politika",
+    "footerExtract": "Atvērt Extract"
+  }
+}

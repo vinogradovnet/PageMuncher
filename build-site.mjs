@@ -1,8 +1,18 @@
 // Build the public pagemuncher.org static site for Cloudflare Pages.
+// Generates static localized pages for all 18 languages:
+//   /, /extract/, /privacy/, /terms/ (English)
+//   /<lang>/, /<lang>/extract/, /<lang>/privacy/, /<lang>/terms/ (17 other languages)
 // Reuses the exact Studio source and local OCR assets from the extension.
 import { build } from 'esbuild';
 import fs from 'node:fs';
 import path from 'node:path';
+import { SITE_LOCALES, localePath } from './site/i18n/config.mjs';
+import {
+  renderHomePage,
+  renderExtractPage,
+  renderLegalPage,
+  renderSitemap
+} from './site/i18n/render.mjs';
 
 const ROOT = process.cwd();
 const OUT = path.join(ROOT, 'dist', 'site');
@@ -13,9 +23,20 @@ function copy(src, dest) {
   fs.cpSync(src, dest, { recursive: true });
 }
 
+function writeHtml(relDir, html) {
+  const dest = path.join(OUT, relDir.replace(/^\/+/, ''), 'index.html');
+  fs.mkdirSync(path.dirname(dest), { recursive: true });
+  fs.writeFileSync(dest, html, 'utf8');
+}
+
+function readJson(filePath) {
+  return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+}
+
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(EXTRACT, { recursive: true });
 
+// Bundle Studio JS once under /extract/studio.js (shared across all /<lang>/extract/ pages).
 await build({
   entryPoints: [path.join(ROOT, 'src/studio/studio.js')],
   bundle: true,
@@ -26,12 +47,16 @@ await build({
   legalComments: 'eof'
 });
 
-copy(path.join(ROOT, 'site/extract/index.html'), path.join(EXTRACT, 'index.html'));
+// Copy public static assets (excluding build-time site/i18n/ and site/home.css).
+copy(path.join(ROOT, 'site/site.css'), path.join(OUT, 'site.css'));
+copy(path.join(ROOT, 'site/icon.svg'), path.join(OUT, 'icon.svg'));
+copy(path.join(ROOT, 'site/robots.txt'), path.join(OUT, 'robots.txt'));
+copy(path.join(ROOT, 'site/_headers'), path.join(OUT, '_headers'));
+copy(path.join(ROOT, 'site/_redirects'), path.join(OUT, '_redirects'));
 copy(path.join(ROOT, 'site/extract/studio.css'), path.join(EXTRACT, 'studio.css'));
-copy(path.join(ROOT, 'src/shared/locales'), path.join(EXTRACT, 'locales'));
 copy(path.join(ROOT, 'site/extract/web.css'), path.join(EXTRACT, 'web.css'));
+copy(path.join(ROOT, 'src/shared/locales'), path.join(EXTRACT, 'locales'));
 copy(path.join(ROOT, 'icons/icon48.png'), path.join(EXTRACT, 'icons/icon48.png'));
-copy(path.join(ROOT, 'site'), OUT);
 
 const vendor = path.join(EXTRACT, 'vendor');
 copy(path.join(ROOT, 'node_modules/tesseract.js/dist/worker.min.js'), path.join(vendor, 'tesseract/worker.min.js'));
@@ -50,4 +75,22 @@ copy(path.join(ROOT, 'icons/icon128.png'), path.join(OUT, 'icon-128.png'));
 copy(path.join(ROOT, 'LICENSE'), path.join(OUT, 'LICENSE.txt'));
 copy(path.join(ROOT, 'THIRD_PARTY_NOTICES.md'), path.join(OUT, 'THIRD_PARTY_NOTICES.txt'));
 
-console.log(`Built PageMuncher website -> ${OUT}`);
+// Generate static localized HTML for all 18 languages × 4 routes = 72 pages.
+const homeCss = fs.readFileSync(path.join(ROOT, 'site/home.css'), 'utf8');
+let pageCount = 0;
+
+for (const locale of SITE_LOCALES) {
+  const strings = readJson(path.join(ROOT, 'site/i18n', `${locale.code}.json`));
+  const uiMessages = readJson(path.join(ROOT, 'src/shared/locales', `${locale.localeFile}.json`));
+
+  writeHtml(localePath(locale, ''), renderHomePage({ locale, strings, homeCss }));
+  writeHtml(localePath(locale, 'extract/'), renderExtractPage({ locale, strings, uiMessages }));
+  writeHtml(localePath(locale, 'privacy/'), renderLegalPage({ pageId: 'privacy', locale, strings }));
+  writeHtml(localePath(locale, 'terms/'), renderLegalPage({ pageId: 'terms', locale, strings }));
+  pageCount += 4;
+}
+
+// Generate multi-language sitemap.xml with hreflang alternates for all 72 pages.
+fs.writeFileSync(path.join(OUT, 'sitemap.xml'), renderSitemap(), 'utf8');
+
+console.log(`Built PageMuncher website (${SITE_LOCALES.length} locales, ${pageCount} static pages) -> ${OUT}`);

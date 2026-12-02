@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-page-locale="en" data-asset-base="/extract/">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,23 +10,43 @@
   <meta property="og:description" content="No upload to a server. No page limits. Your files stay in your browser.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://pagemuncher.org/extract/">
+  <meta property="og:locale" content="en_US">
   <link rel="canonical" href="https://pagemuncher.org/extract/">
+  <link rel="alternate" hreflang="en" href="https://pagemuncher.org/extract/">
+  <link rel="alternate" hreflang="ru" href="https://pagemuncher.org/ru/extract/">
+  <link rel="alternate" hreflang="lv" href="https://pagemuncher.org/lv/extract/">
+  <link rel="alternate" hreflang="de" href="https://pagemuncher.org/de/extract/">
+  <link rel="alternate" hreflang="fr" href="https://pagemuncher.org/fr/extract/">
+  <link rel="alternate" hreflang="es" href="https://pagemuncher.org/es/extract/">
+  <link rel="alternate" hreflang="it" href="https://pagemuncher.org/it/extract/">
+  <link rel="alternate" hreflang="pt" href="https://pagemuncher.org/pt/extract/">
+  <link rel="alternate" hreflang="nl" href="https://pagemuncher.org/nl/extract/">
+  <link rel="alternate" hreflang="pl" href="https://pagemuncher.org/pl/extract/">
+  <link rel="alternate" hreflang="cs" href="https://pagemuncher.org/cs/extract/">
+  <link rel="alternate" hreflang="uk" href="https://pagemuncher.org/uk/extract/">
+  <link rel="alternate" hreflang="sv" href="https://pagemuncher.org/sv/extract/">
+  <link rel="alternate" hreflang="da" href="https://pagemuncher.org/da/extract/">
+  <link rel="alternate" hreflang="no" href="https://pagemuncher.org/no/extract/">
+  <link rel="alternate" hreflang="fi" href="https://pagemuncher.org/fi/extract/">
+  <link rel="alternate" hreflang="tr" href="https://pagemuncher.org/tr/extract/">
+  <link rel="alternate" hreflang="ja" href="https://pagemuncher.org/ja/extract/">
+  <link rel="alternate" hreflang="x-default" href="https://pagemuncher.org/extract/">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="studio.css">
-  <link rel="stylesheet" href="web.css">
+  <link rel="stylesheet" href="/extract/studio.css">
+  <link rel="stylesheet" href="/extract/web.css">
 </head>
 <body>
   <noscript><div class="noscript">PageMuncher Extract needs JavaScript for local OCR. Enable JavaScript and reload this page.</div></noscript>
   <div class="app">
     <aside class="sidebar">
       <div class="brand">
-        <img src="icons/icon48.png" alt="PageMuncher" class="logo">
+        <img src="/extract/icons/icon48.png" alt="PageMuncher" class="logo">
         <div>
           <h1>PageMuncher Studio</h1>
           <span class="badge-local" data-i18n="studio.subtitle">100% Local · Unlimited · Free</span>
         <a class="back-home" href="/">← PageMuncher.org</a>
         <a class="back-home github-link" href="https://github.com/vinogradovnet/PageMuncher"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Source code</a>
-          <select id="uiLanguage" data-locale-select class="locale-select" aria-label="Interface language"></select>
+          <select id="uiLanguage" data-locale-select data-populated="true" class="locale-select" aria-label="Interface language"><option value="ru">Русский</option><option value="en" selected>English</option><option value="lav">Latviešu</option><option value="deu">Deutsch</option><option value="fra">Français</option><option value="spa">Español</option><option value="ita">Italiano</option><option value="por">Português</option><option value="nld">Nederlands</option><option value="pol">Polski</option><option value="ces">Čeština</option><option value="ukr">Українська</option><option value="swe">Svenska</option><option value="dan">Dansk</option><option value="nor">Norsk</option><option value="fin">Suomi</option><option value="tur">Türkçe</option><option value="jpn">日本語</option></select>
         </div>
       </div>
 
@@ -36,7 +56,7 @@
         <div class="upload-sub" data-i18n="studio.uploadSub">Drop PNG, JPG, WEBP, ZIP or EPUB</div>
         <div class="upload-row">
           <button id="btnPickFiles" class="btn btn-primary btn-sm" data-i18n="studio.pickFiles">Choose files</button>
-          <select id="epubMode" title="Режим извлечения EPUB">
+          <select id="epubMode" title="EPUB extraction mode">
             <option value="structured" data-i18n="studio.epubStructured">EPUB: Markdown</option>
             <option value="raw" data-i18n="studio.epubRaw">EPUB: Raw text</option>
           </select>
@@ -46,7 +66,7 @@
 
       <div class="sidebar-head">
         <span data-i18n="studio.myBooks">My books</span>
-        <button id="btnRefreshBooks" class="icon-btn" title="Обновить список">↻</button>
+        <button id="btnRefreshBooks" class="icon-btn" title="Refresh list">↻</button>
       </div>
 
       <div id="bookList" class="book-list"></div>
@@ -106,7 +126,7 @@
               <select id="workerCount">
                 <option value="1">1</option>
                 <option value="2">2</option>
-                <option value="4" selected>4 (recommended)</option>
+                <option value="4" selected data-i18n="studio.workersRecommended">4 (recommended)</option>
                 <option value="6">6</option>
               </select>
             </div>
@@ -152,7 +172,7 @@
               </div>
               <div class="control-group">
                 <label for="visionApiKey" data-i18n="studio.visionApiKey">API Key (empty for Ollama)</label>
-                <input id="visionApiKey" type="password" placeholder="sk-... (хранится локально)">
+                <input id="visionApiKey" type="password" placeholder="sk-... (stored locally)">
               </div>
               <div class="control-group">
                 <label for="visionThreshold" data-i18n="studio.visionThreshold">Confidence threshold (%)</label>
@@ -162,7 +182,7 @@
                 <label><input type="checkbox" id="visionHybrid" checked> <span data-i18n="studio.visionHybrid">Hybrid mode (image + OCR draft)</span></label>
                 <div class="btn-row">
                   <button id="btnSaveVision" class="btn btn-secondary btn-sm" data-i18n="studio.saveConfig">Save config</button>
-                  <button id="btnVisionFlagged" class="btn btn-accent btn-sm"><span data-i18n="studio.visionFlagged">Re-read problem pages</span> (<span id="flaggedCount">0</span>)</button>
+                  <button id="btnVisionFlagged" class="btn btn-accent btn-sm"><span data-i18n="studio.visionFlagged">Re-read problem pages ({count})</span> (<span id="flaggedCount">0</span>)</button>
                 </div>
               </div>
             </div>
@@ -175,7 +195,7 @@
             <button id="btnExportTxt" class="btn btn-secondary" data-i18n="studio.downloadTxt">Download .TXT</button>
             <button id="btnExportMd" class="btn btn-secondary" data-i18n="studio.downloadMd">Download .MD</button>
             <div class="pdf-group">
-              <select id="pdfPageSize" title="Размер листа PDF">
+              <select id="pdfPageSize" title="PDF page size">
                 <option value="match" data-i18n="studio.pdfOriginal">PDF: Original</option>
                 <option value="a4" data-i18n="studio.pdfA4">PDF: A4</option>
                 <option value="letter" data-i18n="studio.pdfLetter">PDF: US Letter</option>
@@ -202,7 +222,7 @@
             <label><input type="checkbox" id="optPageHeaders"> <span data-i18n="studio.pageHeaders">Add page headers</span></label>
             <span id="copyToast" class="toast"></span>
           </div>
-          <textarea id="combinedText" readonly data-i18n-placeholder="studio.placeholder"></textarea>
+          <textarea id="combinedText" readonly data-i18n-placeholder="studio.placeholder" placeholder="Start OCR or upload an EPUB to see extracted text…"></textarea>
         </section>
       </div>
       <footer class="legal-footer">
@@ -216,7 +236,7 @@
   <div id="pageModal" class="modal hidden">
     <div class="modal-card">
       <div class="modal-head">
-        <strong id="modalTitle">Страница</strong>
+        <strong id="modalTitle">Page</strong>
         <div class="modal-actions">
           <button id="btnModalOcr" class="btn btn-secondary btn-sm" data-i18n="studio.ocrThisPage">OCR this page</button>
           <button id="btnModalVision" class="btn btn-accent btn-sm" data-i18n="studio.visionThisPage">AI Vision re-read</button>
@@ -230,12 +250,12 @@
         </div>
         <div class="modal-text-wrap">
           <div id="modalMeta" class="modal-meta"></div>
-          <textarea id="modalTextarea" placeholder="Текст страницы…"></textarea>
+          <textarea id="modalTextarea" placeholder="Page text…"></textarea>
         </div>
       </div>
     </div>
   </div>
 
-  <script type="module" src="studio.js"></script>
+  <script type="module" src="/extract/studio.js"></script>
 </body>
 </html>

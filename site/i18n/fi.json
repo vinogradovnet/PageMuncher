@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "chooseLang": "Valitse kieli",
+    "langNote": "Staattiset kieliversiot ovat saatavilla kaikilla 18 kielellä."
+  },
+  "home": {
+    "title": "PageMuncher — sinun sivusi, sinun tekstisi",
+    "description": "PageMuncher on ilmainen, rajaton ja paikallisesti toimiva Chrome-laajennus. Kaappaa verkkolukijoita, tunnista sivut laitteellasi ja vie siisti teksti.",
+    "brandAria": "PageMuncherin etusivu",
+    "skip": "Siirry sisältöön",
+    "mainNav": "Päänavigaatio",
+    "navHow": "Näin se toimii",
+    "navCompare": "Vertailu",
+    "navPrivacy": "Tietosuoja",
+    "navFaq": "Usein kysytyt kysymykset",
+    "githubLabel": "GitHub",
+    "repoLink": "PageMuncherin lähdekoodi GitHubissa",
+    "openStudio": "Avaa OCR Studio",
+    "heroTitle": "Sinun sivusi.<br><em>Sinun tekstisi.</em>",
+    "heroCopy": "Muuta verkkolukijat, kuvakaappaukset ja EPUB-tiedostot siistiksi, haettavaksi tekstiksi. PageMuncher suorittaa OCR:n selaimessasi, ei kenenkään muun palvelimella.",
+    "download": "Lataa laajennus",
+    "tryDemo": "Katso sivun tunnistamista",
+    "heroSource": "Tarkastele lähdekoodia GitHubissa",
+    "heroFine": "Chrome, Edge, Brave ja Arc. Ei tiliä. Ei sivulaskuria.",
+    "proofOffline": "Toimii oletuksena offline-tilassa",
+    "proofFormats": "TXT · MD · PDF · ZIP",
+    "proofLicense": "MIT-lisenssi",
+    "bookLabel": "Interaktiivinen esittely kirjasivun tunnistamisesta",
+    "renderedPage": "Näytetty sivu",
+    "recognizedText": "Tunnistettu teksti",
+    "readyOnDevice": "Valmis laitteellasi",
+    "recognizingOnDevice": "Tunnistetaan laitteellasi…",
+    "turnPage": "Käännä sivu ja tunnista →",
+    "bookCaption": "Kuvitettu OCR-kierros.<br>Mikään ei lähde tältä sivulta.",
+    "demoNote": "Tämä on sisäänrakennettu esikatselu, ei todellinen lataus. Kokeile oikeaa OCR Studiota, kun olet valmis.",
+    "bookSamples": [
+      {
+        "title": "Hiljaisen aamun muoto",
+        "lines": [
+          "Valo levisi pöydälle ja löysi avoinna olevan kirjan reunat.",
+          "Kuvasta tuli lause, joka oli valmis säilytettäväksi."
+        ]
+      },
+      {
+        "title": "Muistiinpanoja marginaalista",
+        "lines": [
+          "Hyvä työkalu jättää työn sinun käsiisi.",
+          "Säilytä lähde, säilytä asiayhteys, säilytä sanat."
+        ]
+      },
+      {
+        "title": "Hylly täynnä avoimia ovia",
+        "lines": [
+          "Jokainen sivu on uusi tie takaisin ajatukseen.",
+          "Lue hitaasti. Poimi olennaiset. Palaa, kun tarvitset."
+        ]
+      }
+    ],
+    "howLabel": "Toimintatapa",
+    "howTitle": "Näytetystä sivusta<br><em>käyttökelpoisiin sanoihin.</em>",
+    "howIntro": "Pidä sivu edessäsi. PageMuncher kaappaa sen, mitä selain jo näyttää, tunnistaa sen paikallisesti ja antaa tuloksen muodossa, jota voit käyttää.",
+    "demoAside": "Tämä pienoisesimerkki havainnollistaa ideaa: painettu sivu vasemmalla ja poimittu teksti oikealla. Aja se tai avaa OCR Studio työskennelläksesi omilla kuvillasi.",
+    "demoCta": "Avaa OCR Studio",
+    "sampleLabel": "Sisäänrakennettu esimerkki",
+    "sampleTitle": "Kenttäopas hyödyllisiin työkaluihin",
+    "sampleBody1": "Hyvä työkalu katoaa työn taustalle. Se vaatii vähän, selittää itsensä ja jättää sinulle jotain säilytettävää.",
+    "sampleBody2": "Koneellasi pysyvä teksti on edelleen sinun omasi.",
+    "outputLabel": "Tuloste · tunnistettu teksti",
+    "outputWaiting": "Tunnistettu teksti näkyy tässä.",
+    "runSample": "Tunnista tämä sivu",
+    "demoWaiting": "Odottaa ajoa",
+    "demoRecognizing": "Tunnistetaan…",
+    "demoDone": "Valmis · 3 tekstilohkoa",
+    "compareLabel": "Selkeä vertailu",
+    "compareTitle": "Eri oletusarvot.<br><em>Eri kompromissit.</em>",
+    "compareIntro": "TextMuncher on monipuolinen verkkosovellus, jossa on ilmainen taso ja maksullisia suunnitelmia. PageMuncher valitsee toisen tien: tietokoneellasi toimivan laajennuksen ilman sivurajoja tai tiliä.",
+    "scrollHint": "Pyyhkäise vertailuun →",
+    "tableLabel": "Ominaisuusvertailu; vieritä pienellä näytöllä vaakasuunnassa",
+    "compareCaption": "Vertailu perustuu julkiseen PageMuncherin README-tiedostoon, versio 1.1.1. Tuotetiedot voivat muuttua.",
+    "feature": "Ominaisuus",
+    "rowLimit": "Sivuraja",
+    "tmLimit": "30 sivua ilmaiseksi; Pro 9,99 USD/kuukausi tai 48 USD/vuosi",
+    "pmLimit": "Rajaton ja ilmainen",
+    "rowAccount": "Tili",
+    "tmAccount": "Vaaditaan koko työnkulkuun ja Pro-tasoon",
+    "pmAccount": "Ei tiliä tai kirjautumista",
+    "rowOffline": "Offline-työskentely",
+    "tmOffline": "Vaatii textmuncher.com-verkkosovelluksen",
+    "pmOffline": "Englannin ja venäjän OCR on sisällytetty offline-käyttöön",
+    "rowReaders": "Verkkolukijat",
+    "tmReaders": "Kindle Cloud Readerin automaattinen kaappaus",
+    "pmReaders": "Kindle, Libby, Google Play Books ja verkko-PDF:t näppäimillä tai CSS-valitsimella",
+    "rowExport": "Vienti",
+    "tmExport": "Kopiointi, TXT, haettava PDF",
+    "pmExport": "Kopiointi, TXT, Markdown, haettava Unicode-PDF, ZIP",
+    "rowQuality": "Vaikeat sivut",
+    "tmQuality": "Maksullinen pilviuudelleenluku Claude Visionilla",
+    "pmQuality": "Valinnainen BYOK, oletuksena pois käytöstä; paikallista Ollamaa tuetaan",
+    "rowLanguages": "Käyttöliittymän kielet",
+    "tmLanguages": "Englanti",
+    "pmLanguages": "18, automaattisella ja manuaalisella valinnalla",
+    "rowLicense": "Lisenssi",
+    "tmLicense": "Suljettu",
+    "pmLicense": "MIT",
+    "compareFoot": "TextMuncher ja PageMuncher automatisoivat sivujen kaappauksen ja purkavat EPUB-tiedostoja. Ero on siinä, missä työ tehdään ja mihin rekisteröityminen vaaditaan.",
+    "installLabel": "Asennus",
+    "installTitle": "Kolme vaihetta.<br><em>Ei tiliä.</em>",
+    "installIntro": "Lataa laajennus Chromium-pohjaiseen selaimeen. Säilytä purettu kansio pysyvässä paikassa.",
+    "step1Title": "Lataa ja pura",
+    "step1Body": "Hae <code>pagemuncher-v1.1.1.zip</code> Releases-osiosta ja pura se kansioon, jota säilytät.",
+    "step2Title": "Avaa laajennukset",
+    "step2Body": "Siirry osoitteeseen <code>chrome://extensions/</code> ja ota <strong>Kehittäjätila</strong> käyttöön.",
+    "step3Title": "Lataa purettu laajennus",
+    "step3Body": "Valitse <strong>Lataa purettu</strong> ja valitse <code>pagemuncher/</code>-kansio, jossa on <code>manifest.json</code>. Kiinnitä PageMuncher työkalupalkkiin.",
+    "buildNote": "Haluatko kääntää lähdekoodista? Tarvitset Node.js 20:n tai uudemman.",
+    "sourceLink": "Lue lähdekoodi- ja käännösohjeet",
+    "privacyLabel": "Tietosuoja oletuksena",
+    "privacyTitle": "Kirjasi ei ole<br>meidän <strong>liiketoimintamallimme.</strong>",
+    "privacyIntro": "Vakiotyönkulussa ei ole telemetriaa eikä ulkoista palvelinta. Kaapatut sivut ja tunnistettu teksti pysyvät selaimen IndexedDB:ssä.",
+    "privacy1Title": "Paikallinen OCR",
+    "privacy1Body": "Englannin ja venäjän mallit toimitetaan laajennuksen mukana. Tunnistus suoritetaan koneellasi Tesseract.js v6:lla ja WebAssemblylla.",
+    "privacy2Title": "Lataukset vain valinnan mukaan",
+    "privacy2Body": "Muut 16 OCR-kieltä ladataan vain, kun valitset ne, ja tallennetaan sitten paikallisesti IndexedDB:n välimuistiin.",
+    "privacy3Title": "Valinnainen Vision, sinun päätöksesi",
+    "privacy3Body": "BYOK-uudelleenluku on oletuksena pois käytöstä. Jos otat sen käyttöön, vain merkityt sivut lähetetään määrittämällesi päätepisteeseen. Ollama voi pitää käsittelyn paikallisena.",
+    "privacy4Title": "Tarkoituksenmukaiset käyttöoikeudet",
+    "privacy4Body": "Laajempaa pääsyä verkkosivustoihin pyydetään vain Universal Web Reader -tilaa tai mukautettua Vision-päätepistettä varten.",
+    "privacyCta": "Lue tietosuojakäytäntö →",
+    "extractTitle": "Onko sinulla jo sivuja?<br><em>Aloita OCR Studiosta.</em>",
+    "extractCopy": "Tuo PNG-, JPG- tai WEBP-kuvakaappauksia tai ZIP-arkisto. Tunnista teksti, tarkista se ja vie ilman laajennuksen asentamista.",
+    "extractCta": "Avaa OCR Studio",
+    "extractFine": "Toimii selaimessasi. Tiedostot pysyvät laitteellasi.",
+    "faqLabel": "Kysymyksiin vastauksia",
+    "faqTitle": "Ennen kuin<br><em>käännät sivua.</em>",
+    "faq1Q": "Onko PageMuncher todella ilmainen ja rajaton?",
+    "faq1A": "Kyllä. Sivulaskuria, tilausta tai maksullista tasoa ei ole. OCR tarvitsee tietokoneesi laskentatehoa, joten hyvin suuret kirjat voivat kestää kauemmin, mutta ohjelmisto ei aseta sivurajaa.",
+    "faq2Q": "Toimiiko kaikki offline-tilassa?",
+    "faq2A": "Englannin ja venäjän OCR on sisällytetty offline-käyttöön. Muut 16 kielimallia ladataan ensimmäisellä käyttökerralla ja tallennetaan sitten paikallisesti. Valinnainen Vision-uudelleenluku tarvitsee valitsemasi päätepisteen, ellet käytä paikallista Ollama-palvelinta.",
+    "faq3Q": "Voinko käyttää sitä omistamiini kirjoihin?",
+    "faq3A": "PageMuncher on tarkoitettu henkilökohtaiseen opiskeluun, muistiinpanoihin, saavutettavuuteen ja kirjoihin, joita omistat laillisesti tai joihin sinulla on kopiointilupa. Se ei poista DRM:ää tai lataa suojattuja kirjatiedostoja; se kaappaa selaimessa jo näkyvät sivut.",
+    "faq4Q": "Mitä voin viedä?",
+    "faq4A": "Kopioi siistitty teksti sanan, merkkien ja tokenien arvioilla tai vie TXT-, Markdown-, Unicode-tekstikerroksella varustettu haettava PDF tai ZIP, joka sisältää sivukuvat ja tunnetun tekstin.",
+    "footerTag": "Paikallisesti toimiva työkalu sanojen säilyttämiseen, jotka ovat säilyttämisen arvoisia.",
+    "footerNav": "Alatunniste",
+    "footerProduct": "Tuote",
+    "releases": "Julkaisut",
+    "install": "Asenna",
+    "footerProject": "Projekti",
+    "sourceCode": "Lähdekoodi",
+    "license": "MIT-lisenssi",
+    "notices": "Kolmannen osapuolen ilmoitukset",
+    "footerLegal": "Oikeudelliset",
+    "footerPrivacyLink": "Tietosuojakäytäntö",
+    "termsLink": "Käyttöehdot",
+    "fairUse": "Kohtuullinen käyttö",
+    "legalNote": "Käytä vain materiaalia, johon sinulla on kopiointioikeus. PageMuncher ei ohita DRM:ää. Ei yhteyttä Amazoniin, Googleen tai OverDriveen. Ohjelma toimitetaan ”sellaisenaan”; katso {termsLink}.",
+    "footerLocal": "Rakennettu selaimesi varten. Säilytetty laitteellasi."
+  },
+  "extract": {
+    "title": "PageMuncher Extract — ilmainen paikallinen OCR sekä EPUB- ja PDF-vienti",
+    "description": "Tunnista kuvakaappauksia, ZIP-arkistoja ja EPUB-tiedostoja paikallisesti selaimessasi. Rajaton, yksityinen ja ilmainen OCR Studio TXT-, Markdown-, haettava PDF- ja ZIP-viennillä.",
+    "ogTitle": "PageMuncher Extract — ilmainen paikallinen OCR Studio",
+    "ogDescription": "Ei latausta palvelimelle. Ei sivurajoja. Tiedostosi pysyvät selaimessasi.",
+    "noscript": "PageMuncher Extract tarvitsee JavaScriptin paikallista OCR:ää varten. Ota JavaScript käyttöön ja lataa sivu uudelleen.",
+    "sourceCode": "Lähdekoodi",
+    "interfaceLanguage": "Käyttöliittymän kieli",
+    "epubModeTitle": "EPUB-purun tila",
+    "refreshBooksTitle": "Päivitä luettelo",
+    "visionApiKeyPlaceholder": "sk-... (tallennetaan paikallisesti)",
+    "pdfPageSizeTitle": "PDF-sivun koko",
+    "modalTitle": "Sivu",
+    "modalImgAlt": "Sivun esikatselu",
+    "modalPlaceholder": "Sivun teksti…"
+  },
+  "privacy": {
+    "title": "Tietosuojakäytäntö — PageMuncher",
+    "description": "Näin PageMuncher käsittelee asiakirjoja, selaimen tallennustilaa, OCR-malleja ja valinnaisia Vision AI -pyyntöjä.",
+    "githubAria": "Lähdekoodi GitHubissa",
+    "navTerms": "Ehdot",
+    "navExtract": "Avaa Extract",
+    "eyebrow": "Tietosuojakäytäntö · Päivitetty 2. joulukuuta 2026",
+    "h1": "Sivusi pysyvät sinun.",
+    "governingNotice": "Tämä käännös on tarjottu mukavuussyistä. Mahdollisissa eroavaisuuksissa oikeudellisesti sitova on {enLink}.",
+    "governingNoticeLinkText": "englanninkielinen versio",
+    "intro": "PageMuncher on paikallisesti toimiva asiakirja- ja OCR-työkalu. Tämä käytäntö kattaa PageMuncher Chrome -laajennuksen ja pagemuncher.org-sivuston. ”Asiakirjoilla” tarkoitetaan kuvia, EPUB-tiedostoja, ZIP-arkistoja, sivukaappauksia, poimittua tekstiä, OCR-tuloksia ja metatietoja, joita toimitat tai luot.",
+    "sections": [
+      {
+        "heading": "Oletuskäsittely ja tallennus",
+        "paragraphs": [
+          "PageMuncher ei vaadi tiliä. Asiakirjat käsitellään selaimessasi ja tallennetaan sen IndexedDB-tallennustilaan <code>pagemuncher_db</code>-tietokantaan. Tämä sisältää kirjojen metatiedot, sivukuvat, tunnetun tekstin, Vision AI -asetukset ja Studion kielivalinnan. Laajennus tallentaa käyttöliittymän kielensa erikseen <code>chrome.storage.local</code>-varastoon. Selaimen tallennustila ei ole varmuuskopio: sivustotietojen tai laajennuksen tallennuksen tyhjentäminen, laajennuksen poistaminen, yksityinen selaaminen tai selaintietojen tyhjentäminen voi poistaa sen pysyvästi. Vie kaikki haluamasi säilyttää.",
+          "Laajennuksella ja sivustolla on erilliset tallennustilat. Toisen tyhjentäminen ei tyhjennä toista."
+        ]
+      },
+      {
+        "heading": "Verkkopyynnöt",
+        "paragraphs": [
+          "Englannin ja venäjän OCR-mallit, OCR-moottori, työntekijä ja PDF-fontti sisältyvät sovellukseen. Toista kieltä valittaessa sen Tesseract-kielimalli ladataan kerran jsDelivr CDN:stä; myöhemmät ajot voivat käyttää välimuistissa olevaa mallia. Pyyntö tunnistaa IP-osoitteesi ja selaimen käyttäjäagentin jsDelivrille. Sivuston tarjoaa Cloudflare, joka voi käsitellä tavallisia pyyntölokeja, kuten IP-osoitetta, käyttäjäagenttia ja pyydettyä URL-osoitetta, palvelun tarjoamiseksi ja suojaamiseksi.",
+          "Kolmannen osapuolen sivuston, kuten Kindle Cloud Readerin, lataaminen noudattaa kyseisen sivuston omaa tietosuojakäytäntöä. Tuetulla lukijasivulla voi olla sisältöskripti, mutta sivun kaappaus alkaa vasta, kun käynnistät sen itse."
+        ]
+      },
+      {
+        "heading": "Valinnainen Vision AI",
+        "paragraphs": [
+          "Vision AI on oletuksena poissa käytöstä. Kun määrität päätepisteen, sen osoite ja malli tallennetaan paikallisesti IndexedDB:ään. Myös antamasi API-avain tallennetaan paikallisesti IndexedDB:ään; PageMuncher ei salaa sitä eikä lähetä sitä PageMuncherin palvelimelle. Älä käytä jaettua selaimen profiilia, jos et halua muiden profiilin käyttäjien pääsevän tallennettuihin asetuksiin.",
+          "Kun käytät Vision AI:ta, PageMuncher lähettää valitun sivun kuvan ja Hybrid-tilassa myös sen OCR-luonnoksen suoraan määrittämällesi päätepisteelle. ”Lue ongelmasivut uudelleen” lähettää kaikki tällä hetkellä merkityt sivut kuvineen; yhden sivun uudelleenluku lähettää vain kyseisen sivun. Paikallinen Ollama-päätepiste voi pitää käsittelyn laitteellasi. Etäpalveluntarjoaja vastaanottaa asiakirjat ja käsittelee ne omien ehtojensa ja tietosuojakäytäntöjensä mukaisesti. Tarkista palveluntarjoajasi säilytys- ja mallikoulutusasetukset ennen arkaluonteisen materiaalin lähettämistä.",
+          "PageMuncher ei hallitse kolmannen osapuolen päätepisteitä eikä takaa niiden turvallisuutta, saatavuutta tai tietojenkäsittelykäytäntöjä."
+        ]
+      },
+      {
+        "heading": "Evästeet, analytiikka ja mainonta",
+        "paragraphs": [
+          "PageMuncher ei aseta mainontaevästeitä eikä sisällä analytiikka- tai telemetriaskriptejä. Se ei myy asiakirjoja tai henkilötietoja eikä käytä asiakirjojen sisältöä mainontaan. Hosting- ja valinnaiset AI-palveluntarjoajat käsittelevät tietoja vain yllä kuvatulla tavalla."
+        ]
+      },
+      {
+        "heading": "Chrome Web Store User Data Policy",
+        "paragraphs": [
+          "<strong>Google APIs -rajapintojen kautta saadun tiedon käyttö noudattaa Chrome Web Store User Data Policy -käytäntöä, mukaan lukien Limited Use -vaatimukset.</strong>"
+        ]
+      },
+      {
+        "heading": "Valintasi ja poistaminen",
+        "paragraphs": [
+          "Käytä Studiossa ”Tyhjennä koko tallennustila”, poista yksittäinen kirja tai tyhjennä tämän sivuston tiedot ja laajennuksen tallennus selainasetuksistasi. Nämä toimet poistavat paikallisesti tallennetut asiakirjat ja asetukset. Ne eivät poista vientejäsi tai jo valinnaiselle Vision-palveluntarjoajalle lähetettyjä kopioita; ota kyseiseen palveluntarjoajaan yhteyttä erikseen sen kopioiden osalta."
+        ]
+      },
+      {
+        "heading": "Lapset",
+        "paragraphs": [
+          "PageMuncher ei ole tarkoitettu alle 13-vuotiaille lapsille eikä tietoisesti kerää heiltä henkilötietoja."
+        ]
+      },
+      {
+        "heading": "Muutokset ja yhteydenotto",
+        "paragraphs": [
+          "Käytännön olennaiset muutokset päivitetään tälle sivulle. Kysymykset voi lähettää <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a>-palvelun kautta tai Chrome Web Store -luettelossa mainitun tuen yhteystiedon kautta."
+        ]
+      }
+    ],
+    "footerBack": "Takaisin PageMuncheriin",
+    "footerTerms": "Käyttöehdot",
+    "footerExtract": "Avaa Extract"
+  },
+  "terms": {
+    "title": "Käyttöehdot — PageMuncher",
+    "description": "PageMuncherin ehdot, sallittu käyttö, tekijänoikeusvastuut ja takuuvastuun rajoitus.",
+    "githubAria": "Lähdekoodi GitHubissa",
+    "navPrivacy": "Tietosuoja",
+    "navExtract": "Avaa Extract",
+    "eyebrow": "Käyttöehdot · Päivitetty 2. joulukuuta 2026",
+    "h1": "Käytä vastuullisesti.",
+    "governingNotice": "Tämä käännös on tarjottu mukavuussyistä. Mahdollisissa eroavaisuuksissa oikeudellisesti sitova on {enLink}.",
+    "governingNoticeLinkText": "englanninkielinen versio",
+    "intro": "Nämä ehdot koskevat PageMuncherin verkkosivustoa, verkkopohjaista OCR Studiota ja Chrome-laajennusta. Käyttämällä PageMuncheria hyväksyt nämä ehdot. Jos et hyväksy niitä, älä käytä ohjelmistoa.",
+    "sections": [
+      {
+        "heading": "Sallittu käyttö",
+        "paragraphs": [
+          "PageMuncher on yleiskäyttöinen OCR- ja asiakirjojenkäsittelytyökalu. Voit käyttää sitä itsesi luomiin asiakirjoihin, julkisiin aineistoihin, sisältöön, jota saat laillisesti kopioida, henkilökohtaiseen opiskeluun, muistiinpanoihin, saavutettavuuteen ja muihin laillisiin tarkoituksiin."
+        ]
+      },
+      {
+        "heading": "Tekijänoikeus ja käyttörajoitukset",
+        "paragraphs": [
+          "Olet yksin vastuussa siitä, että sinulla on oikeus päästä käsiksi jokaiseen asiakirjaan sekä kaapata, monistaa, muuntaa, viedä ja jakaa sen. Kirjan omistaminen tai lukupalvelun tilaus ei itsessään anna oikeutta monistaa, levittää tai poistaa sisällön käyttörajoituksia. Sovellettavat tekijänoikeuden poikkeukset vaihtelevat oikeudenkäyttöalueen mukaan.",
+          "Älä käytä PageMuncheria immateriaalioikeuksien rikkomiseen, verkkosivuston ehtojen tai soveltuvan lain rikkomiseen, DRM:n tai muiden käyttörajoitusten ohittamiseen, maksuseinien tai kirjautumisrajoitusten kiertämiseen tai tekijänoikeudella suojatun sisällön luvattomaan levittämiseen. PageMuncher ei myönnä sinulle oikeuksia käsittelemiisi asiakirjoihin."
+        ]
+      },
+      {
+        "heading": "Ei yhteyttä tai hyväksyntää",
+        "paragraphs": [
+          "PageMuncher on riippumaton projekti. Sillä ei ole yhteyttä Amazoniin, Googleen tai OverDriveen eivätkä ne tai muut verkkosivustojen ja palveluiden ylläpitäjät ole sitä hyväksyneet, sponsoroineet tai valtuuttaneet. Tuote- ja yritysnimiä käytetään vain yhteensopivuuden tai kolmannen osapuolen komponenttien tunnistamiseen. Kaikki tavaramerkit kuuluvat niiden omistajille."
+        ]
+      },
+      {
+        "heading": "Kolmannen osapuolen palvelut",
+        "paragraphs": [
+          "Valinnainen Vision AI ja kielimallien lataukset riippuvat kolmansista osapuolista. Näiden palvelujen käyttöä säätelevät niiden omat ehdot ja tietosuojakäytännöt, ja niistä voi aiheutua erillisiä kustannuksia. Olet vastuussa määrittämistäsi päätepisteistä ja tunnistetiedoista."
+        ]
+      },
+      {
+        "heading": "Tarkkuus ja varmuuskopiot",
+        "paragraphs": [
+          "OCR ja poimittu teksti voivat sisältää virheitä, puutteita tai keksittyjä merkkejä. Tarkista tulokset ennen niiden käyttöä. Säilytä alkuperäiset ja varmuuskopioi tärkeät asiakirjat. Selaimen tallennus voidaan tyhjentää automaattisesti, eikä projekti tarjoa pilvipohjaista varmuuskopiointia tai palautusta."
+        ]
+      },
+      {
+        "heading": "Ei takuuta",
+        "paragraphs": [
+          "OHJELMA TOIMITETAAN ”SELLAISENAAN” ILMAN MITKÄÄN TAKUUTA, EI ILMAISTUA EIKÄ EPÄSUORAA, MUKAAN LUKIEN MM. EPÄSUORAT TAKUUT KAUPATTAVUUDESTA, SOVELTUVUUDESTA TIETTYYN TARKOITUKSEEN JA OIKEUKSIEN LOUKKAAMATTOMUUDESTA. LAIN SALLIMASSA ENIMMÄISMÄÄRÄSSÄ TEKIJÄT JA TEKIJÄNOIKEUDEN HALTIJAT EIVÄT OLE VASTUUSSA MISTÄÄN VAATEESTA, VAHINGOSTA, TIETOJEN MENETYKSESTÄ TAI MUUSTA OHJELMASTA TAI SEN KÄYTTÖSTÄ AIHEUTUVASTA VASTUUSTA. Mikään näissä ehdoissa ei sulje pois oikeuksia tai vastuita, joita soveltava laki ei salli sulkea pois."
+        ]
+      },
+      {
+        "heading": "Avoimen lähdekoodin lisenssi",
+        "paragraphs": [
+          "PageMuncherin lähdekoodi on julkaistu MIT-lisenssillä. MIT-lisenssi säätelee oikeuttasi kopioida, muokata ja levittää koodia; se ei laajenna oikeuksiasi ohjelmiston käsittelemiin asiakirjoihin. Mukana tulevat kolmannen osapuolen komponentit säilyttävät omat lisenssinsä, kuten projektin kolmannen osapuolen ilmoituksissa kuvataan."
+        ]
+      },
+      {
+        "heading": "Muutokset",
+        "paragraphs": [
+          "Näitä ehtoja voidaan päivittää projektin tai oikeudellisten vaatimusten muuttuessa. Yllä oleva päivityspäivämäärä osoittaa nykyisen version. Käytön jatkaminen päivityksen jälkeen tarkoittaa muutettujen ehtojen hyväksymistä."
+        ]
+      },
+      {
+        "heading": "Yhteydenotto",
+        "paragraphs": [
+          "Kysymykset voi lähettää <a href=\"https://github.com/vinogradovnet/PageMuncher/issues\" target=\"_blank\" rel=\"noopener\">GitHub Issues</a>-palvelun kautta tai Chrome Web Store -luettelossa mainitun tuen yhteystiedon kautta."
+        ]
+      }
+    ],
+    "footerBack": "Takaisin PageMuncheriin",
+    "footerPrivacy": "Tietosuojakäytäntö",
+    "footerExtract": "Avaa Extract"
+  }
+}

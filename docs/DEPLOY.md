@@ -18,18 +18,24 @@ In Cloudflare Pages, create a project connected to the PageMuncher GitHub reposi
 
 Cloudflare runs the build command, then publishes the contents of `dist/site`. Do not upload the repository root or `dist/extension`.
 
+## Static localized pages (18 languages)
+
+`build-site.mjs` generates 72 static HTML pages at build time — 4 routes (`/`, `/extract/`, `/privacy/`, `/terms/`) across all 18 supported languages:
+
+- English is served at the root: `/`, `/extract/`, `/privacy/`, `/terms/`.
+- The other 17 languages (`ru`, `lv`, `de`, `fr`, `es`, `it`, `pt`, `nl`, `pl`, `cs`, `uk`, `sv`, `da`, `no`, `fi`, `tr`, `ja`) are generated statically under `/<lang>/`, `/<lang>/extract/`, `/<lang>/privacy/`, and `/<lang>/terms/`.
+- Each generated HTML page includes the exact `<html lang="...">`, self-referencing `<link rel="canonical">`, reciprocal `hreflang` alternates for all 18 languages plus `x-default`, pre-rendered indexable text, and localized internal links.
+- Non-English `/<lang>/privacy/` and `/<lang>/terms/` pages include a governing-language notice linking to the legally controlling English version (`/privacy/` and `/terms/`).
+- All `/<lang>/extract/` pages share a single copy of `/extract/studio.js`, CSS, Tesseract WASM/language assets, and locale JSONs via `data-asset-base="/extract/"`.
+- No Cloudflare Pages Function is required: everything is served directly as static assets, and `site/_redirects` redirects `/en/...` requests with HTTP `301` to the canonical root English URLs.
+- `dist/site/sitemap.xml` is generated automatically with all 72 URLs and `xhtml:link` `hreflang` alternates.
+
 ## Custom domain
 
 1. Open the Pages project → **Custom domains**.
 2. Add `pagemuncher.org` and `www.pagemuncher.org`.
 3. Cloudflare creates the DNS records and TLS certificate because the zone is already active.
-4. After deployment, verify `https://pagemuncher.org/`, `/extract/`, `/privacy/`, and `/terms/`.
-
-## Pages Function
-
-`site/functions/[[path]].js` serves the English landing page under locale prefixes (`/ru/`, `/lv/`, `/de/`, etc.) until localized website copy is published. It also preserves `/extract/`, `/privacy/`, and `/terms/` beneath those prefixes. The OCR Studio itself uses the bundled 18-language interface.
-
-The Function is optional for the English site: without Pages Functions, `/`, `/extract/`, `/privacy/`, and `/terms/` still work. Cloudflare includes `functions/` in the build output but does not publish it as static content.
+4. After deployment, verify `https://pagemuncher.org/`, `/extract/`, `/privacy/`, `/terms/`, and localized routes such as `/ru/`, `/ru/extract/`, `/ru/privacy/`, and `/ru/terms/`.
 
 ## Security headers
 
@@ -43,7 +49,7 @@ npm run build:site
 python3 -m http.server 8765 --directory dist/site
 ```
 
-Open `http://127.0.0.1:8765/`. This static preview does not execute Pages Functions or apply `_headers`; use `wrangler pages dev dist/site` for a full local Cloudflare preview.
+Open `http://127.0.0.1:8765/` or `http://127.0.0.1:8765/ru/`. This static preview does not apply `_headers` or `_redirects`; use `wrangler pages dev dist/site` for a full local Cloudflare preview.
 
 ## Deploy without GitHub
 
