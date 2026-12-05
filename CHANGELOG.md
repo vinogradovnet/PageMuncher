@@ -2,6 +2,16 @@
 
 All notable changes to PageMuncher are documented in this file.
 
+## [1.1.3] - 2026-12-05
+
+### Fixed
+- Microsoft Edge Add-ons package: bundled English and Russian Tesseract models are now stored as uncompressed `.traineddata` files, and the Studio loads them with `gzip: false`. Partner Center rejects nested compressed files, including `.traineddata.gz`.
+- The shared web Studio uses the same uncompressed local models, so extension and website behavior remain identical.
+
+### Added
+- Store package verification rejects nested archives and gzip-compressed OCR models before upload.
+
+
 ## [1.1.2] - 2026-12-02
 
 ### Changed

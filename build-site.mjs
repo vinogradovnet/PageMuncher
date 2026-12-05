@@ -6,6 +6,7 @@
 import { build } from 'esbuild';
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { SITE_LOCALES, localePath } from './site/i18n/config.mjs';
 import {
   renderHomePage,
@@ -64,10 +65,12 @@ for (const core of ['tesseract-core-lstm.wasm.js', 'tesseract-core-simd-lstm.was
   copy(path.join(ROOT, 'node_modules/tesseract.js-core', core), path.join(vendor, 'tesseract', core));
 }
 for (const lang of ['eng', 'rus']) {
-  copy(
-    path.join(ROOT, `node_modules/@tesseract.js-data/${lang}/4.0.0_best_int/${lang}.traineddata.gz`),
-    path.join(vendor, 'tesseract/lang', `${lang}.traineddata.gz`)
+  const dest = path.join(vendor, 'tesseract/lang', `${lang}.traineddata`);
+  fs.mkdirSync(path.dirname(dest), { recursive: true });
+  const compressed = fs.readFileSync(
+    path.join(ROOT, `node_modules/@tesseract.js-data/${lang}/4.0.0_best_int/${lang}.traineddata.gz`)
   );
+  fs.writeFileSync(dest, zlib.gunzipSync(compressed));
 }
 copy(path.join(ROOT, 'assets/fonts/LiberationSans-Regular.ttf'), path.join(vendor, 'fonts/LiberationSans-Regular.ttf'));
 copy(path.join(ROOT, 'assets/fonts/LIBERATION_FONT_LICENSE.txt'), path.join(vendor, 'fonts/LIBERATION_FONT_LICENSE.txt'));

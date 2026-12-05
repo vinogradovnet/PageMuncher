@@ -179,7 +179,7 @@ async function createLocalWorker(langStr) {
     workerPath: assetUrl('vendor/tesseract/worker.min.js'),
     corePath: assetUrl('vendor/tesseract'),
     workerBlobURL: false,
-    gzip: true
+    gzip: false
   };
   if (langPath) opts.langPath = langPath;
   return createWorker(langStr, OEM.LSTM_ONLY, opts);

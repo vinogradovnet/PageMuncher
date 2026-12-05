@@ -1,0 +1,8 @@
+{
+  "extensionName": {
+    "message": "PageMuncher — OCR & Text Extractor for Kindle & Web Readers"
+  },
+  "extensionDescription": {
+    "message": "Захватывайте страницы в Kindle для веба и других читалках, распознавайте текст локально и экспортируйте TXT, Markdown, PDF и ZIP."
+  }
+}

@@ -161,6 +161,8 @@ async function run() {
 
   // 2b. Bundle all interface translations (flat JSON files, loaded locally at runtime)
   copyFile(path.join(ROOT, 'src/shared/locales'), path.join(OUT, 'locales'));
+  // 2c. Store-localized manifest fields (`__MSG_*__`) for Chrome and Edge.
+  copyFile(path.join(ROOT, '_locales'), path.join(OUT, '_locales'));
 
   // 3. Generate icons (into both src/icons and dist/extension/icons)
   for (const size of [16, 32, 48, 128]) {
@@ -189,14 +191,14 @@ async function run() {
     );
   }
 
-  copyFile(
-    path.join(ROOT, 'node_modules/@tesseract.js-data/eng/4.0.0_best_int/eng.traineddata.gz'),
-    path.join(tessOut, 'lang/eng.traineddata.gz')
-  );
-  copyFile(
-    path.join(ROOT, 'node_modules/@tesseract.js-data/rus/4.0.0_best_int/rus.traineddata.gz'),
-    path.join(tessOut, 'lang/rus.traineddata.gz')
-  );
+  // Edge rejects nested compressed files, so store uncompressed traineddata.
+  for (const lang of ['eng', 'rus']) {
+    fs.mkdirSync(path.join(tessOut, 'lang'), { recursive: true });
+    const compressed = fs.readFileSync(
+      path.join(ROOT, `node_modules/@tesseract.js-data/${lang}/4.0.0_best_int/${lang}.traineddata.gz`)
+    );
+    fs.writeFileSync(path.join(tessOut, 'lang', `${lang}.traineddata`), zlib.gunzipSync(compressed));
+  }
 
   // 5. Copy Unicode TTF font for Searchable PDF (Latin + Cyrillic + Baltic diacritics)
   const fontCandidates = [

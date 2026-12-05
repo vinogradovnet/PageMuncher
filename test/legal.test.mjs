@@ -2,14 +2,16 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-
 const read = rel => fs.readFileSync(path.join(process.cwd(), rel), 'utf8');
+
+import { SUPPORTED_LOCALES } from '../src/shared/i18n.js';
 
 test('manifest name and description fit Chrome Web Store and avoid competitor names', () => {
   const manifest = JSON.parse(read('manifest.json'));
-  assert.ok(manifest.name.length <= 75, `name is ${manifest.name.length} characters`);
-  assert.ok(manifest.description.length <= 132, `description is ${manifest.description.length} characters`);
-  assert.doesNotMatch(`${manifest.name} ${manifest.description}`, /TextMuncher/i);
+  const en = JSON.parse(read('_locales/en/messages.json'));
+  assert.ok(en.extensionName.message.length <= 75, `name is ${en.extensionName.message.length} characters`);
+  assert.ok(en.extensionDescription.message.length <= 132, `description is ${en.extensionDescription.message.length} characters`);
+  assert.doesNotMatch(`${en.extensionName.message} ${en.extensionDescription.message}`, /TextMuncher/i);
 });
 
 test('public legal pages exist, are linked, and contain required disclosures', () => {

@@ -1,4 +1,4 @@
-// Chrome Web Store package: manifest.json and extension files at ZIP root.
+// Chrome Web Store and Microsoft Edge Add-ons package: manifest.json and extension files at ZIP root.
 import fs from 'node:fs';
 import path from 'node:path';
 import JSZip from 'jszip';
