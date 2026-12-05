@@ -179,7 +179,9 @@ async function createLocalWorker(langStr) {
     workerPath: assetUrl('vendor/tesseract/worker.min.js'),
     corePath: assetUrl('vendor/tesseract'),
     workerBlobURL: false,
-    gzip: false
+    // Bundled eng/rus models ship uncompressed (Edge rejects nested .gz);
+    // jsDelivr only hosts .traineddata.gz for on-demand languages.
+    gzip: !langPath
   };
   if (langPath) opts.langPath = langPath;
   return createWorker(langStr, OEM.LSTM_ONLY, opts);

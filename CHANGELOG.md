@@ -2,6 +2,14 @@
 
 All notable changes to PageMuncher are documented in this file.
 
+## [1.1.4] - 2026-12-05
+
+### Fixed
+- On-demand OCR languages (Latvian, German, French and others) failed with a 404 because v1.1.3 disabled gzip for every language. jsDelivr hosts only `.traineddata.gz`, so gzip is now enabled for downloaded languages and disabled only for the bundled uncompressed `eng` and `rus` models.
+
+### Added
+- Regression test that keeps gzip enabled for jsDelivr language models.
+
 ## [1.1.3] - 2026-12-05
 
 ### Fixed

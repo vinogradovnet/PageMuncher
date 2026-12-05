@@ -73,3 +73,10 @@ test('generated store ZIP is Edge-compatible when present', async (t) => {
     assert.ok(names.includes(required), required);
   }
 });
+
+test('on-demand CDN languages keep gzip while bundled models stay uncompressed', async () => {
+  const fs = await import('node:fs');
+  const src = fs.readFileSync(new URL('../src/studio/studio.js', import.meta.url), 'utf8');
+  assert.match(src, /gzip:\s*!langPath/, 'gzip must be enabled for jsDelivr languages (only .traineddata.gz is hosted there)');
+  assert.doesNotMatch(src, /gzip:\s*false/, 'gzip:false breaks on-demand languages (404 on .traineddata)');
+});
