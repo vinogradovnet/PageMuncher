@@ -146,7 +146,7 @@ export function htmlToText(html, mode = 'structured') {
 
   if (mode === 'structured') {
     stripped = stripped
-      .replace(/<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/gi, (_, lvl, inner) => `\n\n${'#'.repeat(Number(lvl))} ${inner.replace(/[<>]/g, '').trim()}\n\n`)
+      .replace(/<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/gi, (_, lvl, inner) => `\n\n${'#'.repeat(Number(lvl))} ${stripTagsFully(inner).replace(/\s+/g, ' ').trim()}\n\n`)
       .replace(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/gi, (_, inner) => `\n\n> ${stripTagsFully(inner).replace(/\s+/g, ' ').trim()}\n\n`)
       .replace(/<li[^>]*>([\s\S]*?)<\/li>/gi, (_, inner) => `\n- ${stripTagsFully(inner).replace(/\s+/g, ' ').trim()}`)
       .replace(/<br\s*\/?>/gi, '\n')
@@ -193,9 +193,9 @@ export async function extractEpub(input, mode = 'structured') {
   const authorMatch = opfXml.match(/<dc:creator[^>]*>([\s\S]*?)<\/dc:creator>/i);
   const langMatch = opfXml.match(/<dc:language[^>]*>([\s\S]*?)<\/dc:language>/i);
 
-  const title = titleMatch ? decodeXmlEntities(titleMatch[1].replace(/[<>]/g, '')).trim() : 'Untitled EPUB';
-  const author = authorMatch ? decodeXmlEntities(authorMatch[1].replace(/[<>]/g, '')).trim() : '';
-  const language = langMatch ? decodeXmlEntities(langMatch[1].replace(/[<>]/g, '')).trim() : '';
+  const title = titleMatch ? decodeXmlEntities(stripTagsFully(titleMatch[1])).trim() : 'Untitled EPUB';
+  const author = authorMatch ? decodeXmlEntities(stripTagsFully(authorMatch[1])).trim() : '';
+  const language = langMatch ? decodeXmlEntities(stripTagsFully(langMatch[1])).trim() : '';
 
   // 3. Parse manifest items
   const manifest = new Map();

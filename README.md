@@ -85,7 +85,7 @@ If the extension is published and available in your region, install it from its 
 
 ### Option 2: Prebuilt ZIP (Manual Installation)
 
-1. Download `pagemuncher-v1.1.5.zip` from [Releases](../../releases).
+1. Download `pagemuncher-v1.1.6.zip` from [Releases](../../releases).
 2. Extract it to a permanent folder (do not delete this folder — Chrome loads the extension from it).
 3. Open `chrome://extensions/`.
 4. Enable **Developer mode** (top right).
@@ -104,7 +104,7 @@ npm test
 npm run pack
 ```
 
-Load `dist/extension/` in `chrome://extensions/` via **Load unpacked**, or distribute `dist/pagemuncher-v1.1.5.zip`.
+Load `dist/extension/` in `chrome://extensions/` via **Load unpacked**, or distribute `dist/pagemuncher-v1.1.6.zip`.
 
 ## Quick Start
 

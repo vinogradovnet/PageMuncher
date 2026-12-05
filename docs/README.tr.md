@@ -81,7 +81,7 @@ PageMuncher bağımsız bir projedir. Amazon, Google, OverDrive veya diğer site
 
 ### Seçenek 1: Önceden Derlenmiş ZIP (Önerilen)
 
-1. [Releases](../../../releases) bölümünden `pagemuncher-v1.1.5.zip` dosyasını indirin.
+1. [Releases](../../../releases) bölümünden `pagemuncher-v1.1.6.zip` dosyasını indirin.
 2. Kalıcı bir klasöre çıkarın (bu klasörü silmeyin — Chrome uzantıyı buradan yükler).
 3. `chrome://extensions/` adresini açın.
 4. Sağ üstten **Geliştirici modu (Developer mode)** seçeneğini etkinleştirin.
@@ -100,7 +100,7 @@ npm test
 npm run pack
 ```
 
-`dist/extension/` klasörünü `chrome://extensions/` üzerinden **Load unpacked** ile yükleyin veya `dist/pagemuncher-v1.1.5.zip` dosyasını dağıtın.
+`dist/extension/` klasörünü `chrome://extensions/` üzerinden **Load unpacked** ile yükleyin veya `dist/pagemuncher-v1.1.6.zip` dosyasını dağıtın.
 
 ## Hızlı Başlangıç
 

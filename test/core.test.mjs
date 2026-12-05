@@ -121,6 +121,37 @@ test('extractEpub extracts metadata and chapters in structured and raw modes', a
   assert.ok(raw.chapters[0].text.includes('Chapter One'));
 });
 
+test('extractEpub strips nested tags from headings and OPF metadata', async () => {
+  const zip = new JSZip();
+  zip.file('META-INF/container.xml', `<?xml version="1.0"?>
+    <container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container">
+      <rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles>
+    </container>`);
+  zip.file('OEBPS/content.opf', `<?xml version="1.0"?>
+    <package xmlns="http://www.idpf.org/2007/opf" version="3.0">
+      <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+        <dc:title><span class="t">Nested <i>Title</i></span> &amp;amp; More</dc:title>
+        <dc:creator><b>Ada</b> Tester</dc:creator>
+        <dc:language><span>lv</span></dc:language>
+      </metadata>
+      <manifest><item id="ch1" href="ch1.xhtml" media-type="application/xhtml+xml"/></manifest>
+      <spine><itemref idref="ch1"/></spine>
+    </package>`);
+  zip.file('OEBPS/ch1.xhtml', '<html><body><h1><span class="c">Chapter <em>One</em></span></h1><p>Body &lt;b&gt; text.</p><h3><a href="#x">Sub</a>\n  section</h3></body></html>');
+
+  const epubBuf = await zip.generateAsync({ type: 'uint8array' });
+  const result = await extractEpub(epubBuf, 'structured');
+
+  assert.equal(result.title, 'Nested Title &amp; More');
+  assert.equal(result.author, 'Ada Tester');
+  assert.equal(result.language, 'lv');
+  const text = result.chapters[0].text;
+  assert.match(text, /^# Chapter One$/m);
+  assert.match(text, /^### Sub section$/m);
+  assert.ok(!/span|class=|<\/?em|href/.test(text), `tag remnants in: ${text}`);
+  assert.ok(text.includes('Body <b> text.'), 'escaped markup is decoded as text, not stripped');
+});
+
 test('buildSearchablePdf creates valid PDF with invisible Latin+Cyrillic+Latvian OCR layer', async () => {
   const iconPng = fs.readFileSync(path.join(process.cwd(), 'icons/icon128.png'));
   const fontBytes = fs.readFileSync(path.join(process.cwd(), 'assets/fonts/LiberationSans-Regular.ttf'));

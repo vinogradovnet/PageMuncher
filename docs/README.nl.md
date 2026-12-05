@@ -81,7 +81,7 @@ PageMuncher is onafhankelijk en is niet verbonden met, goedgekeurd door of geaut
 
 ### Optie 1: vooraf gebouwd ZIP-bestand (aanbevolen)
 
-1. Download `pagemuncher-v1.1.5.zip` vanuit [Releases](../../../releases).
+1. Download `pagemuncher-v1.1.6.zip` vanuit [Releases](../../../releases).
 2. Pak het uit in een permanente map (verwijder deze map niet — Chrome laadt de extensie vanaf daar).
 3. Open `chrome://extensions/`.
 4. Schakel de **Ontwikkelaarsmodus (Developer mode)** in rechtsboven in.
@@ -100,7 +100,7 @@ npm test
 npm run pack
 ```
 
-Laad `dist/extension/` in `chrome://extensions/` via **Uitgepakte extensie laden (Load unpacked)** of distribueer `dist/pagemuncher-v1.1.5.zip`.
+Laad `dist/extension/` in `chrome://extensions/` via **Uitgepakte extensie laden (Load unpacked)** of distribueer `dist/pagemuncher-v1.1.6.zip`.
 
 ## Snel starten
 

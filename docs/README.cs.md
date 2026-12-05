@@ -81,7 +81,7 @@ PageMuncher je nezávislý projekt. Není spojen se společnostmi Amazon, Google
 
 ### Možnost 1: Předpřipravený ZIP (doporučeno)
 
-1. Stáhněte `pagemuncher-v1.1.5.zip` z [Releases](../../../releases).
+1. Stáhněte `pagemuncher-v1.1.6.zip` z [Releases](../../../releases).
 2. Extrahujte jej do trvalé složky (tuto složku nemažte — Chrome načítá rozšíření z ní).
 3. Otevřete `chrome://extensions/`.
 4. Zapněte **Režim pro vývojáře (Developer mode)** vpravo nahoře.
@@ -100,7 +100,7 @@ npm test
 npm run pack
 ```
 
-Načtěte `dist/extension/` v `chrome://extensions/` přes **Load unpacked** nebo distribuujte `dist/pagemuncher-v1.1.5.zip`.
+Načtěte `dist/extension/` v `chrome://extensions/` přes **Load unpacked** nebo distribuujte `dist/pagemuncher-v1.1.6.zip`.
 
 ## Rychlý start
 

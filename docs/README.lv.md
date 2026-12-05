@@ -81,7 +81,7 @@ PageMuncher ir neatkarīgs projekts. Tam nav saiknes ar Amazon, Google, OverDriv
 
 ### 1. variants: gatavs ZIP (ieteicams)
 
-1. Lejupielādē `pagemuncher-v1.1.5.zip` no [Releases](../../../releases).
+1. Lejupielādē `pagemuncher-v1.1.6.zip` no [Releases](../../../releases).
 2. Izpako to pastāvīgā mapē (neizdzēs šo mapi — Chrome ielādē paplašinājumu no tās).
 3. Atver `chrome://extensions/`.
 4. Ieslēdz **Developer mode** (augšējā labajā stūrī).
@@ -100,7 +100,7 @@ npm test
 npm run pack
 ```
 
-Ielādē `dist/extension/` vietnē `chrome://extensions/` caur **Load unpacked** vai izpluto `dist/pagemuncher-v1.1.5.zip`.
+Ielādē `dist/extension/` vietnē `chrome://extensions/` caur **Load unpacked** vai izpluto `dist/pagemuncher-v1.1.6.zip`.
 
 ## Ātrais starts
 

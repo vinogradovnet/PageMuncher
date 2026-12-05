@@ -81,7 +81,7 @@ PageMuncher は独立したプロジェクトです。Amazon、Google、OverDriv
 
 ### オプション 1：ビルド済み ZIP（推奨）
 
-1. [Releases](../../../releases) から `pagemuncher-v1.1.5.zip` をダウンロード。
+1. [Releases](../../../releases) から `pagemuncher-v1.1.6.zip` をダウンロード。
 2. 永続的なフォルダーに展開（このフォルダーは削除しないでください。Chrome はここから拡張機能を読み込みます）。
 3. `chrome://extensions/` を開く。
 4. 右上の**デベロッパーモード（Developer mode）**を有効化。
@@ -100,7 +100,7 @@ npm test
 npm run pack
 ```
 
-`chrome://extensions/` で **Load unpacked** を使って `dist/extension/` を読み込むか、`dist/pagemuncher-v1.1.5.zip` を配布します。
+`chrome://extensions/` で **Load unpacked** を使って `dist/extension/` を読み込むか、`dist/pagemuncher-v1.1.6.zip` を配布します。
 
 ## クイックスタート
 

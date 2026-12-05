@@ -81,7 +81,7 @@ PageMuncher ist unabhängig und steht in keiner Verbindung zu Amazon, Google, Ov
 
 ### Option 1: Fertiges ZIP (empfohlen)
 
-1. Lade `pagemuncher-v1.1.5.zip` von [Releases](../../../releases) herunter.
+1. Lade `pagemuncher-v1.1.6.zip` von [Releases](../../../releases) herunter.
 2. Entpacke es in einen dauerhaften Ordner (lösche diesen Ordner nicht — Chrome lädt die Erweiterung von dort).
 3. Öffne `chrome://extensions/`.
 4. Aktiviere **Developer mode** (oben rechts).
@@ -100,7 +100,7 @@ npm test
 npm run pack
 ```
 
-Lade `dist/extension/` über **Load unpacked** in `chrome://extensions/` oder verteile `dist/pagemuncher-v1.1.5.zip`.
+Lade `dist/extension/` über **Load unpacked** in `chrome://extensions/` oder verteile `dist/pagemuncher-v1.1.6.zip`.
 
 ## Schnellstart
 

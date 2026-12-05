@@ -2,6 +2,18 @@
 
 All notable changes to PageMuncher are documented in this file.
 
+## [1.1.6] - 2026-12-05
+
+### Security
+- EPUB text extraction hardening from GitHub code scanning (CodeQL): HTML tags are stripped repeatedly until stable, `<script>`/`<style>`/`<head>` blocks with whitespace or attributes in the closing tag are removed, and `&amp;` is decoded last to avoid double unescaping.
+- CI workflow now runs with a read-only `GITHUB_TOKEN` (`permissions: contents: read`).
+
+### Fixed
+- Regression from the code scanning patch: nested tags inside EPUB headings (`<h1><span>…</span></h1>`) and OPF metadata (`dc:title`, `dc:creator`, `dc:language`) leaked into the output as `span class="…"` text. They are now fully stripped.
+
+### Added
+- Regression test for nested tags in EPUB headings and metadata.
+
 ## [1.1.5] - 2026-12-05
 
 ### Added
