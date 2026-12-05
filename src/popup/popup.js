@@ -1,6 +1,7 @@
 // Popup controller: inspects active tab, starts/stops automated capture, and opens OCR Studio.
 
 import { initI18n, setLocale, t, getLocale } from '../shared/i18n.js';
+import { getAppVersion } from '../shared/version.js';
 
 const els = {
   statusDot: document.getElementById('statusDot'),
@@ -225,6 +226,8 @@ els.btnClearAll.addEventListener('click', async () => {
 
 async function init() {
   await initI18n();
+  const versionEl = document.getElementById('appVersion');
+  if (versionEl) versionEl.textContent = `v${getAppVersion()}`;
   await loadPrefs();
   await refreshTabState();
   await refreshBooks();

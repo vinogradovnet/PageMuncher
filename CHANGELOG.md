@@ -2,6 +2,13 @@
 
 All notable changes to PageMuncher are documented in this file.
 
+## [1.1.5] - 2026-12-05
+
+### Added
+- Visible build version (`v1.1.5`) in the extension popup, extension OCR Studio, and public web Studio.
+- Build scripts inject `manifest.json` version into both bundles; website installation steps use a `{version}` placeholder in all 18 locales, so the release ZIP filename updates automatically.
+- Tests for version injection, runtime manifest fallback, locale placeholders and built outputs.
+
 ## [1.1.4] - 2026-12-05
 
 ### Fixed

@@ -38,7 +38,10 @@ fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(EXTRACT, { recursive: true });
 
 // Bundle Studio JS once under /extract/studio.js (shared across all /<lang>/extract/ pages).
+const appVersion = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.json'), 'utf8')).version;
+
 await build({
+  define: { '__PAGEMUNCHER_VERSION__': JSON.stringify(appVersion) },
   entryPoints: [path.join(ROOT, 'src/studio/studio.js')],
   bundle: true,
   format: 'esm',
@@ -86,7 +89,7 @@ for (const locale of SITE_LOCALES) {
   const strings = readJson(path.join(ROOT, 'site/i18n', `${locale.code}.json`));
   const uiMessages = readJson(path.join(ROOT, 'src/shared/locales', `${locale.localeFile}.json`));
 
-  writeHtml(localePath(locale, ''), renderHomePage({ locale, strings, homeCss }));
+  writeHtml(localePath(locale, ''), renderHomePage({ locale, strings, homeCss, appVersion }));
   writeHtml(localePath(locale, 'extract/'), renderExtractPage({ locale, strings, uiMessages }));
   writeHtml(localePath(locale, 'privacy/'), renderLegalPage({ pageId: 'privacy', locale, strings }));
   writeHtml(localePath(locale, 'terms/'), renderLegalPage({ pageId: 'terms', locale, strings }));

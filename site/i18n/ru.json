@@ -107,7 +107,7 @@
     "installTitle": "Три шага.<br><em>Без аккаунта.</em>",
     "installIntro": "Загрузи расширение в браузер на базе Chromium. Сохрани распакованную папку в постоянном месте.",
     "step1Title": "Скачай и распакуй",
-    "step1Body": "Загрузи <code>pagemuncher-v1.1.1.zip</code> из Releases и распакуй в папку, которую не удалишь.",
+    "step1Body": "Загрузи <code>pagemuncher-v{version}.zip</code> из Releases и распакуй в папку, которую не удалишь.",
     "step2Title": "Открой расширения",
     "step2Body": "Перейди на <code>chrome://extensions/</code> и включи <strong>Режим разработчика</strong>.",
     "step3Title": "Загрузи распакованное",

@@ -81,7 +81,7 @@ PageMuncher er et uafhængigt projekt. Det er ikke tilknyttet, godkendt eller au
 
 ### Mulighed 1: Færdig ZIP (anbefales)
 
-1. Download `pagemuncher-v1.1.1.zip` fra [Releases](../../../releases).
+1. Download `pagemuncher-v1.1.5.zip` fra [Releases](../../../releases).
 2. Udpak den til en permanent mappe (slet ikke mappen — Chrome indlæser udvidelsen fra den).
 3. Åbn `chrome://extensions/`.
 4. Aktivér **Udviklertilstand (Developer mode)** øverst til højre.
@@ -100,7 +100,7 @@ npm test
 npm run pack
 ```
 
-Indlæs `dist/extension/` i `chrome://extensions/` via **Load unpacked**, eller distribuer `dist/pagemuncher-v1.1.1.zip`.
+Indlæs `dist/extension/` i `chrome://extensions/` via **Load unpacked**, eller distribuer `dist/pagemuncher-v1.1.5.zip`.
 
 ## Hurtig start
 

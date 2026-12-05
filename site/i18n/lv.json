@@ -107,7 +107,7 @@
     "installTitle": "Trīs soļi.<br><em>Bez konta.</em>",
     "installIntro": "Ielādē paplašinājumu Chromium balstītā pārlūkā. Glabā izpakoto mapi pastāvīgā vietā.",
     "step1Title": "Lejupielādē un izpako",
-    "step1Body": "Lejupielādē <code>pagemuncher-v1.1.1.zip</code> no Releases un izpako to mapē, kuru saglabāsi.",
+    "step1Body": "Lejupielādē <code>pagemuncher-v{version}.zip</code> no Releases un izpako to mapē, kuru saglabāsi.",
     "step2Title": "Atver paplašinājumus",
     "step2Body": "Atver <code>chrome://extensions/</code> un ieslēdz <strong>Izstrādātāja režīmu</strong>.",
     "step3Title": "Ielādē izpakoto",

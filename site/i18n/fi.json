@@ -107,7 +107,7 @@
     "installTitle": "Kolme vaihetta.<br><em>Ei tiliä.</em>",
     "installIntro": "Lataa laajennus Chromium-pohjaiseen selaimeen. Säilytä purettu kansio pysyvässä paikassa.",
     "step1Title": "Lataa ja pura",
-    "step1Body": "Hae <code>pagemuncher-v1.1.1.zip</code> Releases-osiosta ja pura se kansioon, jota säilytät.",
+    "step1Body": "Hae <code>pagemuncher-v{version}.zip</code> Releases-osiosta ja pura se kansioon, jota säilytät.",
     "step2Title": "Avaa laajennukset",
     "step2Body": "Siirry osoitteeseen <code>chrome://extensions/</code> ja ota <strong>Kehittäjätila</strong> käyttöön.",
     "step3Title": "Lataa purettu laajennus",

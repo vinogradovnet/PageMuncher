@@ -107,7 +107,7 @@
     "installTitle": "Tre passaggi.<br><em>Nessun account.</em>",
     "installIntro": "Carica l'estensione in un browser basato su Chromium. Conserva la cartella estratta in una posizione permanente.",
     "step1Title": "Scarica ed estrai",
-    "step1Body": "Ottieni <code>pagemuncher-v1.1.1.zip</code> dalle Releases ed estrailo in una cartella che conserverai.",
+    "step1Body": "Ottieni <code>pagemuncher-v{version}.zip</code> dalle Releases ed estrailo in una cartella che conserverai.",
     "step2Title": "Apri le estensioni",
     "step2Body": "Visita <code>chrome://extensions/</code> e attiva la <strong>Modalità sviluppatore</strong>.",
     "step3Title": "Carica l'estensione non pacchettizzata",

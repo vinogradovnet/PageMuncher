@@ -20,6 +20,7 @@ import {
 } from '../shared/db.js';
 import { cleanOcrText, analyzePageDamage } from '../shared/text-clean.js';
 import { assetUrl } from '../shared/runtime.js';
+import { getAppVersion } from '../shared/version.js';
 import { extractEpub } from '../shared/epub.js';
 import { DEFAULT_VISION_CONFIG, VISION_PRESETS, visionReReadPage } from '../shared/vision-ocr.js';
 import {
@@ -833,6 +834,8 @@ els.btnModalVision.addEventListener('click', async () => {
 // Init
 async function init() {
   await initI18n();
+  const versionEl = document.getElementById('appVersion');
+  if (versionEl) versionEl.textContent = `v${getAppVersion()}`;
   const savedVision = await getSetting('visionConfig', DEFAULT_VISION_CONFIG);
   els.visionEndpoint.value = savedVision.endpoint || DEFAULT_VISION_CONFIG.endpoint;
   els.visionModel.value = savedVision.model || DEFAULT_VISION_CONFIG.model;

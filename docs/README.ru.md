@@ -85,7 +85,7 @@ PageMuncher — независимый проект. Он не связан с A
 
 ### Вариант 2: Готовая сборка ZIP (ручная установка)
 
-1. Скачай `pagemuncher-v1.1.1.zip` из раздела [Releases](../../../releases).
+1. Скачай `pagemuncher-v1.1.5.zip` из раздела [Releases](../../../releases).
 2. Распакуй архив в постоянную папку (не удаляй её — браузер читает расширение оттуда).
 3. Открой `chrome://extensions/`.
 4. Включи **Режим разработчика (Developer mode)** в правом верхнем углу.
@@ -104,7 +104,7 @@ npm test
 npm run pack
 ```
 
-Загрузи `dist/extension/` в `chrome://extensions/` через **Load unpacked** или используй `dist/pagemuncher-v1.1.1.zip`.
+Загрузи `dist/extension/` в `chrome://extensions/` через **Load unpacked** или используй `dist/pagemuncher-v1.1.5.zip`.
 
 ## Быстрый старт
 

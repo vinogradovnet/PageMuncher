@@ -107,7 +107,7 @@
     "installTitle": "Tre trinn.<br><em>Ingen konto.</em>",
     "installIntro": "Last utvidelsen inn i en Chromium-basert nettleser. Oppbevar den utpakkede mappen på et fast sted.",
     "step1Title": "Last ned og pakk ut",
-    "step1Body": "Hent <code>pagemuncher-v1.1.1.zip</code> fra Releases og pakk den ut til en mappe du vil beholde.",
+    "step1Body": "Hent <code>pagemuncher-v{version}.zip</code> fra Releases og pakk den ut til en mappe du vil beholde.",
     "step2Title": "Åpne utvidelser",
     "step2Body": "Gå til <code>chrome://extensions/</code> og aktiver <strong>Utviklermodus</strong>.",
     "step3Title": "Last inn utpakket",

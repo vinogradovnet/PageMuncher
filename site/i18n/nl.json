@@ -107,7 +107,7 @@
     "installTitle": "Drie stappen.<br><em>Geen account.</em>",
     "installIntro": "Laad de extensie in een browser op basis van Chromium. Bewaar de uitgepakte map op een vaste locatie.",
     "step1Title": "Downloaden en uitpakken",
-    "step1Body": "Haal <code>pagemuncher-v1.1.1.zip</code> op uit Releases en pak het uit in een map die je bewaart.",
+    "step1Body": "Haal <code>pagemuncher-v{version}.zip</code> op uit Releases en pak het uit in een map die je bewaart.",
     "step2Title": "Extensies openen",
     "step2Body": "Ga naar <code>chrome://extensions/</code> en schakel de <strong>Ontwikkelaarsmodus</strong> in.",
     "step3Title": "Uitgepakt laden",

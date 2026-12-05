@@ -123,8 +123,12 @@ async function run() {
   fs.rmSync(OUT, { recursive: true, force: true });
   ensureDir(OUT);
 
+  const appVersion = JSON.stringify(JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.json'), 'utf8')).version);
+  const versionDefine = { '__PAGEMUNCHER_VERSION__': appVersion };
+
   // 1. Bundle scripts
   await build({
+    define: versionDefine,
     entryPoints: [path.join(ROOT, 'src/content/index.js')],
     bundle: true,
     format: 'iife',
@@ -134,6 +138,7 @@ async function run() {
   });
 
   await build({
+    define: versionDefine,
     entryPoints: [
       path.join(ROOT, 'src/background/service-worker.js'),
       path.join(ROOT, 'src/popup/popup.js'),

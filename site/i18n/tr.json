@@ -107,7 +107,7 @@
     "installTitle": "Üç adım.<br><em>Hesap yok.</em>",
     "installIntro": "Uzantıyı Chromium tabanlı bir tarayıcıya yükleyin. Açılmış klasörü kalıcı bir yerde saklayın.",
     "step1Title": "İndirin ve açın",
-    "step1Body": "Releases bölümünden <code>pagemuncher-v1.1.1.zip</code> dosyasını alın ve saklayacağınız bir klasöre çıkarın.",
+    "step1Body": "Releases bölümünden <code>pagemuncher-v{version}.zip</code> dosyasını alın ve saklayacağınız bir klasöre çıkarın.",
     "step2Title": "Uzantıları açın",
     "step2Body": "<code>chrome://extensions/</code> adresine gidin ve <strong>Geliştirici modu</strong> seçeneğini etkinleştirin.",
     "step3Title": "Açılmış olarak yükle",

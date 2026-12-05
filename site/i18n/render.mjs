@@ -53,7 +53,7 @@ function renderLangSwitcher(currentLocale, pagePath, meta) {
       </details>`;
 }
 
-export function renderHomePage({ locale, strings, homeCss }) {
+export function renderHomePage({ locale, strings, homeCss, appVersion }) {
   const h = strings.home;
   const homeHref = localePath(locale, '');
   const extractHref = localePath(locale, 'extract/');
@@ -213,7 +213,7 @@ ${homeCss.trim()}
       <div><h2>${h.installTitle}</h2><p class="section-intro">${escapeHtml(h.installIntro)}</p></div>
     </div>
     <div class="steps">
-      <article class="step"><span class="step-number" aria-hidden="true"></span><h3>${escapeHtml(h.step1Title)}</h3><p>${h.step1Body}</p></article>
+      <article class="step"><span class="step-number" aria-hidden="true"></span><h3>${escapeHtml(h.step1Title)}</h3><p>${h.step1Body.replaceAll('{version}', escapeHtml(appVersion))}</p></article>
       <article class="step"><span class="step-number" aria-hidden="true"></span><h3>${escapeHtml(h.step2Title)}</h3><p>${h.step2Body}</p></article>
       <article class="step"><span class="step-number" aria-hidden="true"></span><h3>${escapeHtml(h.step3Title)}</h3><p>${h.step3Body}</p></article>
     </div>
@@ -358,7 +358,7 @@ ${renderHreflangTags('extract/', '  ')}
       <div class="brand">
         <img src="/extract/icons/icon48.png" alt="PageMuncher" class="logo">
         <div>
-          <h1>PageMuncher Studio</h1>
+          <h1>PageMuncher Studio <span id="appVersion" class="app-version"></span></h1>
           <span class="badge-local" data-i18n="studio.subtitle">${t('studio.subtitle')}</span>
         <a class="back-home" href="${homeHref}">← PageMuncher.org</a>
         <a class="back-home github-link" href="${GITHUB_URL}">${GITHUB_SVG_13}${escapeHtml(e.sourceCode)}</a>

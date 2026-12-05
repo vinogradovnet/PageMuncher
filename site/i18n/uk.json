@@ -107,7 +107,7 @@
     "installTitle": "Три кроки.<br><em>Без акаунта.</em>",
     "installIntro": "Завантажте розширення у браузер на базі Chromium. Зберігайте розпаковану теку в постійному місці.",
     "step1Title": "Завантажте й розпакуйте",
-    "step1Body": "Отримайте <code>pagemuncher-v1.1.1.zip</code> у розділі Releases і розпакуйте його в теку, яку збережете.",
+    "step1Body": "Отримайте <code>pagemuncher-v{version}.zip</code> у розділі Releases і розпакуйте його в теку, яку збережете.",
     "step2Title": "Відкрийте розширення",
     "step2Body": "Перейдіть на <code>chrome://extensions/</code> та увімкніть <strong>Режим розробника</strong>.",
     "step3Title": "Завантажте розпаковане",

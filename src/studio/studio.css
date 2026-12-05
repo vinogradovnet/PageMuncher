@@ -62,6 +62,16 @@ body {
   font-weight: 700;
 }
 
+.app-version {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 10px;
+  font-weight: 500;
+  color: inherit;
+  opacity: .55;
+  margin-left: .35em;
+  white-space: nowrap;
+}
+
 .badge-local {
   font-size: 11px;
   color: #86efac;

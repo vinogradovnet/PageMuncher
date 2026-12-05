@@ -107,7 +107,7 @@
     "installTitle": "Tři kroky.<br><em>Bez účtu.</em>",
     "installIntro": "Načtěte rozšíření do prohlížeče založeného na Chromiu. Rozbalenou složku si uložte na stálé místo.",
     "step1Title": "Stáhněte a rozbalte",
-    "step1Body": "Získat soubor <code>pagemuncher-v1.1.1.zip</code> můžete v sekci Releases. Rozbalte ho do složky, kterou si uchováte.",
+    "step1Body": "Získat soubor <code>pagemuncher-v{version}.zip</code> můžete v sekci Releases. Rozbalte ho do složky, kterou si uchováte.",
     "step2Title": "Otevřete rozšíření",
     "step2Body": "Navštivte <code>chrome://extensions/</code> a zapněte <strong>Režim pro vývojáře</strong>.",
     "step3Title": "Načtěte rozbalené rozšíření",

@@ -107,7 +107,7 @@
     "installTitle": "Tres pasos.<br><em>Sin cuenta.</em>",
     "installIntro": "Carga la extensión en un navegador basado en Chromium. Guarda la carpeta descomprimida en una ubicación permanente.",
     "step1Title": "Descargar y descomprimir",
-    "step1Body": "Descarga <code>pagemuncher-v1.1.1.zip</code> desde Releases y extráelo en una carpeta que vayas a conservar.",
+    "step1Body": "Descarga <code>pagemuncher-v{version}.zip</code> desde Releases y extráelo en una carpeta que vayas a conservar.",
     "step2Title": "Abrir las extensiones",
     "step2Body": "Abre <code>chrome://extensions/</code> y activa el <strong>modo de desarrollador</strong>.",
     "step3Title": "Cargar la carpeta descomprimida",

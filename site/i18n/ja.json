@@ -107,7 +107,7 @@
     "installTitle": "3 ステップ。<br><em>アカウント不要。</em>",
     "installIntro": "Chromium ベースのブラウザーに拡張機能を読み込んでください。展開したフォルダーは、恒久的な場所に置いておきます。",
     "step1Title": "ダウンロードして展開",
-    "step1Body": "Releases から <code>pagemuncher-v1.1.1.zip</code> を取得し、保管するフォルダーに展開してください。",
+    "step1Body": "Releases から <code>pagemuncher-v{version}.zip</code> を取得し、保管するフォルダーに展開してください。",
     "step2Title": "拡張機能を開く",
     "step2Body": "<code>chrome://extensions/</code> を開き、<strong>デベロッパーモード</strong>を有効にしてください。",
     "step3Title": "展開したフォルダーを読み込む",

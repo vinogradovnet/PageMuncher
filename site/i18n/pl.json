@@ -107,7 +107,7 @@
     "installTitle": "Trzy kroki.<br><em>Bez konta.</em>",
     "installIntro": "Załaduj rozszerzenie do przeglądarki opartej na Chromium. Przechowuj rozpakowany folder w stałym miejscu.",
     "step1Title": "Pobierz i rozpakuj",
-    "step1Body": "Pobierz <code>pagemuncher-v1.1.1.zip</code> z sekcji Releases i rozpakuj do folderu, który zachowasz.",
+    "step1Body": "Pobierz <code>pagemuncher-v{version}.zip</code> z sekcji Releases i rozpakuj do folderu, który zachowasz.",
     "step2Title": "Otwórz rozszerzenia",
     "step2Body": "Przejdź do <code>chrome://extensions/</code> i włącz <strong>Tryb dewelopera</strong>.",
     "step3Title": "Załaduj rozpakowane",

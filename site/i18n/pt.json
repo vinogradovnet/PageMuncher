@@ -107,7 +107,7 @@
     "installTitle": "Três passos.<br><em>Sem conta.</em>",
     "installIntro": "Carregue a extensão em um navegador baseado no Chromium. Mantenha a pasta extraída em um local permanente.",
     "step1Title": "Baixe e extraia",
-    "step1Body": "Obtenha <code>pagemuncher-v1.1.1.zip</code> em Releases e extraia para uma pasta que você manterá.",
+    "step1Body": "Obtenha <code>pagemuncher-v{version}.zip</code> em Releases e extraia para uma pasta que você manterá.",
     "step2Title": "Abra as extensões",
     "step2Body": "Acesse <code>chrome://extensions/</code> e ative o <strong>Modo de desenvolvedor</strong>.",
     "step3Title": "Carregar sem compactação",

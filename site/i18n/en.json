@@ -107,7 +107,7 @@
     "installTitle": "Three steps.<br><em>No account.</em>",
     "installIntro": "Load the extension into a Chromium-based browser. Keep the unpacked folder in a permanent location.",
     "step1Title": "Download and unpack",
-    "step1Body": "Get <code>pagemuncher-v1.1.1.zip</code> from Releases and extract it to a folder you will keep.",
+    "step1Body": "Get <code>pagemuncher-v{version}.zip</code> from Releases and extract it to a folder you will keep.",
     "step2Title": "Open extensions",
     "step2Body": "Visit <code>chrome://extensions/</code> and enable <strong>Developer mode</strong>.",
     "step3Title": "Load unpacked",

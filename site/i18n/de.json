@@ -107,7 +107,7 @@
     "installTitle": "Drei Schritte.<br><em>Kein Konto.</em>",
     "installIntro": "Lade die Erweiterung in einen Chromium-basierten Browser. Bewahre den entpackten Ordner an einem dauerhaften Ort auf.",
     "step1Title": "Herunterladen und entpacken",
-    "step1Body": "Lade <code>pagemuncher-v1.1.1.zip</code> aus den Releases herunter und entpacke es in einen Ordner, den du behalten wirst.",
+    "step1Body": "Lade <code>pagemuncher-v{version}.zip</code> aus den Releases herunter und entpacke es in einen Ordner, den du behalten wirst.",
     "step2Title": "Erweiterungen öffnen",
     "step2Body": "Öffne <code>chrome://extensions/</code> und aktiviere den <strong>Entwicklermodus</strong>.",
     "step3Title": "Entpackt laden",

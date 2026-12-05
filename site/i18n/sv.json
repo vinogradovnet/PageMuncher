@@ -107,7 +107,7 @@
     "installTitle": "Tre steg.<br><em>Inget konto.</em>",
     "installIntro": "Ladda in tillägget i en Chromium-baserad webbläsare. Förvara den uppackade mappen på en permanent plats.",
     "step1Title": "Hämta och packa upp",
-    "step1Body": "Hämta <code>pagemuncher-v1.1.1.zip</code> under Releases och packa upp den i en mapp du kommer att behålla.",
+    "step1Body": "Hämta <code>pagemuncher-v{version}.zip</code> under Releases och packa upp den i en mapp du kommer att behålla.",
     "step2Title": "Öppna tillägg",
     "step2Body": "Gå till <code>chrome://extensions/</code> och aktivera <strong>Utvecklarläge</strong>.",
     "step3Title": "Läs in uppackat tillägg",
