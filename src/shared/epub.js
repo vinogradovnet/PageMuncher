@@ -121,9 +121,9 @@ export function htmlToText(html, mode = 'structured') {
 
   // Fallback for non-DOM environments (Node.js unit tests)
   let stripped = html
-    .replace(/<script[\s\S]*?<\/script>/gi, '')
-    .replace(/<style[\s\S]*?<\/style>/gi, '')
-    .replace(/<head[\s\S]*?<\/head>/gi, '');
+    .replace(/<script\b[\s\S]*?<\/script(?:\s+[^>]*)?\s*>/gi, '')
+    .replace(/<style\b[\s\S]*?<\/style(?:\s+[^>]*)?\s*>/gi, '')
+    .replace(/<head\b[\s\S]*?<\/head(?:\s+[^>]*)?\s*>/gi, '');
 
   if (mode === 'structured') {
     stripped = stripped
