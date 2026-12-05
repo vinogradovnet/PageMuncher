@@ -193,9 +193,9 @@ export async function extractEpub(input, mode = 'structured') {
   const authorMatch = opfXml.match(/<dc:creator[^>]*>([\s\S]*?)<\/dc:creator>/i);
   const langMatch = opfXml.match(/<dc:language[^>]*>([\s\S]*?)<\/dc:language>/i);
 
-  const title = titleMatch ? decodeXmlEntities(titleMatch[1].replace(/<[^>]+>/g, '')).trim() : 'Untitled EPUB';
-  const author = authorMatch ? decodeXmlEntities(authorMatch[1].replace(/<[^>]+>/g, '')).trim() : '';
-  const language = langMatch ? decodeXmlEntities(langMatch[1].replace(/<[^>]+>/g, '')).trim() : '';
+  const title = titleMatch ? decodeXmlEntities(titleMatch[1].replace(/[<>]/g, '')).trim() : 'Untitled EPUB';
+  const author = authorMatch ? decodeXmlEntities(authorMatch[1].replace(/[<>]/g, '')).trim() : '';
+  const language = langMatch ? decodeXmlEntities(langMatch[1].replace(/[<>]/g, '')).trim() : '';
 
   // 3. Parse manifest items
   const manifest = new Map();
