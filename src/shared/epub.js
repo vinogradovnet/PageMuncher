@@ -38,6 +38,16 @@ function stripTagsFully(input) {
   return cur;
 }
 
+function replaceUntilStable(input, pattern, replacement = '') {
+  let prev;
+  let cur = input;
+  do {
+    prev = cur;
+    cur = cur.replace(pattern, replacement);
+  } while (cur !== prev);
+  return cur;
+}
+
 function parseAttributes(tagStr) {
   const attrs = {};
   const re = /([A-Za-z0-9_:-]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g;
@@ -130,10 +140,9 @@ export function htmlToText(html, mode = 'structured') {
   }
 
   // Fallback for non-DOM environments (Node.js unit tests)
-  let stripped = html
-    .replace(/<script\b[\s\S]*?<\/script(?:\s+[^>]*)?\s*>/gi, '')
-    .replace(/<style\b[\s\S]*?<\/style(?:\s+[^>]*)?\s*>/gi, '')
-    .replace(/<head\b[\s\S]*?<\/head(?:\s+[^>]*)?\s*>/gi, '');
+  let stripped = replaceUntilStable(html, /<script\b[\s\S]*?<\/script(?:\s+[^>]*)?\s*>/gi, '');
+  stripped = replaceUntilStable(stripped, /<style\b[\s\S]*?<\/style(?:\s+[^>]*)?\s*>/gi, '');
+  stripped = replaceUntilStable(stripped, /<head\b[\s\S]*?<\/head(?:\s+[^>]*)?\s*>/gi, '');
 
   if (mode === 'structured') {
     stripped = stripped
