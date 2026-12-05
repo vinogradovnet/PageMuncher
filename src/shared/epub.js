@@ -28,6 +28,16 @@ function decodeXmlEntities(str) {
     .replace(/&amp;/gi, '&');
 }
 
+function stripTagsFully(input) {
+  let prev;
+  let cur = input;
+  do {
+    prev = cur;
+    cur = cur.replace(/<[^>]+>/g, '');
+  } while (cur !== prev);
+  return cur;
+}
+
 function parseAttributes(tagStr) {
   const attrs = {};
   const re = /([A-Za-z0-9_:-]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g;
@@ -128,15 +138,15 @@ export function htmlToText(html, mode = 'structured') {
   if (mode === 'structured') {
     stripped = stripped
       .replace(/<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/gi, (_, lvl, inner) => `\n\n${'#'.repeat(Number(lvl))} ${inner.replace(/[<>]/g, '').trim()}\n\n`)
-      .replace(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/gi, (_, inner) => `\n\n> ${inner.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()}\n\n`)
-      .replace(/<li[^>]*>([\s\S]*?)<\/li>/gi, (_, inner) => `\n- ${inner.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()}`)
+      .replace(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/gi, (_, inner) => `\n\n> ${stripTagsFully(inner).replace(/\s+/g, ' ').trim()}\n\n`)
+      .replace(/<li[^>]*>([\s\S]*?)<\/li>/gi, (_, inner) => `\n- ${stripTagsFully(inner).replace(/\s+/g, ' ').trim()}`)
       .replace(/<br\s*\/?>/gi, '\n')
       .replace(/<\/(p|div|section|article|tr|ul|ol)>/gi, '\n\n');
   } else {
     stripped = stripped.replace(/<(?:br|\/p|\/div|\/h[1-6]|\/li|\/tr)[^>]*>/gi, '\n');
   }
 
-  return decodeXmlEntities(stripped.replace(/<[^>]+>/g, ''))
+  return decodeXmlEntities(stripTagsFully(stripped))
     .replace(/\r\n?/g, '\n')
     .replace(/[ \t]+\n/g, '\n')
     .replace(/\n[ \t]+/g, '\n')
