@@ -72,6 +72,26 @@ export function renderHomePage({ locale, strings, homeCss, appVersion }) {
     '{termsLink}',
     `<a href="${termsHref}">${escapeHtml(h.termsLink)}</a>`
   );
+  const structuredData = safeJson({
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'PageMuncher',
+    alternateName: 'PageMuncher — OCR & Text Extractor for Kindle & Web Readers',
+    applicationCategory: 'BrowserApplication',
+    applicationSubCategory: 'OCR',
+    operatingSystem: 'Microsoft Edge, Google Chrome, Brave, Arc, Vivaldi',
+    softwareVersion: appVersion,
+    inLanguage: locale.code,
+    url: canonical,
+    downloadUrl: EDGE_ADDONS_URL,
+    installUrl: EDGE_ADDONS_URL,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    license: `${GITHUB_URL}/blob/main/LICENSE`,
+    sameAs: [GITHUB_URL, EDGE_ADDONS_URL],
+    description: h.description,
+    featureList: [h.proofOffline, h.proofFormats, h.proofLicense]
+  });
+
   const demoConfig = safeJson({
     samples: h.bookSamples,
     sampleFull: [h.sampleTitle, h.sampleBody1, h.sampleBody2],
@@ -89,6 +109,8 @@ export function renderHomePage({ locale, strings, homeCss, appVersion }) {
 <meta name="theme-color" content="#f6f3ec">
 <meta name="description" content="${escapeHtml(h.description)}">
 <meta property="og:title" content="${escapeHtml(h.title)}">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">${structuredData}</script>
 <meta property="og:description" content="${escapeHtml(h.description)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${canonical}">
@@ -108,6 +130,7 @@ ${homeCss.trim()}
     <a class="brand" href="${homeHref}" aria-label="${escapeHtml(h.brandAria)}"><span class="brand-mark" aria-hidden="true"></span>PageMuncher</a>
     <nav class="nav-links" aria-label="${escapeHtml(h.mainNav)}">
       <a href="#how">${escapeHtml(h.navHow)}</a>
+      <a href="#install">${escapeHtml(h.install)}</a>
       <a href="#compare">${escapeHtml(h.navCompare)}</a>
       <a href="#privacy">${escapeHtml(h.navPrivacy)}</a>
       <a href="#faq">${escapeHtml(h.navFaq)}</a>
@@ -223,16 +246,17 @@ ${homeCss.trim()}
       <div class="section-label mono">${escapeHtml(h.installLabel)}</div>
       <div><h2>${h.installTitle}</h2><p class="section-intro">${escapeHtml(h.installIntro)}</p></div>
     </div>
+    <div class="store-install primary">
+      <div><h3>${escapeHtml(h.edgeInstallTitle)}</h3><p>${escapeHtml(h.edgeInstallCopy)}</p></div>
+      ${edgeBadge(locale, h.edgeBadgeAlt)}
+    </div>
+    <h3 class="install-sub">${escapeHtml(h.installManualTitle)}</h3>
     <div class="steps">
       <article class="step"><span class="step-number" aria-hidden="true"></span><h3>${escapeHtml(h.step1Title)}</h3><p>${h.step1Body.replaceAll('{version}', escapeHtml(appVersion))}</p></article>
       <article class="step"><span class="step-number" aria-hidden="true"></span><h3>${escapeHtml(h.step2Title)}</h3><p>${h.step2Body}</p></article>
       <article class="step"><span class="step-number" aria-hidden="true"></span><h3>${escapeHtml(h.step3Title)}</h3><p>${h.step3Body}</p></article>
     </div>
-    <div class="store-install">
-      <div><h3>${escapeHtml(h.edgeInstallTitle)}</h3><p>${escapeHtml(h.edgeInstallCopy)}</p></div>
-      ${edgeBadge(locale, h.edgeBadgeAlt)}
-    </div>
-    <div class="install-note"><p>${escapeHtml(h.buildNote)}</p><a class="text-link" href="#source">${escapeHtml(h.sourceLink)}</a></div>
+    <div class="install-note"><p>${escapeHtml(h.buildNote)}</p><a class="text-link" href="${GITHUB_URL}#option-3-build-from-source">${escapeHtml(h.sourceLink)} <span aria-hidden="true">↗</span></a></div>
   </div>
 </section>
 <section class="section privacy" id="privacy">
@@ -277,7 +301,7 @@ ${homeCss.trim()}
     <div class="footer-top">
       <div class="footer-brand"><a class="brand" href="${homeHref}"><span class="brand-mark" aria-hidden="true"></span>PageMuncher</a><p>${escapeHtml(h.footerTag)}</p></div>
       <nav class="footer-links" aria-label="${escapeHtml(h.footerNav)}">
-        <div><h2>${escapeHtml(h.footerProduct)}</h2><a href="${extractHref}">${escapeHtml(h.openStudio)}</a><a href="${GITHUB_URL}/releases">${escapeHtml(h.releases)}</a><a href="#install">${escapeHtml(h.install)}</a></div>
+        <div><h2>${escapeHtml(h.footerProduct)}</h2><a href="${extractHref}">${escapeHtml(h.openStudio)}</a><a href="${GITHUB_URL}/releases">${escapeHtml(h.releases)}</a><a href="#install">${escapeHtml(h.install)}</a><a href="${EDGE_ADDONS_URL}">${escapeHtml(h.edgeBadgeAlt)}</a></div>
         <div><h2>${escapeHtml(h.footerProject)}</h2><a href="${GITHUB_URL}">${escapeHtml(h.sourceCode)}</a><a href="${GITHUB_URL}/blob/main/LICENSE">${escapeHtml(h.license)}</a><a href="${GITHUB_URL}/blob/main/THIRD_PARTY_NOTICES.md">${escapeHtml(h.notices)}</a></div>
         <div><h2>${escapeHtml(h.footerLegal)}</h2><a href="${privacyHref}">${escapeHtml(h.footerPrivacyLink)}</a><a href="${termsHref}">${escapeHtml(h.termsLink)}</a><a href="#faq">${escapeHtml(h.fairUse)}</a></div>
       </nav>

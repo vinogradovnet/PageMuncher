@@ -7,6 +7,10 @@ All notable changes to PageMuncher are documented in this file.
 ### Added
 - Microsoft Edge Add-ons store link with the official badge and listing description on the website (all 18 locales, hero and installation sections) and in the README (18 languages).
 - Test that every built home page and README links the store page and ships the badge image.
+- Navigation link to the Installation section on all 18 home pages.
+- Installation section reworked: the Microsoft Edge Add-ons store is now the first option, the manual ZIP steps follow under their own heading, and the build-from-source link points to the matching README section on GitHub.
+- `llms.txt` for agents, `SoftwareApplication` JSON-LD and a Twitter card on every home page; meta descriptions now mention Microsoft Edge and Chromium and stay within 160 characters.
+- Tests for the navigation link, section order, GitHub build link, JSON-LD and `llms.txt`.
 
 ## [1.1.6] - 2026-12-05
 

@@ -5,7 +5,7 @@
   },
   "home": {
     "title": "PageMuncher — tes pages, ton texte",
-    "description": "PageMuncher est une extension Chrome gratuite, illimitée et locale. Capture des lecteurs web, reconnais des pages sur ton appareil et exporte du texte propre.",
+    "description": "Extension de navigateur gratuite, illimitée et locale pour Microsoft Edge et Chromium. OCR local des pages de lecteurs web, export en texte propre.",
     "brandAria": "Accueil de PageMuncher",
     "skip": "Aller au contenu",
     "mainNav": "Navigation principale",
@@ -106,8 +106,8 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher et PageMuncher automatisent tous deux la capture des pages et extraient les fichiers EPUB. La différence réside dans le lieu du traitement et dans l’inscription exigée.",
     "installLabel": "Installation",
-    "installTitle": "Trois étapes.<br><em>Sans compte.</em>",
-    "installIntro": "Charge l’extension dans un navigateur basé sur Chromium. Conserve le dossier décompressé à un emplacement permanent.",
+    "installTitle": "Installer.<br><em>Sans compte.</em>",
+    "installIntro": "Le plus rapide : un clic dans le magasin Microsoft Edge Add-ons. Pour tout autre navigateur Chromium, installe le ZIP décompressé ci-dessous.",
     "step1Title": "Télécharger et décompresser",
     "step1Body": "Télécharge <code>pagemuncher-v{version}.zip</code> depuis les Releases et extrais-le dans un dossier que tu conserveras.",
     "step2Title": "Ouvrir les extensions",
@@ -158,7 +158,8 @@
     "termsLink": "Conditions d’utilisation",
     "fairUse": "Usage équitable",
     "legalNote": "Utilise uniquement des contenus que tu as le droit de copier. PageMuncher ne contourne pas les DRM. Aucune affiliation avec Amazon, Google ou OverDrive. Le logiciel est fourni « en l’état » ; voir {termsLink}.",
-    "footerLocal": "Conçu pour ton navigateur. Conservé sur ton appareil."
+    "footerLocal": "Conçu pour ton navigateur. Conservé sur ton appareil.",
+    "installManualTitle": "Installation manuelle pour tout navigateur Chromium"
   },
   "extract": {
     "title": "PageMuncher Extract — OCR local gratuit, export EPUB et PDF",

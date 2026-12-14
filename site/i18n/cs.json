@@ -5,7 +5,7 @@
   },
   "home": {
     "title": "PageMuncher — vaše stránky, váš text",
-    "description": "PageMuncher je bezplatné, neomezené rozšíření pro Chrome, které pracuje především lokálně. Zachytávejte webové čtečky, rozpoznávejte stránky na svém zařízení a exportujte čistý text.",
+    "description": "Bezplatné, neomezené, lokální rozšíření prohlížeče pro Microsoft Edge a Chromium. Lokální OCR stránek webových čteček a export čistého textu.",
     "brandAria": "Domovská stránka PageMuncher",
     "skip": "Přejít k obsahu",
     "mainNav": "Hlavní navigace",
@@ -106,8 +106,8 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher i PageMuncher automatizují zachytávání stránek a extrahují soubory EPUB. Rozdíl je v tom, kde se práce provádí a co vše musíte zaregistrovat.",
     "installLabel": "Instalace",
-    "installTitle": "Tři kroky.<br><em>Bez účtu.</em>",
-    "installIntro": "Načtěte rozšíření do prohlížeče založeného na Chromiu. Rozbalenou složku si uložte na stálé místo.",
+    "installTitle": "Instalace.<br><em>Bez účtu.</em>",
+    "installIntro": "Nejrychlejší je jedno kliknutí v obchodě Microsoft Edge Add-ons. V jakémkoli jiném prohlížeči Chromium nainstaluj rozbalený ZIP níže.",
     "step1Title": "Stáhněte a rozbalte",
     "step1Body": "Získat soubor <code>pagemuncher-v{version}.zip</code> můžete v sekci Releases. Rozbalte ho do složky, kterou si uchováte.",
     "step2Title": "Otevřete rozšíření",
@@ -158,7 +158,8 @@
     "termsLink": "Podmínky použití",
     "fairUse": "Fair use",
     "legalNote": "Používejte pouze materiál, který máte právo kopírovat. PageMuncher neobchází DRM. Není spojen se společnostmi Amazon, Google ani OverDrive. Software je poskytován „tak, jak je“; viz {termsLink}.",
-    "footerLocal": "Vytvořeno pro váš prohlížeč. Uchováno na vašem zařízení."
+    "footerLocal": "Vytvořeno pro váš prohlížeč. Uchováno na vašem zařízení.",
+    "installManualTitle": "Ruční instalace pro jakýkoli prohlížeč Chromium"
   },
   "extract": {
     "title": "PageMuncher Extract — bezplatné lokální OCR a export EPUB a PDF",

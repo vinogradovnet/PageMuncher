@@ -5,7 +5,7 @@
   },
   "home": {
     "title": "PageMuncher — sidene dine, teksten din",
-    "description": "PageMuncher er en gratis, ubegrenset Chrome-utvidelse som er lokal først. Fang nettlesere, gjenkjenn sider på enheten din og eksporter ren tekst.",
+    "description": "Gratis, ubegrenset, lokal nettleserutvidelse for Microsoft Edge og Chromium. Ta opp sider fra nettleseere, gjenkjenn dem på enheten din og eksporter ren tekst.",
     "brandAria": "PageMuncher hjem",
     "skip": "Hopp til innhold",
     "mainNav": "Hovednavigasjon",
@@ -106,8 +106,8 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher og PageMuncher automatiserer begge sidefangst og trekker ut EPUB-filer. Forskjellen er hvor arbeidet gjøres og hva du må registrere deg for.",
     "installLabel": "Installasjon",
-    "installTitle": "Tre trinn.<br><em>Ingen konto.</em>",
-    "installIntro": "Last utvidelsen inn i en Chromium-basert nettleser. Oppbevar den utpakkede mappen på et fast sted.",
+    "installTitle": "Installer.<br><em>Ingen konto.</em>",
+    "installIntro": "Raskest er ett klikk i Microsoft Edge Add-ons-butikken. For alle andre Chromium-nettlesere installerer du den utpakkede ZIP-filen nedenfor.",
     "step1Title": "Last ned og pakk ut",
     "step1Body": "Hent <code>pagemuncher-v{version}.zip</code> fra Releases og pakk den ut til en mappe du vil beholde.",
     "step2Title": "Åpne utvidelser",
@@ -158,7 +158,8 @@
     "termsLink": "Bruksvilkår",
     "fairUse": "Rettferdig bruk",
     "legalNote": "Bruk bare materiale du har rett til å kopiere. PageMuncher omgår ikke DRM. Ikke tilknyttet Amazon, Google eller OverDrive. Programvaren leveres «som den er»; se {termsLink}.",
-    "footerLocal": "Bygget for nettleseren din. Oppbevart på enheten din."
+    "footerLocal": "Bygget for nettleseren din. Oppbevart på enheten din.",
+    "installManualTitle": "Manuell installasjon for alle Chromium-nettlesere"
   },
   "extract": {
     "title": "PageMuncher Extract — gratis lokal OCR og eksport av EPUB og PDF",

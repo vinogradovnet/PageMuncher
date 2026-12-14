@@ -5,7 +5,7 @@
   },
   "home": {
     "title": "PageMuncher — your pages, your text",
-    "description": "PageMuncher is a free, unlimited, local-first Chrome extension. Capture web readers, recognize pages on your device, and export clean text.",
+    "description": "Free, unlimited, local-first browser extension for Microsoft Edge and Chromium. Capture web readers, recognize pages on your device, export clean text.",
     "brandAria": "PageMuncher home",
     "skip": "Skip to content",
     "mainNav": "Main navigation",
@@ -106,8 +106,8 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher and PageMuncher both automate page capture and extract EPUB files. The difference is where the work happens and what you need to sign up for.",
     "installLabel": "Installation",
-    "installTitle": "Three steps.<br><em>No account.</em>",
-    "installIntro": "Load the extension into a Chromium-based browser. Keep the unpacked folder in a permanent location.",
+    "installTitle": "Install.<br><em>No account.</em>",
+    "installIntro": "The fastest way is one click in the Microsoft Edge Add-ons store. For any other Chromium browser, install the unpacked ZIP below.",
     "step1Title": "Download and unpack",
     "step1Body": "Get <code>pagemuncher-v{version}.zip</code> from Releases and extract it to a folder you will keep.",
     "step2Title": "Open extensions",
@@ -158,7 +158,8 @@
     "termsLink": "Terms of use",
     "fairUse": "Fair use",
     "legalNote": "Use only material you have the right to copy. PageMuncher does not bypass DRM. Not affiliated with Amazon, Google or OverDrive. Software is provided “as is”; see {termsLink}.",
-    "footerLocal": "Built for your browser. Kept on your device."
+    "footerLocal": "Built for your browser. Kept on your device.",
+    "installManualTitle": "Manual install for any Chromium browser"
   },
   "extract": {
     "title": "PageMuncher Extract — Free local OCR, EPUB and PDF export",

@@ -5,7 +5,7 @@
   },
   "home": {
     "title": "PageMuncher — tus páginas, tu texto",
-    "description": "PageMuncher es una extensión de Chrome gratuita, ilimitada y local. Captura lectores web, reconoce páginas en tu dispositivo y exporta texto limpio.",
+    "description": "Extensión de navegador gratuita, ilimitada y local para Microsoft Edge y Chromium. OCR local de páginas de lectores web y exportación de texto limpio.",
     "brandAria": "Inicio de PageMuncher",
     "skip": "Saltar al contenido",
     "mainNav": "Navegación principal",
@@ -106,8 +106,8 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher y PageMuncher automatizan la captura de páginas y extraen archivos EPUB. La diferencia está en dónde se realiza el trabajo y en qué tienes que registrarte.",
     "installLabel": "Instalación",
-    "installTitle": "Tres pasos.<br><em>Sin cuenta.</em>",
-    "installIntro": "Carga la extensión en un navegador basado en Chromium. Guarda la carpeta descomprimida en una ubicación permanente.",
+    "installTitle": "Instalar.<br><em>Sin cuenta.</em>",
+    "installIntro": "Lo más rápido es un clic en la tienda Microsoft Edge Add-ons. Para cualquier otro navegador Chromium, instala el ZIP descomprimido de abajo.",
     "step1Title": "Descargar y descomprimir",
     "step1Body": "Descarga <code>pagemuncher-v{version}.zip</code> desde Releases y extráelo en una carpeta que vayas a conservar.",
     "step2Title": "Abrir las extensiones",
@@ -158,7 +158,8 @@
     "termsLink": "Condiciones de uso",
     "fairUse": "Uso justo",
     "legalNote": "Usa solo material que tengas derecho a copiar. PageMuncher no elude DRM. Sin afiliación con Amazon, Google ni OverDrive. El software se proporciona «tal cual»; consulta {termsLink}.",
-    "footerLocal": "Creado para tu navegador. Guardado en tu dispositivo."
+    "footerLocal": "Creado para tu navegador. Guardado en tu dispositivo.",
+    "installManualTitle": "Instalación manual para cualquier navegador Chromium"
   },
   "extract": {
     "title": "PageMuncher Extract — OCR local gratuito, exportación EPUB y PDF",

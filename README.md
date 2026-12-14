@@ -100,7 +100,7 @@ If the extension is published and available in your region, install it from its 
 5. Click **Load unpacked** and select the extracted `pagemuncher/` folder (the one containing `manifest.json`).
 6. Pin **PageMuncher** to your toolbar.
 
-### Option 2: Build from Source
+### Option 3: Build from Source
 
 Requires **Node.js >= 20**.
 

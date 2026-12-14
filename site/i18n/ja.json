@@ -5,7 +5,7 @@
   },
   "home": {
     "title": "PageMuncher — あなたのページ、あなたのテキスト",
-    "description": "PageMuncher は、無料・無制限・ローカルファーストの Chrome 拡張機能です。Web リーダーをキャプチャし、デバイス上でページを認識して、きれいなテキストをエクスポートできます。",
+    "description": "Microsoft Edge と Chromium 向けの無料・無制限・ローカル動作のブラウザ拡張機能。ウェブリーダーのページを取得し、端末上で認識して、きれいなテキストとして書き出せます。",
     "brandAria": "PageMuncher ホーム",
     "skip": "コンテンツへ移動",
     "mainNav": "メインナビゲーション",
@@ -106,8 +106,8 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher と PageMuncher はどちらもページキャプチャを自動化し、EPUB ファイルを抽出します。違いは、処理がどこで行われるかと、何に登録する必要があるかです。",
     "installLabel": "インストール",
-    "installTitle": "3 ステップ。<br><em>アカウント不要。</em>",
-    "installIntro": "Chromium ベースのブラウザーに拡張機能を読み込んでください。展開したフォルダーは、恒久的な場所に置いておきます。",
+    "installTitle": "インストール.<br><em>アカウント不要。</em>",
+    "installIntro": "最も簡単なのは Microsoft Edge Add-ons ストアでのワンクリックです。それ以外の Chromium ブラウザでは、下の展開済み ZIP をインストールしてください。",
     "step1Title": "ダウンロードして展開",
     "step1Body": "Releases から <code>pagemuncher-v{version}.zip</code> を取得し、保管するフォルダーに展開してください。",
     "step2Title": "拡張機能を開く",
@@ -158,7 +158,8 @@
     "termsLink": "利用規約",
     "fairUse": "公正利用",
     "legalNote": "コピーする権利のある素材のみを使用してください。PageMuncher は DRM を回避しません。Amazon、Google、OverDrive とは提携していません。ソフトウェアは「現状のまま」提供されます。{termsLink}をご覧ください。",
-    "footerLocal": "ブラウザーのために構築。デバイス上に保管。"
+    "footerLocal": "ブラウザーのために構築。デバイス上に保管。",
+    "installManualTitle": "すべての Chromium ブラウザ向けの手動インストール"
   },
   "extract": {
     "title": "PageMuncher Extract — 無料のローカル OCR、EPUB・PDF エクスポート",

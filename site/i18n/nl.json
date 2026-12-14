@@ -5,7 +5,7 @@
   },
   "home": {
     "title": "PageMuncher — jouw pagina's, jouw tekst",
-    "description": "PageMuncher is een gratis, onbeperkte, lokale Chrome-extensie. Leg webreaders vast, herken pagina's op je apparaat en exporteer schone tekst.",
+    "description": "Gratis, onbeperkte, lokale browserextensie voor Microsoft Edge en Chromium. Leg weblezers vast, herken pagina's op je eigen apparaat en exporteer schone tekst.",
     "brandAria": "Startpagina van PageMuncher",
     "skip": "Naar de inhoud",
     "mainNav": "Hoofdnavigatie",
@@ -106,8 +106,8 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher en PageMuncher automatiseren beide het vastleggen van pagina's en pakken EPUB-bestanden uit. Het verschil is waar het werk gebeurt en waarvoor je je moet registreren.",
     "installLabel": "Installatie",
-    "installTitle": "Drie stappen.<br><em>Geen account.</em>",
-    "installIntro": "Laad de extensie in een browser op basis van Chromium. Bewaar de uitgepakte map op een vaste locatie.",
+    "installTitle": "Installeren.<br><em>Geen account.</em>",
+    "installIntro": "Het snelst is één klik in de Microsoft Edge Add-ons-winkel. Voor elke andere Chromium-browser installeer je de uitgepakte ZIP hieronder.",
     "step1Title": "Downloaden en uitpakken",
     "step1Body": "Haal <code>pagemuncher-v{version}.zip</code> op uit Releases en pak het uit in een map die je bewaart.",
     "step2Title": "Extensies openen",
@@ -158,7 +158,8 @@
     "termsLink": "Gebruiksvoorwaarden",
     "fairUse": "Fair use",
     "legalNote": "Gebruik alleen materiaal dat je mag kopiëren. PageMuncher omzeilt geen DRM. Geen banden met Amazon, Google of OverDrive. De software wordt “as is” geleverd; zie de {termsLink}.",
-    "footerLocal": "Gemaakt voor je browser. Bewaard op je apparaat."
+    "footerLocal": "Gemaakt voor je browser. Bewaard op je apparaat.",
+    "installManualTitle": "Handmatige installatie voor elke Chromium-browser"
   },
   "extract": {
     "title": "PageMuncher Extract — gratis lokale OCR, EPUB- en PDF-export",

@@ -5,7 +5,7 @@
   },
   "home": {
     "title": "PageMuncher — dina sidor, din text",
-    "description": "PageMuncher är ett gratis, obegränsat Chrome-tillägg som främst arbetar lokalt. Fånga webbaserade läsare, känn igen sidor på din enhet och exportera ren text.",
+    "description": "Gratis, obegränsat, lokalt webbläsartillägg för Microsoft Edge och Chromium. Fånga sidor i webbläsare, kän igen dem på din enhet och exportera ren text.",
     "brandAria": "PageMunchers startsida",
     "skip": "Hoppa till innehållet",
     "mainNav": "Huvudnavigation",
@@ -106,8 +106,8 @@
     "pmLicense": "MIT",
     "compareFoot": "Både TextMuncher och PageMuncher automatiserar sidfångst och extraherar EPUB-filer. Skillnaden är var arbetet utförs och vad du behöver registrera dig för.",
     "installLabel": "Installation",
-    "installTitle": "Tre steg.<br><em>Inget konto.</em>",
-    "installIntro": "Ladda in tillägget i en Chromium-baserad webbläsare. Förvara den uppackade mappen på en permanent plats.",
+    "installTitle": "Installera.<br><em>Inget konto.</em>",
+    "installIntro": "Snabbast är ett klick i Microsoft Edge Add-ons-butiken. För alla andra Chromium-baserade webbläsare installerar du den uppackade ZIP-filen nedan.",
     "step1Title": "Hämta och packa upp",
     "step1Body": "Hämta <code>pagemuncher-v{version}.zip</code> under Releases och packa upp den i en mapp du kommer att behålla.",
     "step2Title": "Öppna tillägg",
@@ -158,7 +158,8 @@
     "termsLink": "Användarvillkor",
     "fairUse": "Schyst användning",
     "legalNote": "Använd endast material du har rätt att kopiera. PageMuncher kringgår inte DRM. Inte knutet till Amazon, Google eller OverDrive. Programvaran tillhandahålls ”i befintligt skick”; se {termsLink}.",
-    "footerLocal": "Byggt för din webbläsare. Bevarat på din enhet."
+    "footerLocal": "Byggt för din webbläsare. Bevarat på din enhet.",
+    "installManualTitle": "Manuell installation för alla Chromium-baserade webbläsare"
   },
   "extract": {
     "title": "PageMuncher Extract — gratis lokal OCR samt export av EPUB och PDF",

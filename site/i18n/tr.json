@@ -5,7 +5,7 @@
   },
   "home": {
     "title": "PageMuncher — sayfalarınız, metniniz",
-    "description": "PageMuncher; ücretsiz, sınırsız ve yerel öncelikli bir Chrome uzantısıdır. Web okuyucuları yakalayın, sayfaları cihazınızda tanıyın ve temiz metni dışa aktarın.",
+    "description": "Microsoft Edge ve Chromium için ücretsiz, sınırsız, yerel tarayıcı eklentisi. Web okuyucu sayfalarında yerel OCR ve temiz metin dışa aktarma.",
     "brandAria": "PageMuncher ana sayfası",
     "skip": "İçeriğe geç",
     "mainNav": "Ana gezinme",
@@ -106,8 +106,8 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher ve PageMuncher'ın ikisi de sayfa yakalamayı otomatikleştirir ve EPUB dosyalarını çıkarır. Fark, işin nerede yapıldığı ve neye kayıt olmanız gerektiğidir.",
     "installLabel": "Kurulum",
-    "installTitle": "Üç adım.<br><em>Hesap yok.</em>",
-    "installIntro": "Uzantıyı Chromium tabanlı bir tarayıcıya yükleyin. Açılmış klasörü kalıcı bir yerde saklayın.",
+    "installTitle": "Kur.<br><em>Hesap yok.</em>",
+    "installIntro": "En hızlı yol, Microsoft Edge Add-ons mağazasında tek tık. Diğer Chromium tarayıcıları için aşağıdaki ayıklanmış ZIP'i kur.",
     "step1Title": "İndirin ve açın",
     "step1Body": "Releases bölümünden <code>pagemuncher-v{version}.zip</code> dosyasını alın ve saklayacağınız bir klasöre çıkarın.",
     "step2Title": "Uzantıları açın",
@@ -158,7 +158,8 @@
     "termsLink": "Kullanım koşulları",
     "fairUse": "Adil kullanım",
     "legalNote": "Yalnızca kopyalama hakkına sahip olduğunuz materyalleri kullanın. PageMuncher DRM'yi atlamaz. Amazon, Google veya OverDrive ile bağlantılı değildir. Yazılım ”olduğu gibi” sağlanır; {termsLink} bölümüne bakın.",
-    "footerLocal": "Tarayıcınız için geliştirildi. Cihazınızda saklandı."
+    "footerLocal": "Tarayıcınız için geliştirildi. Cihazınızda saklandı.",
+    "installManualTitle": "Her Chromium tarayıcısı için manuel kurulum"
   },
   "extract": {
     "title": "PageMuncher Extract — ücretsiz yerel OCR, EPUB ve PDF dışa aktarma",

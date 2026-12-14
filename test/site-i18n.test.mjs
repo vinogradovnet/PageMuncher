@@ -114,6 +114,45 @@ test('Microsoft Edge Add-ons badge is linked from every rendered home page and e
   assert.match(buildScript, /site\/assets'\), path\.join\(OUT, 'assets'\)/, 'build-site.mjs must copy badge assets');
 });
 
+test('home pages link Install, put the store first, and carry machine-readable metadata', () => {
+  const homeCss = fs.readFileSync(path.join(ROOT, 'site', 'home.css'), 'utf8');
+  const appVersion = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.json'), 'utf8')).version;
+  const llms = fs.readFileSync(path.join(ROOT, 'site', 'llms.txt'), 'utf8');
+  assert.ok(llms.includes(EDGE_ADDONS_URL), 'llms.txt must link the store page');
+  assert.ok(llms.includes('{version}'), 'llms.txt must keep the version placeholder for the build');
+  assert.match(
+    fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8'),
+    /### Option 3: Build from Source/,
+    'README build section must be reachable by the site link'
+  );
+
+  for (const loc of SITE_LOCALES) {
+    const strings = JSON.parse(fs.readFileSync(path.join(I18N_DIR, `${loc.code}.json`), 'utf8'));
+    const home = renderHomePage({ locale: loc, strings, homeCss, appVersion });
+
+    assert.ok(home.includes(`<a href="#install">${escapeHtml(strings.home.install)}</a>`), `Missing nav Install link for ${loc.code}`);
+    const storeAt = home.indexOf('class="store-install primary"');
+    const stepsAt = home.indexOf('class="steps"');
+    assert.ok(storeAt > 0 && stepsAt > storeAt, `Store install must come before manual steps for ${loc.code}`);
+    assert.ok(home.includes(strings.home.installManualTitle), `Missing manual install heading for ${loc.code}`);
+    assert.ok(
+      home.includes('href="https://github.com/vinogradovnet/PageMuncher#option-3-build-from-source"'),
+      `Build instructions link must point to GitHub for ${loc.code}`
+    );
+    assert.ok(!home.includes('href="#source"'), `Dead #source link must be gone for ${loc.code}`);
+
+    const ld = home.match(/<script type="application\/ld\+json">([^<]+)<\/script>/);
+    assert.ok(ld, `Missing JSON-LD for ${loc.code}`);
+    const data = JSON.parse(ld[1]);
+    assert.equal(data['@type'], 'SoftwareApplication');
+    assert.equal(data.installUrl, EDGE_ADDONS_URL);
+    assert.equal(data.softwareVersion, appVersion);
+    assert.equal(data.inLanguage, loc.code);
+    assert.equal(data.offers.price, '0');
+    assert.ok(home.includes('<meta name="twitter:card" content="summary">'));
+  }
+});
+
 test('all 18 site translation files match en.json schema, placeholders, and non-empty strings', () => {
   const en = JSON.parse(fs.readFileSync(path.join(I18N_DIR, 'en.json'), 'utf8'));
   const expectedShape = JSON.stringify(schemaShape(en));

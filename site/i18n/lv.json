@@ -5,7 +5,7 @@
   },
   "home": {
     "title": "PageMuncher — tavas lapas, tavs teksts",
-    "description": "PageMuncher ir bezmaksas, neierobežots un lokāli darbojošs Chrome paplašinājums. Uztver tīmekļa lasītājus, atpazīsti lapas savā ierīcē un eksportē tīru tekstu.",
+    "description": "Bezmaksas, neierobežots, lokāls pārlūkprogrammas paplašinājums Microsoft Edge un Chromium. Lokāls tīmekļa lasītāju lapu OCR un tīra teksta eksports.",
     "brandAria": "PageMuncher sākumlapa",
     "skip": "Pāriet uz saturu",
     "mainNav": "Galvenā navigācija",
@@ -106,8 +106,8 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher un PageMuncher abi automatizē lapu uztveri un izvelk EPUB failus. Atšķirība ir tajā, kur notiek darbs un kam jāreģistrējas.",
     "installLabel": "Instalācija",
-    "installTitle": "Trīs soļi.<br><em>Bez konta.</em>",
-    "installIntro": "Ielādē paplašinājumu Chromium balstītā pārlūkā. Glabā izpakoto mapi pastāvīgā vietā.",
+    "installTitle": "Instalēt.<br><em>Bez konta.</em>",
+    "installIntro": "Ātrākais veids ir viens klikšķis Microsoft Edge Add-ons veikalā. Jebkurā citā Chromium pārlūkprogrammā instalē zemāk minēto izpakoto ZIP.",
     "step1Title": "Lejupielādē un izpako",
     "step1Body": "Lejupielādē <code>pagemuncher-v{version}.zip</code> no Releases un izpako to mapē, kuru saglabāsi.",
     "step2Title": "Atver paplašinājumus",
@@ -158,7 +158,8 @@
     "termsLink": "Lietošanas noteikumi",
     "fairUse": "Godīga lietošana",
     "legalNote": "Izmanto tikai materiālus, kuru kopēšanai tev ir tiesības. PageMuncher neapļauj DRM. Nav saistība ar Amazon, Google vai OverDrive. Programmatūra tiek sniegta „tāda, kāda ir”; skati {termsLink}.",
-    "footerLocal": "Radīts tavam pārlūkam. Glabāts tavā ierīcē."
+    "footerLocal": "Radīts tavam pārlūkam. Glabāts tavā ierīcē.",
+    "installManualTitle": "Manuālā instalācija jebkurā Chromium pārlūkprogrammā"
   },
   "extract": {
     "title": "PageMuncher Extract — bezmaksas lokāls OCR, EPUB un PDF eksports",

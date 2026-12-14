@@ -5,7 +5,7 @@
   },
   "home": {
     "title": "PageMuncher — twoje strony, twój tekst",
-    "description": "PageMuncher to darmowe, nielimitowane i lokalne rozszerzenie do Chrome. Przechwytuj czytniki internetowe, rozpoznawaj strony na swoim urządzeniu i eksportuj czysty tekst.",
+    "description": "Bezpłatne, nielimitowane, lokalne rozszerzenie przeglądarki dla Microsoft Edge i Chromium. Lokalny OCR stron czytników webowych i eksport do TXT, PDF i ZIP.",
     "brandAria": "Strona główna PageMuncher",
     "skip": "Przejdź do treści",
     "mainNav": "Nawigacja główna",
@@ -106,8 +106,8 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher i PageMuncher automatyzują przechwytywanie stron i wyodrębnianie plików EPUB. Różnica polega na tym, gdzie odbywa się praca i czego wymaga rejestracja.",
     "installLabel": "Instalacja",
-    "installTitle": "Trzy kroki.<br><em>Bez konta.</em>",
-    "installIntro": "Załaduj rozszerzenie do przeglądarki opartej na Chromium. Przechowuj rozpakowany folder w stałym miejscu.",
+    "installTitle": "Instalacja.<br><em>Bez konta.</em>",
+    "installIntro": "Najszybszy sposób to jedno kliknięcie w sklepie Microsoft Edge Add-ons. W każdej innej przeglądarce Chromium zainstaluj rozpakowany ZIP poniżej.",
     "step1Title": "Pobierz i rozpakuj",
     "step1Body": "Pobierz <code>pagemuncher-v{version}.zip</code> z sekcji Releases i rozpakuj do folderu, który zachowasz.",
     "step2Title": "Otwórz rozszerzenia",
@@ -158,7 +158,8 @@
     "termsLink": "Warunki korzystania",
     "fairUse": "Dozwolony użytek",
     "legalNote": "Używaj tylko materiałów, które masz prawo kopiować. PageMuncher nie obchodzi DRM. Nie jest powiązany z Amazon, Google ani OverDrive. Oprogramowanie jest dostarczane „tak, jak jest”; patrz {termsLink}.",
-    "footerLocal": "Stworzone dla przeglądarki. Przechowywane na Twoim urządzeniu."
+    "footerLocal": "Stworzone dla przeglądarki. Przechowywane na Twoim urządzeniu.",
+    "installManualTitle": "Ręczna instalacja w każdej przeglądarce Chromium"
   },
   "extract": {
     "title": "PageMuncher Extract — bezpłatne lokalne OCR, eksport EPUB i PDF",

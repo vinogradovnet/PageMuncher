@@ -5,7 +5,7 @@
   },
   "home": {
     "title": "PageMuncher — sinun sivusi, sinun tekstisi",
-    "description": "PageMuncher on ilmainen, rajaton ja paikallisesti toimiva Chrome-laajennus. Kaappaa verkkolukijoita, tunnista sivut laitteellasi ja vie siisti teksti.",
+    "description": "Ilmainen, rajoittamaton, paikallisesti toimiva selainlaajennus Microsoft Edgelle ja Chromiumille. Verkkolukijoiden sivujen paikallinen OCR ja tekstin vienti.",
     "brandAria": "PageMuncherin etusivu",
     "skip": "Siirry sisältöön",
     "mainNav": "Päänavigaatio",
@@ -106,8 +106,8 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher ja PageMuncher automatisoivat sivujen kaappauksen ja purkavat EPUB-tiedostoja. Ero on siinä, missä työ tehdään ja mihin rekisteröityminen vaaditaan.",
     "installLabel": "Asennus",
-    "installTitle": "Kolme vaihetta.<br><em>Ei tiliä.</em>",
-    "installIntro": "Lataa laajennus Chromium-pohjaiseen selaimeen. Säilytä purettu kansio pysyvässä paikassa.",
+    "installTitle": "Asenna.<br><em>Ei tiliä.</em>",
+    "installIntro": "Nopein tapa on yksi napsautus Microsoft Edge Add-ons -kaupassa. Muissa Chromium-selaimissa asenna alla oleva purettu ZIP.",
     "step1Title": "Lataa ja pura",
     "step1Body": "Hae <code>pagemuncher-v{version}.zip</code> Releases-osiosta ja pura se kansioon, jota säilytät.",
     "step2Title": "Avaa laajennukset",
@@ -158,7 +158,8 @@
     "termsLink": "Käyttöehdot",
     "fairUse": "Kohtuullinen käyttö",
     "legalNote": "Käytä vain materiaalia, johon sinulla on kopiointioikeus. PageMuncher ei ohita DRM:ää. Ei yhteyttä Amazoniin, Googleen tai OverDriveen. Ohjelma toimitetaan ”sellaisenaan”; katso {termsLink}.",
-    "footerLocal": "Rakennettu selaimesi varten. Säilytetty laitteellasi."
+    "footerLocal": "Rakennettu selaimesi varten. Säilytetty laitteellasi.",
+    "installManualTitle": "Manuaalinen asennus kaikille Chromium-selaimille"
   },
   "extract": {
     "title": "PageMuncher Extract — ilmainen paikallinen OCR sekä EPUB- ja PDF-vienti",
