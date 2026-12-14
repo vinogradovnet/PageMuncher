@@ -54,6 +54,7 @@ await build({
 // Copy public static assets (excluding build-time site/i18n/ and site/home.css).
 copy(path.join(ROOT, 'site/site.css'), path.join(OUT, 'site.css'));
 copy(path.join(ROOT, 'site/icon.svg'), path.join(OUT, 'icon.svg'));
+copy(path.join(ROOT, 'site/assets'), path.join(OUT, 'assets'));
 copy(path.join(ROOT, 'site/robots.txt'), path.join(OUT, 'robots.txt'));
 copy(path.join(ROOT, 'site/_headers'), path.join(OUT, '_headers'));
 copy(path.join(ROOT, 'site/_redirects'), path.join(OUT, '_redirects'));

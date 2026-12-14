@@ -4,6 +4,8 @@
 
 **Jazyky:** [English](../README.md) · [Русский](README.ru.md) · [Latviešu](README.lv.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · **Čeština** · [Українська](README.uk.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.no.md) · [Suomi](README.fi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md)
 
+[![Získat z Microsoft Edge](../site/assets/edge-badge/cs.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+
 [Historie změn](../CHANGELOG.md) · [Příspěvek k vývoji](../CONTRIBUTING.md) · [Licence třetích stran](../THIRD_PARTY_NOTICES.md) · [Licence (MIT)](../LICENSE)
 
 PageMuncher automatizuje zachytávání stránek v Kindle Cloud Reader a dalších webových čtečkách, provádí paralelní OCR v prohlížeči pomocí Tesseract.js v6 (WASM), přímo extrahuje soubory EPUB a exportuje čisté **TXT**, **Markdown**, **Searchable PDF** nebo archivy **ZIP** — **bez limitu stránek, bez předplatného, bez účtů a bez telemetrie**.
@@ -78,6 +80,12 @@ PageMuncher je nezávislý projekt. Není spojen se společnostmi Amazon, Google
 - `optional_host_permissions` (`https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`) se vyžadují pouze při použití Univerzálního režimu webových čteček nebo vlastního endpointu Vision API.
 
 ## Instalace (Chrome / Edge / Brave / Arc)
+
+### Instalace z Microsoft Edge Add-ons
+
+[![Získat z Microsoft Edge](../site/assets/edge-badge/cs.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+
+PageMuncher — OCR & Text Extractor for Kindle & Web Readers. Zdarma, OCR v zařízení, 18 jazyků, bez účtu.
 
 ### Možnost 1: Předpřipravený ZIP (doporučeno)
 

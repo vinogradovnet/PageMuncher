@@ -4,6 +4,8 @@
 
 **Språk:** [English](../README.md) · [Русский](README.ru.md) · [Latviešu](README.lv.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Українська](README.uk.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · **Norsk** · [Suomi](README.fi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md)
 
+[![Hent fra Microsoft Edge](../site/assets/edge-badge/no.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+
 [Endringslogg](../CHANGELOG.md) · [Bidra](../CONTRIBUTING.md) · [Tredjepartsmerknader](../THIRD_PARTY_NOTICES.md) · [Lisens (MIT)](../LICENSE)
 
 PageMuncher automatiserer sidefangst i Kindle Cloud Reader og andre nettlesere, kjører parallell OCR i nettleseren med Tesseract.js v6 (WASM), trekker ut EPUB-filer direkte og eksporterer ren **TXT**, **Markdown**, **Searchable PDF** eller **ZIP**-arkiver — med **ingen sidegrenser, ingen abonnementer, ingen kontoer og ingen telemetri**.
@@ -78,6 +80,12 @@ PageMuncher er et uavhengig prosjekt. Det er ikke tilknyttet, godkjent eller aut
 - `optional_host_permissions` (`https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`) forespørres bare hvis du bruker universell modus for nettlesere eller et egendefinert Vision API-endpoint.
 
 ## Installasjon (Chrome / Edge / Brave / Arc)
+
+### Installasjon fra Microsoft Edge Add-ons
+
+[![Hent fra Microsoft Edge](../site/assets/edge-badge/no.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+
+PageMuncher — OCR & Text Extractor for Kindle & Web Readers. Gratis, OCR på enheten, 18 språk, ingen konto.
 
 ### Alternativ 1: Ferdigbygd ZIP (anbefalt)
 

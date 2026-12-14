@@ -4,6 +4,8 @@
 
 **Diller:** [English](../README.md) · [Русский](README.ru.md) · [Latviešu](README.lv.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Українська](README.uk.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.no.md) · [Suomi](README.fi.md) · **Türkçe** · [日本語](README.ja.md)
 
+[![Microsoft Edge'den edinin](../site/assets/edge-badge/tr.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+
 [Değişiklik Günlüğü](../CHANGELOG.md) · [Katkıda Bulunma](../CONTRIBUTING.md) · [Üçüncü Taraf Bildirimleri](../THIRD_PARTY_NOTICES.md) · [Lisans (MIT)](../LICENSE)
 
 PageMuncher, Kindle Cloud Reader ve diğer web okuyucularında sayfa yakalamayı otomatikleştirir; tarayıcıda Tesseract.js v6 (WASM) ile paralel OCR çalıştırır, EPUB dosyalarını doğrudan çıkarır ve temiz **TXT**, **Markdown**, **Searchable PDF** veya **ZIP** arşivleri dışa aktarır — **sayfa sınırı, abonelik, hesap veya telemetri olmadan**.
@@ -78,6 +80,12 @@ PageMuncher bağımsız bir projedir. Amazon, Google, OverDrive veya diğer site
 - `optional_host_permissions` (`https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`) yalnızca Evrensel Web Okuyucu modunu veya özel bir Vision API endpoint'i kullandığınızda istenir.
 
 ## Kurulum (Chrome / Edge / Brave / Arc)
+
+### Microsoft Edge Add-ons üzerinden kurulum
+
+[![Microsoft Edge'den edinin](../site/assets/edge-badge/tr.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+
+PageMuncher — OCR & Text Extractor for Kindle & Web Readers. Ücretsiz, cihazda OCR, 18 dil, hesap gerekmez.
 
 ### Seçenek 1: Önceden Derlenmiş ZIP (Önerilen)
 

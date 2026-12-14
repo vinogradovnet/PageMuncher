@@ -4,6 +4,8 @@
 
 **言語:** [English](../README.md) · [Русский](README.ru.md) · [Latviešu](README.lv.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Українська](README.uk.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.no.md) · [Suomi](README.fi.md) · [Türkçe](README.tr.md) · **日本語**
 
+[![Microsoft Edge で入手](../site/assets/edge-badge/ja.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+
 [変更履歴](../CHANGELOG.md) · [コントリビューション](../CONTRIBUTING.md) · [サードパーティに関する通知](../THIRD_PARTY_NOTICES.md) · [ライセンス（MIT）](../LICENSE)
 
 PageMuncher は Kindle Cloud Reader やその他の Web リーダーでのページ取得を自動化し、Tesseract.js v6（WASM）によるブラウザー内の並列 OCR を実行し、EPUB ファイルを直接抽出して、クリーンな **TXT**、**Markdown**、**Searchable PDF**、または **ZIP** アーカイブをエクスポートします。**ページ数の制限、サブスクリプション、アカウント、テレメトリは一切ありません**。
@@ -78,6 +80,12 @@ PageMuncher は独立したプロジェクトです。Amazon、Google、OverDriv
 - `optional_host_permissions`（`https://*/*`、`http://localhost/*`、`http://127.0.0.1/*`）は、ユニバーサル Web リーダーモードまたはカスタム Vision API エンドポイントを使用する場合にのみ要求されます。
 
 ## インストール（Chrome / Edge / Brave / Arc）
+
+### Microsoft Edge Add-ons からインストール
+
+[![Microsoft Edge で入手](../site/assets/edge-badge/ja.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+
+PageMuncher — OCR & Text Extractor for Kindle & Web Readers。無料、端末内 OCR、18 言語、アカウント不要。
 
 ### オプション 1：ビルド済み ZIP（推奨）
 

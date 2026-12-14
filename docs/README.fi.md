@@ -4,6 +4,8 @@
 
 **Kielet:** [English](../README.md) · [Русский](README.ru.md) · [Latviešu](README.lv.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Українська](README.uk.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.no.md) · **Suomi** · [Türkçe](README.tr.md) · [日本語](README.ja.md)
 
+[![Hanki Microsoft Edgestä](../site/assets/edge-badge/fi.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+
 [Muutosloki](../CHANGELOG.md) · [Osallistuminen](../CONTRIBUTING.md) · [Kolmannen osapuolen ilmoitukset](../THIRD_PARTY_NOTICES.md) · [Lisenssi (MIT)](../LICENSE)
 
 PageMuncher automatisoi sivujen kaappaamisen Kindle Cloud Readerissa ja muissa verkkolukijoissa, suorittaa rinnakkaista OCR:ää selaimessa Tesseract.js v6:lla (WASM), poimii EPUB-tiedostot suoraan ja vie siistittyä **TXT**-, **Markdown**-, **Searchable PDF**- tai **ZIP**-muotoa — **ilman sivurajoja, tilauksia, tilejä ja telemetriaa**.
@@ -78,6 +80,12 @@ PageMuncher on riippumaton projekti. Sillä ei ole yhteyttä Amazoniin, Googleen
 - `optional_host_permissions` (`https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`) pyydetään vain, jos käytät yleistä verkkolukijatilaa tai mukautettua Vision API -endpointia.
 
 ## Asennus (Chrome / Edge / Brave / Arc)
+
+### Asennus Microsoft Edge Add-onsista
+
+[![Hanki Microsoft Edgestä](../site/assets/edge-badge/fi.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+
+PageMuncher — OCR & Text Extractor for Kindle & Web Readers. Ilmainen, OCR laitteella, 18 kieltä, ei tiliä.
 
 ### Vaihtoehto 1: Valmis ZIP (suositeltu)
 

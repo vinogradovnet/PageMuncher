@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { SITE_LOCALES, SITE_PAGES, localePath, localeUrl } from '../site/i18n/config.mjs';
+import { SITE_LOCALES, SITE_PAGES, localePath, localeUrl, EDGE_ADDONS_URL } from '../site/i18n/config.mjs';
 import { toBcp47 } from '../src/shared/i18n.js';
 import { assetUrl } from '../src/shared/runtime.js';
 
@@ -71,6 +71,37 @@ test('assetUrl resolves against data-asset-base for localized /<lang>/extract/ p
   } finally {
     if (prevDoc) Object.defineProperty(globalThis, 'document', prevDoc);
     else delete globalThis.document;
+  }
+});
+
+test('Microsoft Edge Add-ons badge is linked from every built home page and every README', () => {
+  for (const loc of SITE_LOCALES) {
+    // Microsoft ships no Dutch badge artwork, so /nl/ uses the English image.
+    const badgeFile = loc.code === 'nl' ? 'en' : loc.code;
+    const badgePath = path.join(ROOT, 'site', 'assets', 'edge-badge', `${badgeFile}.png`);
+    assert.ok(fs.existsSync(badgePath), `Missing badge image: ${badgePath}`);
+
+    const homePath = path.join(DIST_SITE, localePath(loc, '').replace(/^\/+/, ''), 'index.html');
+    const home = fs.readFileSync(homePath, 'utf8');
+    const badge = `<a class="edge-badge" href="${EDGE_ADDONS_URL}"><img src="/assets/edge-badge/${badgeFile}.png"`;
+    assert.equal(home.split(badge).length - 1, 2, `Expected hero and install badge in ${homePath}`);
+    assert.ok(
+      fs.existsSync(path.join(DIST_SITE, 'assets', 'edge-badge', `${badgeFile}.png`)),
+      `Badge image not copied to dist/site for ${loc.code}`
+    );
+
+    const readme = loc.code === 'en'
+      ? path.join(ROOT, 'README.md')
+      : path.join(ROOT, 'docs', `README.${loc.code}.md`);
+    const readmeText = fs.readFileSync(readme, 'utf8');
+    const prefix = loc.code === 'en' ? 'site' : '../site';
+    assert.equal(
+      readmeText.split(`(${EDGE_ADDONS_URL})`).length - 1,
+      2,
+      `Expected header badge and install section link in ${readme}`
+    );
+    // README files always reference the locale-named file; nl.png is the English artwork.
+    assert.ok(readmeText.includes(`${prefix}/assets/edge-badge/${loc.code}.png`), `Badge image missing in ${readme}`);
   }
 });
 

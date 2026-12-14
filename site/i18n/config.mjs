@@ -1,6 +1,10 @@
 // Canonical site locale metadata shared by the static site builder, renderer, and tests.
 export const SITE_ORIGIN = 'https://pagemuncher.org';
 
+// Microsoft Edge Add-ons product detail page (publisher PageMuncher).
+export const EDGE_ADDONS_URL =
+  'https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll';
+
 export const SITE_LOCALES = [
   { code: 'en', prefix: '', tesseract: 'en', localeFile: 'en', label: 'English', langFull: 'EN / Language', shortCode: 'EN', ogLocale: 'en_US' },
   { code: 'ru', prefix: 'ru', tesseract: 'ru', localeFile: 'rus', label: 'Русский', langFull: 'RU / Язык', shortCode: 'RU', ogLocale: 'ru_RU' },

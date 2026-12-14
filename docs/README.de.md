@@ -4,6 +4,8 @@
 
 **Sprachen:** [English](../README.md) · [Русский](README.ru.md) · [Latviešu](README.lv.md) · **Deutsch** · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Українська](README.uk.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.no.md) · [Suomi](README.fi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md)
 
+[![Jetzt bei Microsoft Edge holen](../site/assets/edge-badge/de.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+
 [Changelog](../CHANGELOG.md) · [Mitwirken](../CONTRIBUTING.md) · [Hinweise zu Drittanbietern](../THIRD_PARTY_NOTICES.md) · [Lizenz (MIT)](../LICENSE)
 
 PageMuncher automatisiert die Seitenerfassung in Kindle Cloud Reader und anderen Web-Readern, führt parallele OCR im Browser mit Tesseract.js v6 (WASM) durch, extrahiert EPUB-Dateien direkt und exportiert saubere **TXT**, **Markdown**, **Searchable PDF** oder **ZIP**-Archive — **ohne Seitenlimits, Abos, Konten und ohne Telemetrie**.
@@ -78,6 +80,12 @@ PageMuncher ist unabhängig und steht in keiner Verbindung zu Amazon, Google, Ov
 - `optional_host_permissions` (`https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`) werden nur angefordert, wenn du den universellen Web-Reader-Modus oder einen eigenen Vision-API-endpoint verwendest.
 
 ## Installation (Chrome / Edge / Brave / Arc)
+
+### Installation über Microsoft Edge Add-ons
+
+[![Jetzt bei Microsoft Edge holen](../site/assets/edge-badge/de.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+
+PageMuncher — OCR & Text Extractor for Kindle & Web Readers. Kostenlos, OCR auf dem Gerät, 18 Sprachen, ohne Konto.
 
 ### Option 1: Fertiges ZIP (empfohlen)
 

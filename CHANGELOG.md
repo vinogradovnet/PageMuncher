@@ -2,6 +2,12 @@
 
 All notable changes to PageMuncher are documented in this file.
 
+## [Unreleased]
+
+### Added
+- Microsoft Edge Add-ons store link with the official badge and listing description on the website (all 18 locales, hero and installation sections) and in the README (18 languages).
+- Test that every built home page and README links the store page and ships the badge image.
+
 ## [1.1.6] - 2026-12-05
 
 ### Security
