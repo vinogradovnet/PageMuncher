@@ -9,9 +9,11 @@ const GITHUB_SVG_13 = GITHUB_SVG_18.replace('width="18" height="18"', 'width="13
 
 // Official Microsoft Edge Add-ons badge (1178x312 PNG, unmodified). Microsoft has no
 // Dutch artwork, so the English badge is used on /nl/ with localized alt text.
-function edgeBadge(locale, alt) {
+function edgeBadge(locale, alt, { eager = false, extraClass = '' } = {}) {
   const file = locale.code === 'nl' ? 'en' : locale.code;
-  return `<a class="edge-badge" href="${EDGE_ADDONS_URL}"><img src="/assets/edge-badge/${file}.png" alt="${escapeHtml(alt)}" width="189" height="50" loading="lazy" decoding="async"></a>`;
+  const loading = eager ? 'fetchpriority="high"' : 'loading="lazy"';
+  const cls = extraClass ? `edge-badge ${extraClass}` : 'edge-badge';
+  return `<a class="${cls}" href="${EDGE_ADDONS_URL}"><img src="/assets/edge-badge/${file}.png" alt="${escapeHtml(alt)}" width="189" height="50" ${loading} decoding="async"></a>`;
 }
 
 export function escapeHtml(value) {
@@ -154,7 +156,7 @@ ${homeCss.trim()}
       <h1>${h.heroTitle}</h1>
       <p class="hero-copy">${escapeHtml(h.heroCopy)}</p>
       <div class="hero-actions">
-        <a class="button" href="${EDGE_ADDONS_URL}"><span>${escapeHtml(h.edgeBadgeAlt)}</span> <span class="arrow" aria-hidden="true">→</span></a>
+        ${edgeBadge(locale, h.edgeBadgeAlt, { eager: true, extraClass: 'hero-badge' })}
         <a class="button secondary" href="#demo">${escapeHtml(h.tryDemo)}</a>
       </div>
       <p class="store-copy">${escapeHtml(h.edgeStoreNote)} <a class="text-link" href="${GITHUB_URL}/releases">${escapeHtml(h.otherBrowsers)}</a></p>
