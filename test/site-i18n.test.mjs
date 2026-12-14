@@ -6,6 +6,7 @@ import { execFileSync } from 'node:child_process';
 import { SITE_LOCALES, SITE_PAGES, localePath, localeUrl, EDGE_ADDONS_URL } from '../site/i18n/config.mjs';
 import { toBcp47 } from '../src/shared/i18n.js';
 import { assetUrl } from '../src/shared/runtime.js';
+import { renderHomePage, escapeHtml } from '../site/i18n/render.mjs';
 
 const ROOT = process.cwd();
 const I18N_DIR = path.join(ROOT, 'site', 'i18n');
@@ -74,21 +75,26 @@ test('assetUrl resolves against data-asset-base for localized /<lang>/extract/ p
   }
 });
 
-test('Microsoft Edge Add-ons badge is linked from every built home page and every README', () => {
+test('Microsoft Edge Add-ons badge is linked from every rendered home page and every README', () => {
+  const homeCss = fs.readFileSync(path.join(ROOT, 'site', 'home.css'), 'utf8');
+  const appVersion = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.json'), 'utf8')).version;
+
   for (const loc of SITE_LOCALES) {
     // Microsoft ships no Dutch badge artwork, so /nl/ uses the English image.
     const badgeFile = loc.code === 'nl' ? 'en' : loc.code;
     const badgePath = path.join(ROOT, 'site', 'assets', 'edge-badge', `${badgeFile}.png`);
     assert.ok(fs.existsSync(badgePath), `Missing badge image: ${badgePath}`);
+    const png = fs.readFileSync(badgePath);
+    assert.equal(png.readUInt32BE(16), 1178, `${badgePath}: unexpected badge width`);
+    assert.equal(png.readUInt32BE(20), 312, `${badgePath}: unexpected badge height`);
 
-    const homePath = path.join(DIST_SITE, localePath(loc, '').replace(/^\/+/, ''), 'index.html');
-    const home = fs.readFileSync(homePath, 'utf8');
+    // Render in memory: dist/site does not exist yet when tests run before build:site.
+    const strings = JSON.parse(fs.readFileSync(path.join(I18N_DIR, `${loc.code}.json`), 'utf8'));
+    const home = renderHomePage({ locale: loc, strings, homeCss, appVersion });
     const badge = `<a class="edge-badge" href="${EDGE_ADDONS_URL}"><img src="/assets/edge-badge/${badgeFile}.png"`;
-    assert.equal(home.split(badge).length - 1, 2, `Expected hero and install badge in ${homePath}`);
-    assert.ok(
-      fs.existsSync(path.join(DIST_SITE, 'assets', 'edge-badge', `${badgeFile}.png`)),
-      `Badge image not copied to dist/site for ${loc.code}`
-    );
+    assert.equal(home.split(badge).length - 1, 2, `Expected hero and install badge for ${loc.code}`);
+    assert.ok(home.includes(escapeHtml(strings.home.edgeStoreNote)), `Missing store note for ${loc.code}`);
+    assert.ok(home.includes(escapeHtml(strings.home.edgeInstallCopy)), `Missing store description for ${loc.code}`);
 
     const readme = loc.code === 'en'
       ? path.join(ROOT, 'README.md')
@@ -103,6 +109,9 @@ test('Microsoft Edge Add-ons badge is linked from every built home page and ever
     // README files always reference the locale-named file; nl.png is the English artwork.
     assert.ok(readmeText.includes(`${prefix}/assets/edge-badge/${loc.code}.png`), `Badge image missing in ${readme}`);
   }
+
+  const buildScript = fs.readFileSync(path.join(ROOT, 'build-site.mjs'), 'utf8');
+  assert.match(buildScript, /site\/assets'\), path\.join\(OUT, 'assets'\)/, 'build-site.mjs must copy badge assets');
 });
 
 test('all 18 site translation files match en.json schema, placeholders, and non-empty strings', () => {
