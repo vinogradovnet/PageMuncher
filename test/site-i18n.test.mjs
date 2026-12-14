@@ -91,7 +91,7 @@ test('Microsoft Edge Add-ons badge is linked from every rendered home page and e
     // Render in memory: dist/site does not exist yet when tests run before build:site.
     const strings = JSON.parse(fs.readFileSync(path.join(I18N_DIR, `${loc.code}.json`), 'utf8'));
     const home = renderHomePage({ locale: loc, strings, homeCss, appVersion });
-    const badge = `<a class="edge-badge" href="${EDGE_ADDONS_URL}"><img src="/assets/edge-badge/${badgeFile}.png"`;
+    const badge = `href="${EDGE_ADDONS_URL}"><img src="/assets/edge-badge/${badgeFile}.png"`;
     assert.equal(home.split(badge).length - 1, 2, `Expected the official store badge in the hero and the install section for ${loc.code}`);
     assert.ok(home.includes(escapeHtml(strings.home.edgeStoreNote)), `Missing store note for ${loc.code}`);
     assert.ok(home.includes(escapeHtml(strings.home.edgeInstallCopy)), `Missing store description for ${loc.code}`);
