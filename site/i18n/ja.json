@@ -4,7 +4,7 @@
     "langNote": "静的な地域別ページは全18言語で利用できます。"
   },
   "home": {
-    "title": "PageMuncher — あなたのページ、あなたのテキスト",
+    "title": "PageMuncher — Edge・Chrome 用の無料 OCR 拡張機能",
     "description": "Microsoft Edge と Chromium 向けの無料・無制限・ローカル動作のブラウザ拡張機能。ウェブリーダーのページを取得し、端末上で認識して、きれいなテキストとして書き出せます。",
     "brandAria": "PageMuncher ホーム",
     "skip": "コンテンツへ移動",
@@ -58,7 +58,7 @@
       }
     ],
     "howLabel": "動作の流れ",
-    "howTitle": "表示されたページから<br><em>使える言葉へ。</em>",
+    "howTitle": "OCR でページを<br><em>使えるテキストに。</em>",
     "howIntro": "ページを目の前に置いておきましょう。PageMuncher はブラウザーがすでに表示している内容をキャプチャし、ローカルで認識して、実際に使える形式で結果を返します。",
     "demoAside": "この小さな例が考え方を示します。左に印刷されたページ、右に抽出されたテキストです。実行するか、OCR Studio を開いて自分の画像で作業できます。",
     "demoCta": "OCR Studio を開く",
@@ -105,7 +105,7 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher と PageMuncher はどちらもページキャプチャを自動化し、EPUB ファイルを抽出します。違いは、処理がどこで行われるかと、何に登録する必要があるかです。",
     "installLabel": "インストール",
-    "installTitle": "インストール.<br><em>アカウント不要。</em>",
+    "installTitle": "拡張機能を<br><em>Edge や Chrome に。</em>",
     "installIntro": "最も簡単なのは Microsoft Edge Add-ons ストアでのワンクリックです。それ以外の Chromium ブラウザでは、下の展開済み ZIP をインストールしてください。",
     "step1Title": "ダウンロードして展開",
     "step1Body": "Releases から <code>pagemuncher-v{version}.zip</code> を取得し、保管するフォルダーに展開してください。",
@@ -134,7 +134,7 @@
     "extractCta": "OCR Studio を開く",
     "extractFine": "ブラウザー内で動作します。ファイルはデバイスに残ります。",
     "faqLabel": "質問への回答",
-    "faqTitle": "ページをめくる<br><em>前に。</em>",
+    "faqTitle": "よくある<br><em>質問。</em>",
     "faq1Q": "PageMuncher は本当に無料で無制限ですか？",
     "faq1A": "はい。ページカウンター、サブスクリプション、有料プランはありません。OCR にはコンピューターの処理時間が必要なため、非常に大きな本では時間がかかることがありますが、ソフトウェア側のページ数制限はありません。",
     "faq2Q": "すべてオフラインで動作しますか？",
@@ -160,7 +160,8 @@
     "footerLocal": "ブラウザーのために構築。デバイス上に保管。",
     "installManualTitle": "すべての Chromium ブラウザ向けの手動インストール",
     "otherBrowsers": "Chrome、Brave、Arc、Vivaldi の場合:",
-    "installStepsLink": "インストール手順を見る"
+    "installStepsLink": "インストール手順を見る",
+    "heroKicker": "ローカル OCR ブラウザ拡張機能 · ページを TXT・PDF・Markdown に"
   },
   "extract": {
     "title": "PageMuncher Extract — 無料のローカル OCR、EPUB・PDF エクスポート",

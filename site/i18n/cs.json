@@ -4,7 +4,7 @@
     "langNote": "Statické lokalizované stránky jsou k dispozici ve všech 18 jazycích."
   },
   "home": {
-    "title": "PageMuncher — vaše stránky, váš text",
+    "title": "PageMuncher — bezplatné OCR rozšíření pro Edge a Chrome",
     "description": "Bezplatné, neomezené, lokální rozšíření prohlížeče pro Microsoft Edge a Chromium. Lokální OCR stránek webových čteček a export čistého textu.",
     "brandAria": "Domovská stránka PageMuncher",
     "skip": "Přejít k obsahu",
@@ -58,7 +58,7 @@
       }
     ],
     "howLabel": "Způsob práce",
-    "howTitle": "Z vykreslené stránky<br>k <em>použitelným slovům.</em>",
+    "howTitle": "Jak OCR mění stránky<br><em>v použitelný text.</em>",
     "howIntro": "Ponechejte si stránku před očima. PageMuncher zachytí to, co váš prohlížeč už zobrazuje, rozpozná to lokálně a výsledek uloží ve formátu, který skutečně můžete využít.",
     "demoAside": "Tento malý příklad ukazuje myšlenku: vlevo je vytištěná stránka, vpravo z ní získaný text. Spusťte ji nebo otevřete OCR Studio a pracujte se svými obrázky.",
     "demoCta": "Otevřít OCR Studio",
@@ -105,7 +105,7 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher i PageMuncher automatizují zachytávání stránek a extrahují soubory EPUB. Rozdíl je v tom, kde se práce provádí a co vše musíte zaregistrovat.",
     "installLabel": "Instalace",
-    "installTitle": "Instalace.<br><em>Bez účtu.</em>",
+    "installTitle": "Nainstaluj rozšíření<br><em>do Edge nebo Chrome.</em>",
     "installIntro": "Nejrychlejší je jedno kliknutí v obchodě Microsoft Edge Add-ons. V jakémkoli jiném prohlížeči Chromium nainstaluj rozbalený ZIP níže.",
     "step1Title": "Stáhněte a rozbalte",
     "step1Body": "Získat soubor <code>pagemuncher-v{version}.zip</code> můžete v sekci Releases. Rozbalte ho do složky, kterou si uchováte.",
@@ -134,7 +134,7 @@
     "extractCta": "Otevřít OCR Studio",
     "extractFine": "Běží ve vašem prohlížeči. Soubory zůstávají na vašem zařízení.",
     "faqLabel": "Odpovědi na otázky",
-    "faqTitle": "Než<br><em>otočíte stránku.</em>",
+    "faqTitle": "Časté<br><em>dotazy.</em>",
     "faq1Q": "Je PageMuncher opravdu bezplatný a neomezený?",
     "faq1A": "Ano. Není zde počítadlo stránek, předplatné ani placený plán. OCR potřebuje výpočetní čas vašeho počítače, takže velmi rozsáhlé knihy zpracování trvá déle, software ale neurčuje žádný limit stránek.",
     "faq2Q": "Funguje vše offline?",
@@ -160,7 +160,8 @@
     "footerLocal": "Vytvořeno pro váš prohlížeč. Uchováno na vašem zařízení.",
     "installManualTitle": "Ruční instalace pro jakýkoli prohlížeč Chromium",
     "otherBrowsers": "Chrome, Brave, Arc nebo Vivaldi:",
-    "installStepsLink": "viz postup instalace"
+    "installStepsLink": "viz postup instalace",
+    "heroKicker": "Lokální OCR rozšíření prohlížeče · stránky do TXT, PDF, Markdown"
   },
   "extract": {
     "title": "PageMuncher Extract — bezplatné lokální OCR a export EPUB a PDF",

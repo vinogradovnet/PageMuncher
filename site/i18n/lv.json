@@ -4,7 +4,7 @@
     "langNote": "Statiskas lokalizētas lapas ir pieejamas visās 18 valodās."
   },
   "home": {
-    "title": "PageMuncher — tavas lapas, tavs teksts",
+    "title": "PageMuncher — bezmaksas OCR paplašinājums Edge un Chrome",
     "description": "Bezmaksas, neierobežots, lokāls pārlūkprogrammas paplašinājums Microsoft Edge un Chromium. Lokāls tīmekļa lasītāju lapu OCR un tīra teksta eksports.",
     "brandAria": "PageMuncher sākumlapa",
     "skip": "Pāriet uz saturu",
@@ -58,7 +58,7 @@
       }
     ],
     "howLabel": "Darba princips",
-    "howTitle": "No attēlotas lapas<br>līdz <em>lietojamiem vārdiem.</em>",
+    "howTitle": "Kā OCR pārvērš lapas<br><em>lietojamā tekstā.</em>",
     "howIntro": "Paturi lapu priekšā acīm. PageMuncher uztver to, ko tavs pārlūks jau parāda, atpazīst lokāli un pārvērš rezultātu īstā izmantojamā formātā.",
     "demoAside": "Šis miniatūrais piemērs parāda ideju: drukātā lapa pa kreisi, izvilktais teksts pa labi. Palaid to vai atver OCR Studio, lai strādātu ar saviem attēliem.",
     "demoCta": "Atvērt OCR Studio",
@@ -105,7 +105,7 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher un PageMuncher abi automatizē lapu uztveri un izvelk EPUB failus. Atšķirība ir tajā, kur notiek darbs un kam jāreģistrējas.",
     "installLabel": "Instalācija",
-    "installTitle": "Instalēt.<br><em>Bez konta.</em>",
+    "installTitle": "Instalē paplašinājumu<br><em>Edge vai Chrome.</em>",
     "installIntro": "Ātrākais veids ir viens klikšķis Microsoft Edge Add-ons veikalā. Jebkurā citā Chromium pārlūkprogrammā instalē zemāk minēto izpakoto ZIP.",
     "step1Title": "Lejupielādē un izpako",
     "step1Body": "Lejupielādē <code>pagemuncher-v{version}.zip</code> no Releases un izpako to mapē, kuru saglabāsi.",
@@ -134,7 +134,7 @@
     "extractCta": "Atvērt OCR Studio",
     "extractFine": "Darbojas tavā pārlūkā. Faili paliek tavā ierīcē.",
     "faqLabel": "Atbildes uz jautājumiem",
-    "faqTitle": "Pirms tu<br><em>pagriež lapu.</em>",
+    "faqTitle": "Biežāk uzdotie<br><em>jautājumi.</em>",
     "faq1Q": "Vai PageMuncher tiešām ir bezmaksas un neierobežots?",
     "faq1A": "Jā. Nav lapu skaitītāja, abonementa vai maksas plāna. OCR izmanto tava datora procesora laiku, tāpēc ļoti lielas grāmatas var apstrādāt ilgāk, taču programmatūra neierosina lapu limitu.",
     "faq2Q": "Vai viss darbojas bezsaistē?",
@@ -160,7 +160,8 @@
     "footerLocal": "Radīts tavam pārlūkam. Glabāts tavā ierīcē.",
     "installManualTitle": "Manuālā instalācija jebkurā Chromium pārlūkprogrammā",
     "otherBrowsers": "Chrome, Brave, Arc vai Vivaldi:",
-    "installStepsLink": "skaties instalēšanas soļus"
+    "installStepsLink": "skaties instalēšanas soļus",
+    "heroKicker": "Lokāls OCR pārlūka paplašinājums · lapas uz TXT, PDF, Markdown"
   },
   "extract": {
     "title": "PageMuncher Extract — bezmaksas lokāls OCR, EPUB un PDF eksports",

@@ -4,7 +4,7 @@
     "langNote": "Des pages statiques localisées sont disponibles dans les 18 langues."
   },
   "home": {
-    "title": "PageMuncher — tes pages, ton texte",
+    "title": "PageMuncher — extension OCR gratuite pour Edge et Chrome",
     "description": "Extension de navigateur gratuite, illimitée et locale pour Microsoft Edge et Chromium. OCR local des pages de lecteurs web, export en texte propre.",
     "brandAria": "Accueil de PageMuncher",
     "skip": "Aller au contenu",
@@ -58,7 +58,7 @@
       }
     ],
     "howLabel": "La méthode de travail",
-    "howTitle": "D’une page affichée<br>à des <em>mots exploitables.</em>",
+    "howTitle": "Comment l’OCR transforme les pages<br><em>en texte utilisable.</em>",
     "howIntro": "Garde la page devant toi. PageMuncher capture ce que ton navigateur affiche déjà, le reconnaît localement et le convertit dans un format réellement utilisable.",
     "demoAside": "Cet exemple miniature montre l’idée : une page imprimée à gauche, son texte extrait à droite. Lance-le ou ouvre OCR Studio pour travailler avec tes propres images.",
     "demoCta": "Ouvrir OCR Studio",
@@ -105,7 +105,7 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher et PageMuncher automatisent tous deux la capture des pages et extraient les fichiers EPUB. La différence réside dans le lieu du traitement et dans l’inscription exigée.",
     "installLabel": "Installation",
-    "installTitle": "Installer.<br><em>Sans compte.</em>",
+    "installTitle": "Installer l’extension<br><em>dans Edge ou Chrome.</em>",
     "installIntro": "Le plus rapide : un clic dans le magasin Microsoft Edge Add-ons. Pour tout autre navigateur Chromium, installe le ZIP décompressé ci-dessous.",
     "step1Title": "Télécharger et décompresser",
     "step1Body": "Télécharge <code>pagemuncher-v{version}.zip</code> depuis les Releases et extrais-le dans un dossier que tu conserveras.",
@@ -134,7 +134,7 @@
     "extractCta": "Ouvrir OCR Studio",
     "extractFine": "Fonctionne dans ton navigateur. Les fichiers restent sur ton appareil.",
     "faqLabel": "Questions et réponses",
-    "faqTitle": "Avant de<br><em>tourner la page.</em>",
+    "faqTitle": "Questions<br><em>fréquentes.</em>",
     "faq1Q": "PageMuncher est-il vraiment gratuit et illimité ?",
     "faq1A": "Oui. Il n’y a ni compteur de pages, ni abonnement, ni offre payante. L’OCR utilise le temps de calcul de ton ordinateur : les très gros livres peuvent donc prendre plus de temps, mais le logiciel n’impose aucune limite de pages.",
     "faq2Q": "Tout fonctionne-t-il hors ligne ?",
@@ -160,7 +160,8 @@
     "footerLocal": "Conçu pour ton navigateur. Conservé sur ton appareil.",
     "installManualTitle": "Installation manuelle pour tout navigateur Chromium",
     "otherBrowsers": "Chrome, Brave, Arc ou Vivaldi :",
-    "installStepsLink": "voir les étapes d’installation"
+    "installStepsLink": "voir les étapes d’installation",
+    "heroKicker": "Extension OCR locale pour navigateur · pages en TXT, PDF, Markdown"
   },
   "extract": {
     "title": "PageMuncher Extract — OCR local gratuit, export EPUB et PDF",

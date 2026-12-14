@@ -4,7 +4,7 @@
     "langNote": "Statik yerelleştirilmiş sayfalar 18 dilin tamamında kullanılabilir."
   },
   "home": {
-    "title": "PageMuncher — sayfalarınız, metniniz",
+    "title": "PageMuncher — Edge ve Chrome için ücretsiz OCR eklentisi",
     "description": "Microsoft Edge ve Chromium için ücretsiz, sınırsız, yerel tarayıcı eklentisi. Web okuyucu sayfalarında yerel OCR ve temiz metin dışa aktarma.",
     "brandAria": "PageMuncher ana sayfası",
     "skip": "İçeriğe geç",
@@ -58,7 +58,7 @@
       }
     ],
     "howLabel": "Çalışma yöntemi",
-    "howTitle": "Görüntülenen bir sayfadan<br><em>kullanılabilir sözlere.</em>",
+    "howTitle": "OCR sayfaları nasıl<br><em>kullanılabilir metne çevirir.</em>",
     "howIntro": "Sayfayı önünüzde tutun. PageMuncher tarayıcınızın zaten gösterdiklerini yakalar, yerel olarak tanır ve sonucu gerçekten kullanabileceğiniz bir biçimde sunar.",
     "demoAside": "Bu minyatör örnek fikri gösterir: solda basılı bir sayfa, sağda çıkarılan metin. Çalıştırın veya kendi görsellerinizle çalışmak için OCR Studio'yu açın.",
     "demoCta": "OCR Studio'yu aç",
@@ -105,7 +105,7 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher ve PageMuncher'ın ikisi de sayfa yakalamayı otomatikleştirir ve EPUB dosyalarını çıkarır. Fark, işin nerede yapıldığı ve neye kayıt olmanız gerektiğidir.",
     "installLabel": "Kurulum",
-    "installTitle": "Kur.<br><em>Hesap yok.</em>",
+    "installTitle": "Eklentiyi kur:<br><em>Edge veya Chrome.</em>",
     "installIntro": "En hızlı yol, Microsoft Edge Add-ons mağazasında tek tık. Diğer Chromium tarayıcıları için aşağıdaki ayıklanmış ZIP'i kur.",
     "step1Title": "İndirin ve açın",
     "step1Body": "Releases bölümünden <code>pagemuncher-v{version}.zip</code> dosyasını alın ve saklayacağınız bir klasöre çıkarın.",
@@ -134,7 +134,7 @@
     "extractCta": "OCR Studio'yu aç",
     "extractFine": "Tarayıcınızda çalışır. Dosyalar cihazınızda kalır.",
     "faqLabel": "Sorular, yanıtlar",
-    "faqTitle": "Sayfayı çevirmeden<br><em>önce.</em>",
+    "faqTitle": "Sıkça sorulan<br><em>sorular.</em>",
     "faq1Q": "PageMuncher gerçekten ücretsiz ve sınırsız mı?",
     "faq1A": "Evet. Sayfa sayacı, abonelik veya ücretli katman yoktur. OCR bilgisayarınızın işlem gücünü kullanır; bu nedenle çok büyük kitaplar daha uzun sürebilir, ancak yazılım sayfa sınırı koymaz.",
     "faq2Q": "Her şey çevrimdışı çalışıyor mu?",
@@ -160,7 +160,8 @@
     "footerLocal": "Tarayıcınız için geliştirildi. Cihazınızda saklandı.",
     "installManualTitle": "Her Chromium tarayıcısı için manuel kurulum",
     "otherBrowsers": "Chrome, Brave, Arc veya Vivaldi:",
-    "installStepsLink": "kurulum adımlarına bak"
+    "installStepsLink": "kurulum adımlarına bak",
+    "heroKicker": "Yerel OCR tarayıcı eklentisi · sayfalardan TXT, PDF, Markdown"
   },
   "extract": {
     "title": "PageMuncher Extract — ücretsiz yerel OCR, EPUB ve PDF dışa aktarma",

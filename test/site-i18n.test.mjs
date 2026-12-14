@@ -152,7 +152,18 @@ test('home pages link Install, put the store first, and carry machine-readable m
     assert.equal(data.softwareVersion, appVersion);
     assert.equal(data.inLanguage, loc.code);
     assert.equal(data.offers.price, '0');
-    assert.ok(home.includes('<meta name="twitter:card" content="summary">'));
+    assert.ok(home.includes('<meta name="twitter:card" content="summary_large_image">'), `Large Twitter card for ${loc.code}`);
+    assert.ok(home.includes('<meta property="og:site_name" content="PageMuncher">'), `og:site_name for ${loc.code}`);
+    assert.ok(/OCR/.test(strings.home.title) && strings.home.title.length <= 62, `Title must name OCR and fit 62 chars for ${loc.code}`);
+    assert.ok(home.includes(`<span class="hero-kicker mono">${escapeHtml(strings.home.heroKicker)}</span>`), `H1 must start with the descriptive kicker for ${loc.code}`);
+    assert.ok(/OCR/.test(strings.home.heroKicker), `Kicker must name OCR for ${loc.code}`);
+    const faqLd = [...home.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)].map((m) => JSON.parse(m[1])).find((x) => x['@type'] === 'FAQPage');
+    assert.ok(faqLd, `Missing FAQPage JSON-LD for ${loc.code}`);
+    assert.equal(faqLd.mainEntity.length, 4);
+    for (const q of faqLd.mainEntity) {
+      assert.ok(q.name && q.acceptedAnswer.text, `Empty FAQ item for ${loc.code}`);
+      assert.ok(home.includes(escapeHtml(q.name)), `FAQ JSON-LD question must be visible on the page for ${loc.code}`);
+    }
     assert.ok(home.includes(`<meta property="og:image" content="https://pagemuncher.org/og-image.png">`), `Missing og:image for ${loc.code}`);
     assert.ok(home.includes(`<a class="edge-badge hero-badge" href="${EDGE_ADDONS_URL}">`), `Hero must use the official store badge for ${loc.code}`);
     assert.ok(!home.includes(`<a class="button" href="${EDGE_ADDONS_URL}">`), `Hero must not use a home-made store button for ${loc.code}`);
@@ -257,7 +268,7 @@ test('build:site generates all 72 static localized pages with correct lang, cano
 
       // Page-specific checks
       if (page.id === 'home') {
-        assert.ok(html.includes(`<title>${strings.home.title}</title>`), `${htmlPath}: missing localized title`);
+        assert.ok(html.includes(`<title>${escapeHtml(strings.home.title)}</title>`), `${htmlPath}: missing localized title`);
         assert.ok(
           html.includes(`href="${localePath(loc, 'extract/')}"`),
           `${htmlPath}: missing localized extract link`

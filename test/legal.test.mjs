@@ -39,6 +39,7 @@ test('rendered legal pages exist, are linked, and contain required disclosures',
   assert.match(studio, /href="\/privacy\/"/);
   assert.match(studio, /href="\/terms\/"/);
   assert.match(renderSitemap(), /https:\/\/pagemuncher\.org\/terms\//);
+  assert.match(renderSitemap({ lastmod: '2026-12-14' }), /<lastmod>2026-12-14<\/lastmod>/);
 });
 
 test('all bundled third-party license texts are included in extension output', () => {

@@ -14,6 +14,8 @@ All notable changes to PageMuncher are documented in this file.
 - Hero primary action is now the official Microsoft Edge Add-ons badge (localized, loaded with high priority); the note under it now says Microsoft Edge installs in one click and sends Chrome, Brave, Arc and Vivaldi users to the Installation section instead of straight to the ZIP.
 - Open Graph preview image (`og-image.png`, 1200×630) and `twitter:image` on every home page.
 - Comparison caption now cites README version 1.1.6 (rows re-checked against the README and TextMuncher pricing on 2026-12-14).
+- SEO: page titles now say "Free OCR Extension for Edge & Chrome" in all 18 languages; the H1 opens with a descriptive line (local OCR browser extension, TXT/PDF/Markdown); How it works, Installation and FAQ headings use plain search terms.
+- `FAQPage` JSON-LD, `og:site_name`, large Twitter card and `<lastmod>` in `sitemap.xml`.
 - Removed the unused legacy templates `site/index.html`, `site/privacy/index.html`, `site/terms/index.html`, `site/extract/index.html` and `site/sitemap.xml`; tests now check the rendered pages instead.
 
 ## [1.1.6] - 2026-12-05

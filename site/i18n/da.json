@@ -4,7 +4,7 @@
     "langNote": "Statiske lokaliserede sider er tilgængelige på alle 18 sprog."
   },
   "home": {
-    "title": "PageMuncher — dine sider, din tekst",
+    "title": "PageMuncher — gratis OCR-udvidelse til Edge og Chrome",
     "description": "Gratis, ubegrænset, lokal browserudvidelse til Microsoft Edge og Chromium. Optag sider fra weblæsere, genkend dem på din enhed, og eksportér ren tekst.",
     "brandAria": "PageMunchers startside",
     "skip": "Spring til indholdet",
@@ -58,7 +58,7 @@
       }
     ],
     "howLabel": "Arbejdsmetoden",
-    "howTitle": "Fra en gengivet side<br>til <em>brugbare ord.</em>",
+    "howTitle": "Sådan gør OCR sider<br><em>til brugbar tekst.</em>",
     "howIntro": "Behold siden foran dig. PageMuncher fanger det, din browser allerede viser, genkender det lokalt og giver dig resultatet i et format, du faktisk kan bruge.",
     "demoAside": "Dette lille eksempel viser ideen: en trykt side til venstre og den udtrukne tekst til højre. Kør den, eller åbn OCR Studio for at arbejde med dine egne billeder.",
     "demoCta": "Åbn OCR Studio",
@@ -105,7 +105,7 @@
     "pmLicense": "MIT",
     "compareFoot": "Både TextMuncher og PageMuncher automatiserer sideopsamling og udtrækker EPUB-filer. Forskellen er, hvor arbejdet foregår, og hvad du skal tilmelde dig.",
     "installLabel": "Installation",
-    "installTitle": "Installation.<br><em>Ingen konto.</em>",
+    "installTitle": "Installér udvidelsen<br><em>i Edge eller Chrome.</em>",
     "installIntro": "Hurtigst er ét klik i Microsoft Edge Add-ons-butikken. Til enhver anden Chromium-browser installerer du den udpakkede ZIP herunder.",
     "step1Title": "Hent og pak ud",
     "step1Body": "Hent <code>pagemuncher-v{version}.zip</code> under Releases, og pak den ud i en mappe, du vil beholde.",
@@ -134,7 +134,7 @@
     "extractCta": "Åbn OCR Studio",
     "extractFine": "Kører i din browser. Filerne bliver på din enhed.",
     "faqLabel": "Svar på spørgsmål",
-    "faqTitle": "Før du<br><em>slår siden om.</em>",
+    "faqTitle": "Ofte stillede<br><em>spørgsmål.</em>",
     "faq1Q": "Er PageMuncher virkelig gratis og ubegrænset?",
     "faq1A": "Ja. Der er ingen sidtæller, intet abonnement og ingen betalt plan. OCR kræver regnekraft fra din computer, så meget store bøger kan tage længere tid, men softwaren sætter ingen grænse for antallet af sider.",
     "faq2Q": "Virker alt offline?",
@@ -160,7 +160,8 @@
     "footerLocal": "Bygget til din browser. Opbevaret på din enhed.",
     "installManualTitle": "Manuel installation til enhver Chromium-browser",
     "otherBrowsers": "Chrome, Brave, Arc eller Vivaldi:",
-    "installStepsLink": "se installationstrinnene"
+    "installStepsLink": "se installationstrinnene",
+    "heroKicker": "Lokal OCR-browserudvidelse · sider til TXT, PDF, Markdown"
   },
   "extract": {
     "title": "PageMuncher Extract — gratis lokal OCR samt eksport af EPUB og PDF",

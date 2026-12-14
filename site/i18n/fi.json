@@ -4,7 +4,7 @@
     "langNote": "Staattiset kieliversiot ovat saatavilla kaikilla 18 kielellä."
   },
   "home": {
-    "title": "PageMuncher — sinun sivusi, sinun tekstisi",
+    "title": "PageMuncher — ilmainen OCR-laajennus Edgeen ja Chromeen",
     "description": "Ilmainen, rajoittamaton, paikallisesti toimiva selainlaajennus Microsoft Edgelle ja Chromiumille. Verkkolukijoiden sivujen paikallinen OCR ja tekstin vienti.",
     "brandAria": "PageMuncherin etusivu",
     "skip": "Siirry sisältöön",
@@ -58,7 +58,7 @@
       }
     ],
     "howLabel": "Toimintatapa",
-    "howTitle": "Näytetystä sivusta<br><em>käyttökelpoisiin sanoihin.</em>",
+    "howTitle": "Näin OCR muuttaa sivut<br><em>käyttökelpoiseksi tekstiksi.</em>",
     "howIntro": "Pidä sivu edessäsi. PageMuncher kaappaa sen, mitä selain jo näyttää, tunnistaa sen paikallisesti ja antaa tuloksen muodossa, jota voit käyttää.",
     "demoAside": "Tämä pienoisesimerkki havainnollistaa ideaa: painettu sivu vasemmalla ja poimittu teksti oikealla. Aja se tai avaa OCR Studio työskennelläksesi omilla kuvillasi.",
     "demoCta": "Avaa OCR Studio",
@@ -105,7 +105,7 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher ja PageMuncher automatisoivat sivujen kaappauksen ja purkavat EPUB-tiedostoja. Ero on siinä, missä työ tehdään ja mihin rekisteröityminen vaaditaan.",
     "installLabel": "Asennus",
-    "installTitle": "Asenna.<br><em>Ei tiliä.</em>",
+    "installTitle": "Asenna laajennus<br><em>Edgeen tai Chromeen.</em>",
     "installIntro": "Nopein tapa on yksi napsautus Microsoft Edge Add-ons -kaupassa. Muissa Chromium-selaimissa asenna alla oleva purettu ZIP.",
     "step1Title": "Lataa ja pura",
     "step1Body": "Hae <code>pagemuncher-v{version}.zip</code> Releases-osiosta ja pura se kansioon, jota säilytät.",
@@ -134,7 +134,7 @@
     "extractCta": "Avaa OCR Studio",
     "extractFine": "Toimii selaimessasi. Tiedostot pysyvät laitteellasi.",
     "faqLabel": "Kysymyksiin vastauksia",
-    "faqTitle": "Ennen kuin<br><em>käännät sivua.</em>",
+    "faqTitle": "Usein kysytyt<br><em>kysymykset.</em>",
     "faq1Q": "Onko PageMuncher todella ilmainen ja rajaton?",
     "faq1A": "Kyllä. Sivulaskuria, tilausta tai maksullista tasoa ei ole. OCR tarvitsee tietokoneesi laskentatehoa, joten hyvin suuret kirjat voivat kestää kauemmin, mutta ohjelmisto ei aseta sivurajaa.",
     "faq2Q": "Toimiiko kaikki offline-tilassa?",
@@ -160,7 +160,8 @@
     "footerLocal": "Rakennettu selaimesi varten. Säilytetty laitteellasi.",
     "installManualTitle": "Manuaalinen asennus kaikille Chromium-selaimille",
     "otherBrowsers": "Chrome, Brave, Arc tai Vivaldi:",
-    "installStepsLink": "katso asennusohjeet"
+    "installStepsLink": "katso asennusohjeet",
+    "heroKicker": "Paikallinen OCR-selainlaajennus · sivut TXT-, PDF- ja Markdown-muotoon"
   },
   "extract": {
     "title": "PageMuncher Extract — ilmainen paikallinen OCR sekä EPUB- ja PDF-vienti",

@@ -4,7 +4,7 @@
     "langNote": "Statische gelokaliseerde pagina's zijn beschikbaar in alle 18 talen."
   },
   "home": {
-    "title": "PageMuncher — jouw pagina's, jouw tekst",
+    "title": "PageMuncher — gratis OCR-extensie voor Edge en Chrome",
     "description": "Gratis, onbeperkte, lokale browserextensie voor Microsoft Edge en Chromium. Leg weblezers vast, herken pagina's op je eigen apparaat en exporteer schone tekst.",
     "brandAria": "Startpagina van PageMuncher",
     "skip": "Naar de inhoud",
@@ -58,7 +58,7 @@
       }
     ],
     "howLabel": "De werkwijze",
-    "howTitle": "Van een weergegeven pagina<br>naar <em>bruikbare woorden.</em>",
+    "howTitle": "Hoe OCR pagina's omzet<br><em>in bruikbare tekst.</em>",
     "howIntro": "Houd de pagina voor je. PageMuncher legt vast wat je browser al toont, herkent het lokaal en zet het resultaat in een formaat dat je echt kunt gebruiken.",
     "demoAside": "Dit miniatuurvoorbeeld laat het idee zien: links een gedrukte pagina, rechts de uitgepakte tekst. Voer het uit of open OCR Studio om met je eigen afbeeldingen te werken.",
     "demoCta": "OCR Studio openen",
@@ -105,7 +105,7 @@
     "pmLicense": "MIT",
     "compareFoot": "TextMuncher en PageMuncher automatiseren beide het vastleggen van pagina's en pakken EPUB-bestanden uit. Het verschil is waar het werk gebeurt en waarvoor je je moet registreren.",
     "installLabel": "Installatie",
-    "installTitle": "Installeren.<br><em>Geen account.</em>",
+    "installTitle": "Installeer de extensie<br><em>in Edge of Chrome.</em>",
     "installIntro": "Het snelst is één klik in de Microsoft Edge Add-ons-winkel. Voor elke andere Chromium-browser installeer je de uitgepakte ZIP hieronder.",
     "step1Title": "Downloaden en uitpakken",
     "step1Body": "Haal <code>pagemuncher-v{version}.zip</code> op uit Releases en pak het uit in een map die je bewaart.",
@@ -134,7 +134,7 @@
     "extractCta": "OCR Studio openen",
     "extractFine": "Draait in je browser. Bestanden blijven op je apparaat.",
     "faqLabel": "Vragen, beantwoord",
-    "faqTitle": "Voordat je<br><em>de pagina omslaat.</em>",
+    "faqTitle": "Veelgestelde<br><em>vragen.</em>",
     "faq1Q": "Is PageMuncher echt gratis en onbeperkt?",
     "faq1A": "Ja. Er is geen paginateller, abonnement of betaald abonnement. OCR gebruikt de rekenkracht van je computer, dus zeer grote boeken kunnen langer duren, maar de software legt geen paginalimiet op.",
     "faq2Q": "Werkt alles offline?",
@@ -160,7 +160,8 @@
     "footerLocal": "Gemaakt voor je browser. Bewaard op je apparaat.",
     "installManualTitle": "Handmatige installatie voor elke Chromium-browser",
     "otherBrowsers": "Chrome, Brave, Arc of Vivaldi:",
-    "installStepsLink": "bekijk de installatiestappen"
+    "installStepsLink": "bekijk de installatiestappen",
+    "heroKicker": "Lokale OCR-browserextensie · pagina's naar TXT, PDF, Markdown"
   },
   "extract": {
     "title": "PageMuncher Extract — gratis lokale OCR, EPUB- en PDF-export",

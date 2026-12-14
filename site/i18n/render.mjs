@@ -94,6 +94,17 @@ export function renderHomePage({ locale, strings, homeCss, appVersion }) {
     featureList: [h.proofOffline, h.proofFormats, h.proofLicense]
   });
 
+  const faqData = safeJson({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    inLanguage: locale.code,
+    mainEntity: [1, 2, 3, 4].map((n) => ({
+      '@type': 'Question',
+      name: h[`faq${n}Q`],
+      acceptedAnswer: { '@type': 'Answer', text: h[`faq${n}A`] }
+    }))
+  });
+
   const demoConfig = safeJson({
     samples: h.bookSamples,
     sampleFull: [h.sampleTitle, h.sampleBody1, h.sampleBody2],
@@ -111,13 +122,15 @@ export function renderHomePage({ locale, strings, homeCss, appVersion }) {
 <meta name="theme-color" content="#f6f3ec">
 <meta name="description" content="${escapeHtml(h.description)}">
 <meta property="og:title" content="${escapeHtml(h.title)}">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="PageMuncher">
 <meta property="og:image" content="${SITE_ORIGIN}/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${escapeHtml(h.title.replace(/<[^>]+>/g, ''))}">
 <meta name="twitter:image" content="${SITE_ORIGIN}/og-image.png">
 <script type="application/ld+json">${structuredData}</script>
+<script type="application/ld+json">${faqData}</script>
 <meta property="og:description" content="${escapeHtml(h.description)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${canonical}">
@@ -153,7 +166,7 @@ ${homeCss.trim()}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1>${h.heroTitle}</h1>
+      <h1 class="hero-h1"><span class="hero-kicker mono">${escapeHtml(h.heroKicker)}</span><span class="hero-title">${h.heroTitle}</span></h1>
       <p class="hero-copy">${escapeHtml(h.heroCopy)}</p>
       <div class="hero-actions">
         ${edgeBadge(locale, h.edgeBadgeAlt, { eager: true, extraClass: 'hero-badge' })}
@@ -169,7 +182,7 @@ ${homeCss.trim()}
         <div class="page left">
           <div class="page-top"><span>${escapeHtml(h.renderedPage)}</span><span>01 / 02</span></div>
           <div class="printed-page" id="printedPage">
-            <h2 id="printTitle">${escapeHtml(firstSample.title)}</h2>
+            <p class="print-title" id="printTitle">${escapeHtml(firstSample.title)}</p>
             <p>${escapeHtml(firstSample.lines[0])}</p>
             <p>${escapeHtml(firstSample.lines[1])}</p>
           </div>
@@ -688,7 +701,7 @@ ${sectionsHtml}
 `;
 }
 
-export function renderSitemap() {
+export function renderSitemap({ lastmod = new Date().toISOString().slice(0, 10) } = {}) {
   const entries = [];
   for (const page of SITE_PAGES) {
     const alternates = [
@@ -702,6 +715,7 @@ export function renderSitemap() {
       entries.push(`  <url>
     <loc>${localeUrl(loc, page.path)}</loc>
 ${alternates}
+    <lastmod>${lastmod}</lastmod>
     <priority>${page.priority}</priority>
   </url>`);
     }
