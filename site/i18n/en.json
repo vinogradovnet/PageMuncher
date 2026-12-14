@@ -77,7 +77,7 @@
     "compareIntro": "TextMuncher is a capable web app with a free tier and paid plans. PageMuncher takes another route: an extension that runs on your computer, with no page limit or account.",
     "scrollHint": "Swipe to compare →",
     "tableLabel": "Feature comparison, scroll horizontally on small screens",
-    "compareCaption": "Comparison based on the public PageMuncher README, version 1.1.6. Product details can change.",
+    "compareCaption": "Comparison based on the public PageMuncher README, version 1.1.7. Product details can change.",
     "feature": "Feature",
     "rowLimit": "Page limit",
     "tmLimit": "30 pages free; Pro $9.99/month or $48/year",

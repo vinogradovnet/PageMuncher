@@ -173,7 +173,7 @@ test('home pages link Install, put the store first, and carry machine-readable m
     assert.ok(heroNote, `Missing hero store note for ${loc.code}`);
     assert.ok(heroNote[1].includes(`<a class="text-link" href="#install">${escapeHtml(strings.home.installStepsLink)}`), `Hero note must link the Installation section for ${loc.code}`);
     assert.ok(!heroNote[1].includes('/releases'), `Hero note must not send users straight to the ZIP for ${loc.code}`);
-    assert.ok(home.includes(strings.home.compareCaption) && strings.home.compareCaption.includes('1.1.6'), `Compare caption must cite README 1.1.6 for ${loc.code}`);
+    assert.ok(home.includes(strings.home.compareCaption) && strings.home.compareCaption.includes(appVersion), `Compare caption must cite README ${appVersion} for ${loc.code}`);
   }
 });
 

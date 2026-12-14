@@ -4,6 +4,11 @@ All notable changes to PageMuncher are documented in this file.
 
 ## [Unreleased]
 
+## [1.1.7] - 2026-12-14
+
+### Fixed
+- Removed the unused `downloads` permission from the manifest. Chrome Web Store rejected v1.1.6 (violation Purple Potassium: "Requesting but not using the following permission(s): downloads"); exports never used `chrome.downloads`, they use a download link on a blob URL. Permissions are now `storage`, `unlimitedStorage`, `activeTab`, `scripting`.
+
 ### Added
 - Microsoft Edge Add-ons store link with the official badge and listing description on the website (all 18 locales, hero and installation sections) and in the README (18 languages).
 - Test that every built home page and README links the store page and ships the badge image.
@@ -13,7 +18,7 @@ All notable changes to PageMuncher are documented in this file.
 - Tests for the navigation link, section order, GitHub build link, JSON-LD and `llms.txt`.
 - Hero primary action is now the official Microsoft Edge Add-ons badge (localized, loaded with high priority); the note under it now says Microsoft Edge installs in one click and sends Chrome, Brave, Arc and Vivaldi users to the Installation section instead of straight to the ZIP.
 - Open Graph preview image (`og-image.png`, 1200×630) and `twitter:image` on every home page.
-- Comparison caption now cites README version 1.1.6 (rows re-checked against the README and TextMuncher pricing on 2026-12-14).
+- Comparison caption now cites the current README version (rows re-checked against the README and TextMuncher pricing on 2026-12-14).
 - SEO: page titles now say "Free OCR Extension for Edge & Chrome" in all 18 languages; the H1 opens with a descriptive line (local OCR browser extension, TXT/PDF/Markdown); How it works, Installation and FAQ headings use plain search terms.
 - `FAQPage` JSON-LD, `og:site_name`, large Twitter card and `<lastmod>` in `sitemap.xml`.
 - Bing Webmaster Tools ownership meta tag (`msvalidate.01`) in the `<head>` of every home page.
