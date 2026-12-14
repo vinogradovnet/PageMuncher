@@ -18,7 +18,6 @@
     "openStudio": "OCR Studio'yu aç",
     "heroTitle": "Sizin sayfalarınız.<br><em>Sizin metniniz.</em>",
     "heroCopy": "Web okuyucularını, ekran görüntülerini ve EPUB dosyalarını temiz, aranabilir metne dönüştürün. PageMuncher, OCR işlemini başkasının sunucusunda değil, tarayıcınızda çalıştırır.",
-    "download": "Uzantıyı indir",
     "tryDemo": "Bir sayfanın tanınmasını izleyin",
     "edgeBadgeAlt": "Microsoft Edge'den edinin",
     "edgeStoreNote": "Artık Microsoft Edge Add-ons'ta: tek tıkla kurulum, geliştirici modu olmadan.",
@@ -78,7 +77,7 @@
     "compareIntro": "TextMuncher, ücretsiz bir katmanı ve ücretli planları olan yetenekli bir web uygulamasıdır. PageMuncher başka bir yol seçer: sayfa sınırı veya hesap gerektirmeyen, bilgisayarınızda çalışan bir uzantı.",
     "scrollHint": "Karşılaştırmak için kaydırın →",
     "tableLabel": "Özellik karşılaştırması; küçük ekranlarda yatay olarak kaydırın",
-    "compareCaption": "Karşılaştırma, PageMuncher'ın herkese açık README dosyasına, sürüm 1.1.1'e dayanır. Ürün ayrıntıları değişebilir.",
+    "compareCaption": "Karşılaştırma, PageMuncher'ın herkese açık README dosyasına, sürüm 1.1.6'e dayanır. Ürün ayrıntıları değişebilir.",
     "feature": "Özellik",
     "rowLimit": "Sayfa sınırı",
     "tmLimit": "30 sayfa ücretsiz; Pro ayda 9,99 USD veya yılda 48 USD",
@@ -159,7 +158,8 @@
     "fairUse": "Adil kullanım",
     "legalNote": "Yalnızca kopyalama hakkına sahip olduğunuz materyalleri kullanın. PageMuncher DRM'yi atlamaz. Amazon, Google veya OverDrive ile bağlantılı değildir. Yazılım ”olduğu gibi” sağlanır; {termsLink} bölümüne bakın.",
     "footerLocal": "Tarayıcınız için geliştirildi. Cihazınızda saklandı.",
-    "installManualTitle": "Her Chromium tarayıcısı için manuel kurulum"
+    "installManualTitle": "Her Chromium tarayıcısı için manuel kurulum",
+    "otherBrowsers": "Diğer tarayıcılar: ZIP'i indir"
   },
   "extract": {
     "title": "PageMuncher Extract — ücretsiz yerel OCR, EPUB ve PDF dışa aktarma",

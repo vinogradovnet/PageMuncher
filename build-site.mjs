@@ -55,6 +55,7 @@ await build({
 copy(path.join(ROOT, 'site/site.css'), path.join(OUT, 'site.css'));
 copy(path.join(ROOT, 'site/icon.svg'), path.join(OUT, 'icon.svg'));
 copy(path.join(ROOT, 'site/assets'), path.join(OUT, 'assets'));
+copy(path.join(ROOT, 'site/og-image.png'), path.join(OUT, 'og-image.png'));
 fs.writeFileSync(
   path.join(OUT, 'llms.txt'),
   fs.readFileSync(path.join(ROOT, 'site/llms.txt'), 'utf8').replaceAll('{version}', appVersion),

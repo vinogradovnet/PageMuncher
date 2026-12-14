@@ -92,7 +92,7 @@ test('Microsoft Edge Add-ons badge is linked from every rendered home page and e
     const strings = JSON.parse(fs.readFileSync(path.join(I18N_DIR, `${loc.code}.json`), 'utf8'));
     const home = renderHomePage({ locale: loc, strings, homeCss, appVersion });
     const badge = `<a class="edge-badge" href="${EDGE_ADDONS_URL}"><img src="/assets/edge-badge/${badgeFile}.png"`;
-    assert.equal(home.split(badge).length - 1, 2, `Expected hero and install badge for ${loc.code}`);
+    assert.equal(home.split(badge).length - 1, 1, `Expected the store badge in the install section for ${loc.code}`);
     assert.ok(home.includes(escapeHtml(strings.home.edgeStoreNote)), `Missing store note for ${loc.code}`);
     assert.ok(home.includes(escapeHtml(strings.home.edgeInstallCopy)), `Missing store description for ${loc.code}`);
 
@@ -118,6 +118,9 @@ test('home pages link Install, put the store first, and carry machine-readable m
   const homeCss = fs.readFileSync(path.join(ROOT, 'site', 'home.css'), 'utf8');
   const appVersion = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.json'), 'utf8')).version;
   const llms = fs.readFileSync(path.join(ROOT, 'site', 'llms.txt'), 'utf8');
+  const og = fs.readFileSync(path.join(ROOT, 'site', 'og-image.png'));
+  assert.equal(og.readUInt32BE(16), 1200, 'og-image.png must be 1200 px wide');
+  assert.equal(og.readUInt32BE(20), 630, 'og-image.png must be 630 px high');
   assert.ok(llms.includes(EDGE_ADDONS_URL), 'llms.txt must link the store page');
   assert.ok(llms.includes('{version}'), 'llms.txt must keep the version placeholder for the build');
   assert.match(
@@ -150,6 +153,10 @@ test('home pages link Install, put the store first, and carry machine-readable m
     assert.equal(data.inLanguage, loc.code);
     assert.equal(data.offers.price, '0');
     assert.ok(home.includes('<meta name="twitter:card" content="summary">'));
+    assert.ok(home.includes(`<meta property="og:image" content="https://pagemuncher.org/og-image.png">`), `Missing og:image for ${loc.code}`);
+    assert.ok(home.includes(`<a class="button" href="${EDGE_ADDONS_URL}">`), `Hero button must link the store for ${loc.code}`);
+    assert.ok(!home.includes('class="store-callout"'), `Redundant hero badge callout must be gone for ${loc.code}`);
+    assert.ok(home.includes(strings.home.compareCaption) && strings.home.compareCaption.includes('1.1.6'), `Compare caption must cite README 1.1.6 for ${loc.code}`);
   }
 });
 

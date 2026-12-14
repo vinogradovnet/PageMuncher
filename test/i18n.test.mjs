@@ -7,6 +7,8 @@ import {
   browserLocale,
   normalizeLocale
 } from '../src/shared/i18n.js';
+import { SITE_LOCALES } from '../site/i18n/config.mjs';
+import { renderExtractPage } from '../site/i18n/render.mjs';
 
 const LOCALES_DIR = path.join(process.cwd(), 'src/shared/locales');
 
@@ -149,14 +151,17 @@ test('every supported UI language has a localized README with valid links and ta
 
 test('every data-i18n attribute in HTML exists in en.json', () => {
   const en = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'src/shared/locales/en.json'), 'utf8'));
+  const extractHtml = renderExtractPage({
+    locale: SITE_LOCALES[0],
+    strings: JSON.parse(fs.readFileSync(path.join(process.cwd(), 'site/i18n/en.json'), 'utf8')),
+    uiMessages: en
+  });
   const htmlFiles = [
     'src/popup/popup.html',
-    'src/studio/studio.html',
-    'site/extract/index.html'
+    'src/studio/studio.html'
   ];
   const missing = [];
-  for (const rel of htmlFiles) {
-    const html = fs.readFileSync(path.join(process.cwd(), rel), 'utf8');
+  for (const html of [...htmlFiles.map((rel) => fs.readFileSync(path.join(process.cwd(), rel), 'utf8')), extractHtml]) {
     for (const match of html.matchAll(/data-i18n(?:-[a-z]+)?="([^"]+)"/g)) {
       const key = match[1];
       const value = key.split('.').reduce((acc, part) => (acc && acc[part] !== undefined ? acc[part] : undefined), en);

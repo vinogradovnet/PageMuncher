@@ -18,7 +18,6 @@
     "openStudio": "Avaa OCR Studio",
     "heroTitle": "Sinun sivusi.<br><em>Sinun tekstisi.</em>",
     "heroCopy": "Muuta verkkolukijat, kuvakaappaukset ja EPUB-tiedostot siistiksi, haettavaksi tekstiksi. PageMuncher suorittaa OCR:n selaimessasi, ei kenenkään muun palvelimella.",
-    "download": "Lataa laajennus",
     "tryDemo": "Katso sivun tunnistamista",
     "edgeBadgeAlt": "Hanki Microsoft Edgestä",
     "edgeStoreNote": "Nyt Microsoft Edge Add-onsissa: asennus yhdellä napsautuksella, ilman kehittäjätilaa.",
@@ -78,7 +77,7 @@
     "compareIntro": "TextMuncher on monipuolinen verkkosovellus, jossa on ilmainen taso ja maksullisia suunnitelmia. PageMuncher valitsee toisen tien: tietokoneellasi toimivan laajennuksen ilman sivurajoja tai tiliä.",
     "scrollHint": "Pyyhkäise vertailuun →",
     "tableLabel": "Ominaisuusvertailu; vieritä pienellä näytöllä vaakasuunnassa",
-    "compareCaption": "Vertailu perustuu julkiseen PageMuncherin README-tiedostoon, versio 1.1.1. Tuotetiedot voivat muuttua.",
+    "compareCaption": "Vertailu perustuu julkiseen PageMuncherin README-tiedostoon, versio 1.1.6. Tuotetiedot voivat muuttua.",
     "feature": "Ominaisuus",
     "rowLimit": "Sivuraja",
     "tmLimit": "30 sivua ilmaiseksi; Pro 9,99 USD/kuukausi tai 48 USD/vuosi",
@@ -159,7 +158,8 @@
     "fairUse": "Kohtuullinen käyttö",
     "legalNote": "Käytä vain materiaalia, johon sinulla on kopiointioikeus. PageMuncher ei ohita DRM:ää. Ei yhteyttä Amazoniin, Googleen tai OverDriveen. Ohjelma toimitetaan ”sellaisenaan”; katso {termsLink}.",
     "footerLocal": "Rakennettu selaimesi varten. Säilytetty laitteellasi.",
-    "installManualTitle": "Manuaalinen asennus kaikille Chromium-selaimille"
+    "installManualTitle": "Manuaalinen asennus kaikille Chromium-selaimille",
+    "otherBrowsers": "Muut selaimet: lataa ZIP"
   },
   "extract": {
     "title": "PageMuncher Extract — ilmainen paikallinen OCR sekä EPUB- ja PDF-vienti",

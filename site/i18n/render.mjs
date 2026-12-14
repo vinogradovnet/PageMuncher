@@ -1,5 +1,5 @@
 // Build-time static HTML and sitemap renderer for all 18 PageMuncher locales.
-import { SITE_LOCALES, SITE_PAGES, localePath, localeUrl, EDGE_ADDONS_URL } from './config.mjs';
+import { SITE_LOCALES, SITE_PAGES, SITE_ORIGIN, localePath, localeUrl, EDGE_ADDONS_URL } from './config.mjs';
 import { SUPPORTED_LOCALES } from '../../src/shared/i18n.js';
 
 const GITHUB_URL = 'https://github.com/vinogradovnet/PageMuncher';
@@ -110,6 +110,11 @@ export function renderHomePage({ locale, strings, homeCss, appVersion }) {
 <meta name="description" content="${escapeHtml(h.description)}">
 <meta property="og:title" content="${escapeHtml(h.title)}">
 <meta name="twitter:card" content="summary">
+<meta property="og:image" content="${SITE_ORIGIN}/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${escapeHtml(h.title.replace(/<[^>]+>/g, ''))}">
+<meta name="twitter:image" content="${SITE_ORIGIN}/og-image.png">
 <script type="application/ld+json">${structuredData}</script>
 <meta property="og:description" content="${escapeHtml(h.description)}">
 <meta property="og:type" content="website">
@@ -149,13 +154,10 @@ ${homeCss.trim()}
       <h1>${h.heroTitle}</h1>
       <p class="hero-copy">${escapeHtml(h.heroCopy)}</p>
       <div class="hero-actions">
-        <a class="button" href="${GITHUB_URL}/releases"><span>${escapeHtml(h.download)}</span> <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="button" href="${EDGE_ADDONS_URL}"><span>${escapeHtml(h.edgeBadgeAlt)}</span> <span class="arrow" aria-hidden="true">→</span></a>
         <a class="button secondary" href="#demo">${escapeHtml(h.tryDemo)}</a>
       </div>
-      <div class="store-callout">
-        ${edgeBadge(locale, h.edgeBadgeAlt)}
-        <p class="store-copy">${escapeHtml(h.edgeStoreNote)}</p>
-      </div>
+      <p class="store-copy">${escapeHtml(h.edgeStoreNote)} <a class="text-link" href="${GITHUB_URL}/releases">${escapeHtml(h.otherBrowsers)}</a></p>
       <a class="hero-source" href="${GITHUB_URL}"><span>${escapeHtml(h.heroSource)}</span> <span aria-hidden="true">↗</span></a>
       <p class="fine">${escapeHtml(h.heroFine)}</p>
       <div class="hero-proof"><span>${escapeHtml(h.proofOffline)}</span><span>${escapeHtml(h.proofFormats)}</span><span>${escapeHtml(h.proofLicense)}</span></div>

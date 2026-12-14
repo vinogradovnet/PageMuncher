@@ -18,7 +18,6 @@
     "openStudio": "Atvērt OCR Studio",
     "heroTitle": "Tavas lapas.<br><em>Tavs teksts.</em>",
     "heroCopy": "Pārvērti tīmekļa lasītājus, ekrānuzņēmumus un EPUB failus par tīru, meklējamu tekstu. PageMuncher veic OCR tavā pārlūkā, nevis kāda cita serverī.",
-    "download": "Lejupielādēt paplašinājumu",
     "tryDemo": "Skatīt lapas atpazīšanu",
     "edgeBadgeAlt": "Iegūt no Microsoft Edge",
     "edgeStoreNote": "Tagad Microsoft Edge Add-ons: instalēšana ar vienu klikšķi, bez izstrādātāja režīma.",
@@ -78,7 +77,7 @@
     "compareIntro": "TextMuncher ir funkcionāla tīmekļa lietotne ar bezmaksas plānu un maksas abonementiem. PageMuncher izvēlas citu ceļu: paplašinājums tavā datorā bez lapu limita un konta.",
     "scrollHint": "Velc, lai salīdzinātu →",
     "tableLabel": "Funkciju salīdzinājums; uz maziem ekrāniem ritini horizontāli",
-    "compareCaption": "Salīdzinājums balstīts uz publisko PageMuncher README, versija 1.1.1. Produktu detalizētā informācija var mainīties.",
+    "compareCaption": "Salīdzinājums balstīts uz publisko PageMuncher README, versija 1.1.6. Produktu detalizētā informācija var mainīties.",
     "feature": "Iespēja",
     "rowLimit": "Lapu limits",
     "tmLimit": "30 lapas bez maksas; Pro $9.99/mēnesī vai $48/gadā",
@@ -159,7 +158,8 @@
     "fairUse": "Godīga lietošana",
     "legalNote": "Izmanto tikai materiālus, kuru kopēšanai tev ir tiesības. PageMuncher neapļauj DRM. Nav saistība ar Amazon, Google vai OverDrive. Programmatūra tiek sniegta „tāda, kāda ir”; skati {termsLink}.",
     "footerLocal": "Radīts tavam pārlūkam. Glabāts tavā ierīcē.",
-    "installManualTitle": "Manuālā instalācija jebkurā Chromium pārlūkprogrammā"
+    "installManualTitle": "Manuālā instalācija jebkurā Chromium pārlūkprogrammā",
+    "otherBrowsers": "Citas pārlūkprogrammas: lejupielādēt ZIP"
   },
   "extract": {
     "title": "PageMuncher Extract — bezmaksas lokāls OCR, EPUB un PDF eksports",

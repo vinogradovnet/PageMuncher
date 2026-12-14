@@ -18,7 +18,6 @@
     "openStudio": "Abrir OCR Studio",
     "heroTitle": "Tus páginas.<br><em>Tu texto.</em>",
     "heroCopy": "Convierte lectores web, capturas de pantalla y archivos EPUB en texto limpio y con búsqueda de texto. PageMuncher ejecuta OCR en tu navegador, no en el servidor de otra persona.",
-    "download": "Descargar la extensión",
     "tryDemo": "Ver cómo reconoce una página",
     "edgeBadgeAlt": "Obtener en Microsoft Edge",
     "edgeStoreNote": "Ahora en Microsoft Edge Add-ons: instalación en un clic, sin modo de desarrollador.",
@@ -78,7 +77,7 @@
     "compareIntro": "TextMuncher es una aplicación web capaz con un plan gratuito y planes de pago. PageMuncher toma otro camino: una extensión que funciona en tu ordenador, sin límite de páginas ni cuenta.",
     "scrollHint": "Desliza para comparar →",
     "tableLabel": "Comparación de funciones; desplázate horizontalmente en pantallas pequeñas",
-    "compareCaption": "Comparación basada en el README público de PageMuncher, versión 1.1.1. Los detalles de los productos pueden cambiar.",
+    "compareCaption": "Comparación basada en el README público de PageMuncher, versión 1.1.6. Los detalles de los productos pueden cambiar.",
     "feature": "Característica",
     "rowLimit": "Límite de páginas",
     "tmLimit": "30 páginas gratis; Pro $9.99/mes o $48/año",
@@ -159,7 +158,8 @@
     "fairUse": "Uso justo",
     "legalNote": "Usa solo material que tengas derecho a copiar. PageMuncher no elude DRM. Sin afiliación con Amazon, Google ni OverDrive. El software se proporciona «tal cual»; consulta {termsLink}.",
     "footerLocal": "Creado para tu navegador. Guardado en tu dispositivo.",
-    "installManualTitle": "Instalación manual para cualquier navegador Chromium"
+    "installManualTitle": "Instalación manual para cualquier navegador Chromium",
+    "otherBrowsers": "Otros navegadores: descargar el ZIP"
   },
   "extract": {
     "title": "PageMuncher Extract — OCR local gratuito, exportación EPUB y PDF",
