@@ -20,7 +20,7 @@
     "heroCopy": "Maak van webreaders, screenshots en EPUB-bestanden schone, doorzoekbare tekst. PageMuncher voert OCR uit in je browser, niet op de server van iemand anders.",
     "tryDemo": "Bekijk hoe een pagina wordt herkend",
     "edgeBadgeAlt": "Downloaden via Microsoft Edge",
-    "edgeStoreNote": "Nu in Microsoft Edge Add-ons: installeren met één klik, zonder ontwikkelaarsmodus.",
+    "edgeStoreNote": "Microsoft Edge: installeren met één klik in de officiële winkel.",
     "heroSource": "Bekijk de broncode op GitHub",
     "heroFine": "Chrome, Edge, Brave en Arc. Geen account. Geen paginateller.",
     "proofOffline": "Standaard offline",
@@ -159,7 +159,8 @@
     "legalNote": "Gebruik alleen materiaal dat je mag kopiëren. PageMuncher omzeilt geen DRM. Geen banden met Amazon, Google of OverDrive. De software wordt “as is” geleverd; zie de {termsLink}.",
     "footerLocal": "Gemaakt voor je browser. Bewaard op je apparaat.",
     "installManualTitle": "Handmatige installatie voor elke Chromium-browser",
-    "otherBrowsers": "Andere browsers: download de ZIP"
+    "otherBrowsers": "Chrome, Brave, Arc of Vivaldi:",
+    "installStepsLink": "bekijk de installatiestappen"
   },
   "extract": {
     "title": "PageMuncher Extract — gratis lokale OCR, EPUB- en PDF-export",

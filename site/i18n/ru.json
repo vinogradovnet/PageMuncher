@@ -20,7 +20,7 @@
     "heroCopy": "Превращай веб-читалки, скриншоты и EPUB в чистый поисковый текст. PageMuncher выполняет OCR в твоём браузере, а не на чужом сервере.",
     "tryDemo": "Посмотреть распознавание",
     "edgeBadgeAlt": "Скачать в Microsoft Edge",
-    "edgeStoreNote": "Теперь в Microsoft Edge Add-ons: установка в один клик, без режима разработчика.",
+    "edgeStoreNote": "Microsoft Edge: установка в один клик из официального магазина.",
     "heroSource": "Исходный код на GitHub",
     "heroFine": "Chrome, Edge, Brave и Arc. Без аккаунта. Без счётчика страниц.",
     "proofOffline": "Офлайн по умолчанию",
@@ -159,7 +159,8 @@
     "legalNote": "Используй только материалы, которые имеешь право копировать. PageMuncher не обходит DRM. Не связан с Amazon, Google или OverDrive. Программа предоставляется «как есть»; см. {termsLink}.",
     "footerLocal": "Создано для браузера. Хранится на устройстве.",
     "installManualTitle": "Ручная установка в любой браузер на базе Chromium",
-    "otherBrowsers": "Другие браузеры: скачать ZIP"
+    "otherBrowsers": "Chrome, Brave, Arc или Vivaldi:",
+    "installStepsLink": "смотри инструкцию по установке"
   },
   "extract": {
     "title": "PageMuncher Extract — бесплатный локальный OCR, EPUB и экспорт PDF",

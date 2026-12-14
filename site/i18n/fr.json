@@ -20,7 +20,7 @@
     "heroCopy": "Transforme des lecteurs web, des captures d’écran et des fichiers EPUB en texte propre et consultable. PageMuncher exécute l’OCR dans ton navigateur, pas sur le serveur de quelqu’un d’autre.",
     "tryDemo": "Voir la reconnaissance d’une page",
     "edgeBadgeAlt": "Obtenir depuis Microsoft Edge",
-    "edgeStoreNote": "Maintenant dans Microsoft Edge Add-ons : installation en un clic, sans mode développeur.",
+    "edgeStoreNote": "Microsoft Edge : installation en un clic depuis le magasin officiel.",
     "heroSource": "Voir le code source sur GitHub",
     "heroFine": "Chrome, Edge, Brave et Arc. Sans compte. Sans compteur de pages.",
     "proofOffline": "Hors ligne par défaut",
@@ -159,7 +159,8 @@
     "legalNote": "Utilise uniquement des contenus que tu as le droit de copier. PageMuncher ne contourne pas les DRM. Aucune affiliation avec Amazon, Google ou OverDrive. Le logiciel est fourni « en l’état » ; voir {termsLink}.",
     "footerLocal": "Conçu pour ton navigateur. Conservé sur ton appareil.",
     "installManualTitle": "Installation manuelle pour tout navigateur Chromium",
-    "otherBrowsers": "Autres navigateurs : télécharger le ZIP"
+    "otherBrowsers": "Chrome, Brave, Arc ou Vivaldi :",
+    "installStepsLink": "voir les étapes d’installation"
   },
   "extract": {
     "title": "PageMuncher Extract — OCR local gratuit, export EPUB et PDF",

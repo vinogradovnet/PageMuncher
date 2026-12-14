@@ -20,7 +20,7 @@
     "heroCopy": "Web okuyucularını, ekran görüntülerini ve EPUB dosyalarını temiz, aranabilir metne dönüştürün. PageMuncher, OCR işlemini başkasının sunucusunda değil, tarayıcınızda çalıştırır.",
     "tryDemo": "Bir sayfanın tanınmasını izleyin",
     "edgeBadgeAlt": "Microsoft Edge'den edinin",
-    "edgeStoreNote": "Artık Microsoft Edge Add-ons'ta: tek tıkla kurulum, geliştirici modu olmadan.",
+    "edgeStoreNote": "Microsoft Edge: resmi mağazadan tek tıkla kurulum.",
     "heroSource": "Kaynak kodu GitHub'da görüntüleyin",
     "heroFine": "Chrome, Edge, Brave ve Arc. Hesap yok. Sayfa sayacı yok.",
     "proofOffline": "Varsayılan olarak çevrimdışı",
@@ -159,7 +159,8 @@
     "legalNote": "Yalnızca kopyalama hakkına sahip olduğunuz materyalleri kullanın. PageMuncher DRM'yi atlamaz. Amazon, Google veya OverDrive ile bağlantılı değildir. Yazılım ”olduğu gibi” sağlanır; {termsLink} bölümüne bakın.",
     "footerLocal": "Tarayıcınız için geliştirildi. Cihazınızda saklandı.",
     "installManualTitle": "Her Chromium tarayıcısı için manuel kurulum",
-    "otherBrowsers": "Diğer tarayıcılar: ZIP'i indir"
+    "otherBrowsers": "Chrome, Brave, Arc veya Vivaldi:",
+    "installStepsLink": "kurulum adımlarına bak"
   },
   "extract": {
     "title": "PageMuncher Extract — ücretsiz yerel OCR, EPUB ve PDF dışa aktarma",

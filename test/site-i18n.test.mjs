@@ -157,6 +157,10 @@ test('home pages link Install, put the store first, and carry machine-readable m
     assert.ok(home.includes(`<a class="edge-badge hero-badge" href="${EDGE_ADDONS_URL}">`), `Hero must use the official store badge for ${loc.code}`);
     assert.ok(!home.includes(`<a class="button" href="${EDGE_ADDONS_URL}">`), `Hero must not use a home-made store button for ${loc.code}`);
     assert.ok(!home.includes('class="store-callout"'), `Redundant hero badge callout must be gone for ${loc.code}`);
+    const heroNote = home.match(/<p class="store-copy">([\s\S]*?)<\/p>/);
+    assert.ok(heroNote, `Missing hero store note for ${loc.code}`);
+    assert.ok(heroNote[1].includes(`<a class="text-link" href="#install">${escapeHtml(strings.home.installStepsLink)}`), `Hero note must link the Installation section for ${loc.code}`);
+    assert.ok(!heroNote[1].includes('/releases'), `Hero note must not send users straight to the ZIP for ${loc.code}`);
     assert.ok(home.includes(strings.home.compareCaption) && strings.home.compareCaption.includes('1.1.6'), `Compare caption must cite README 1.1.6 for ${loc.code}`);
   }
 });

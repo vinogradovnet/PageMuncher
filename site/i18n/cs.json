@@ -20,7 +20,7 @@
     "heroCopy": "Proměňte webové čtečky, snímky obrazovky a soubory EPUB v čistý, prohledávatelný text. PageMuncher provádí OCR ve vašem prohlížeči, nikoli na cizím serveru.",
     "tryDemo": "Prohlédnout rozpoznání stránky",
     "edgeBadgeAlt": "Získat z Microsoft Edge",
-    "edgeStoreNote": "Nyní v Microsoft Edge Add-ons: instalace jedním kliknutím, bez režimu vývojáře.",
+    "edgeStoreNote": "Microsoft Edge: instalace jedním kliknutím z oficiálního obchodu.",
     "heroSource": "Zobrazit zdrojový kód na GitHub",
     "heroFine": "Chrome, Edge, Brave a Arc. Bez účtu. Bez počítadla stránek.",
     "proofOffline": "Ve výchozím stavu offline",
@@ -159,7 +159,8 @@
     "legalNote": "Používejte pouze materiál, který máte právo kopírovat. PageMuncher neobchází DRM. Není spojen se společnostmi Amazon, Google ani OverDrive. Software je poskytován „tak, jak je“; viz {termsLink}.",
     "footerLocal": "Vytvořeno pro váš prohlížeč. Uchováno na vašem zařízení.",
     "installManualTitle": "Ruční instalace pro jakýkoli prohlížeč Chromium",
-    "otherBrowsers": "Ostatní prohlížeče: stáhnout ZIP"
+    "otherBrowsers": "Chrome, Brave, Arc nebo Vivaldi:",
+    "installStepsLink": "viz postup instalace"
   },
   "extract": {
     "title": "PageMuncher Extract — bezplatné lokální OCR a export EPUB a PDF",

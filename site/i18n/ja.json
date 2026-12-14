@@ -20,7 +20,7 @@
     "heroCopy": "Web リーダー、スクリーンショット、EPUB ファイルを、きれいで検索可能なテキストに変換します。PageMuncher は OCR を他人のサーバーではなく、ブラウザー内で実行します。",
     "tryDemo": "ページ認識を試す",
     "edgeBadgeAlt": "Microsoft Edge で入手",
-    "edgeStoreNote": "Microsoft Edge Add-ons で提供開始。ワンクリックでインストール、開発者モードは不要です。",
+    "edgeStoreNote": "Microsoft Edge: 公式ストアからワンクリックでインストール。",
     "heroSource": "GitHub でソースコードを見る",
     "heroFine": "Chrome、Edge、Brave、Arc。アカウント不要。ページ数のカウントなし。",
     "proofOffline": "既定ではオフライン動作",
@@ -159,7 +159,8 @@
     "legalNote": "コピーする権利のある素材のみを使用してください。PageMuncher は DRM を回避しません。Amazon、Google、OverDrive とは提携していません。ソフトウェアは「現状のまま」提供されます。{termsLink}をご覧ください。",
     "footerLocal": "ブラウザーのために構築。デバイス上に保管。",
     "installManualTitle": "すべての Chromium ブラウザ向けの手動インストール",
-    "otherBrowsers": "他のブラウザ: ZIP をダウンロード"
+    "otherBrowsers": "Chrome、Brave、Arc、Vivaldi の場合:",
+    "installStepsLink": "インストール手順を見る"
   },
   "extract": {
     "title": "PageMuncher Extract — 無料のローカル OCR、EPUB・PDF エクスポート",

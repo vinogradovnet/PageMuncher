@@ -20,7 +20,7 @@
     "heroCopy": "Lav webbaserede læsere, skærmbilleder og EPUB-filer om til ren, søgbar tekst. PageMuncher kører OCR i din browser, ikke på en andens server.",
     "tryDemo": "Se genkendelsen af en side",
     "edgeBadgeAlt": "Hent fra Microsoft Edge",
-    "edgeStoreNote": "Nu i Microsoft Edge Add-ons: installation med ét klik, uden udviklertilstand.",
+    "edgeStoreNote": "Microsoft Edge: installér med ét klik fra den officielle butik.",
     "heroSource": "Se kildekoden på GitHub",
     "heroFine": "Chrome, Edge, Brave og Arc. Ingen konto. Ingen sidtæller.",
     "proofOffline": "Offline som standard",
@@ -159,7 +159,8 @@
     "legalNote": "Brug kun materiale, du har ret til at kopiere. PageMuncher omgår ikke DRM. Ikke tilknyttet Amazon, Google eller OverDrive. Softwaren leveres ”som den er”; se {termsLink}.",
     "footerLocal": "Bygget til din browser. Opbevaret på din enhed.",
     "installManualTitle": "Manuel installation til enhver Chromium-browser",
-    "otherBrowsers": "Andre browsere: download ZIP"
+    "otherBrowsers": "Chrome, Brave, Arc eller Vivaldi:",
+    "installStepsLink": "se installationstrinnene"
   },
   "extract": {
     "title": "PageMuncher Extract — gratis lokal OCR samt eksport af EPUB og PDF",

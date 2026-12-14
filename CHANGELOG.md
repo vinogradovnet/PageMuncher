@@ -11,7 +11,7 @@ All notable changes to PageMuncher are documented in this file.
 - Installation section reworked: the Microsoft Edge Add-ons store is now the first option, the manual ZIP steps follow under their own heading, and the build-from-source link points to the matching README section on GitHub.
 - `llms.txt` for agents, `SoftwareApplication` JSON-LD and a Twitter card on every home page; meta descriptions now mention Microsoft Edge and Chromium and stay within 160 characters.
 - Tests for the navigation link, section order, GitHub build link, JSON-LD and `llms.txt`.
-- Hero primary action is now the official Microsoft Edge Add-ons badge (localized, loaded with high priority); the old callout was replaced by a short note with a link to the release ZIP for other browsers.
+- Hero primary action is now the official Microsoft Edge Add-ons badge (localized, loaded with high priority); the note under it now says Microsoft Edge installs in one click and sends Chrome, Brave, Arc and Vivaldi users to the Installation section instead of straight to the ZIP.
 - Open Graph preview image (`og-image.png`, 1200×630) and `twitter:image` on every home page.
 - Comparison caption now cites README version 1.1.6 (rows re-checked against the README and TextMuncher pricing on 2026-12-14).
 - Removed the unused legacy templates `site/index.html`, `site/privacy/index.html`, `site/terms/index.html`, `site/extract/index.html` and `site/sitemap.xml`; tests now check the rendered pages instead.

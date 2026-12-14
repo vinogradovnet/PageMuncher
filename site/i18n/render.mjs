@@ -159,7 +159,7 @@ ${homeCss.trim()}
         ${edgeBadge(locale, h.edgeBadgeAlt, { eager: true, extraClass: 'hero-badge' })}
         <a class="button secondary" href="#demo">${escapeHtml(h.tryDemo)}</a>
       </div>
-      <p class="store-copy">${escapeHtml(h.edgeStoreNote)} <a class="text-link" href="${GITHUB_URL}/releases">${escapeHtml(h.otherBrowsers)}</a></p>
+      <p class="store-copy">${escapeHtml(h.edgeStoreNote)}<br>${escapeHtml(h.otherBrowsers)} <a class="text-link" href="#install">${escapeHtml(h.installStepsLink)} <span aria-hidden="true">↓</span></a></p>
       <a class="hero-source" href="${GITHUB_URL}"><span>${escapeHtml(h.heroSource)}</span> <span aria-hidden="true">↗</span></a>
       <p class="fine">${escapeHtml(h.heroFine)}</p>
       <div class="hero-proof"><span>${escapeHtml(h.proofOffline)}</span><span>${escapeHtml(h.proofFormats)}</span><span>${escapeHtml(h.proofLicense)}</span></div>

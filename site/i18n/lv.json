@@ -20,7 +20,7 @@
     "heroCopy": "Pārvērti tīmekļa lasītājus, ekrānuzņēmumus un EPUB failus par tīru, meklējamu tekstu. PageMuncher veic OCR tavā pārlūkā, nevis kāda cita serverī.",
     "tryDemo": "Skatīt lapas atpazīšanu",
     "edgeBadgeAlt": "Iegūt no Microsoft Edge",
-    "edgeStoreNote": "Tagad Microsoft Edge Add-ons: instalēšana ar vienu klikšķi, bez izstrādātāja režīma.",
+    "edgeStoreNote": "Microsoft Edge: instalācija ar vienu klikšķi no oficiālā veikala.",
     "heroSource": "Skatīt pirmkodu GitHub",
     "heroFine": "Chrome, Edge, Brave un Arc. Bez konta. Bez lapu skaitītāja.",
     "proofOffline": "Pēc noklusējuma darbojas bezsaistē",
@@ -159,7 +159,8 @@
     "legalNote": "Izmanto tikai materiālus, kuru kopēšanai tev ir tiesības. PageMuncher neapļauj DRM. Nav saistība ar Amazon, Google vai OverDrive. Programmatūra tiek sniegta „tāda, kāda ir”; skati {termsLink}.",
     "footerLocal": "Radīts tavam pārlūkam. Glabāts tavā ierīcē.",
     "installManualTitle": "Manuālā instalācija jebkurā Chromium pārlūkprogrammā",
-    "otherBrowsers": "Citas pārlūkprogrammas: lejupielādēt ZIP"
+    "otherBrowsers": "Chrome, Brave, Arc vai Vivaldi:",
+    "installStepsLink": "skaties instalēšanas soļus"
   },
   "extract": {
     "title": "PageMuncher Extract — bezmaksas lokāls OCR, EPUB un PDF eksports",

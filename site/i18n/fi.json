@@ -20,7 +20,7 @@
     "heroCopy": "Muuta verkkolukijat, kuvakaappaukset ja EPUB-tiedostot siistiksi, haettavaksi tekstiksi. PageMuncher suorittaa OCR:n selaimessasi, ei kenenkään muun palvelimella.",
     "tryDemo": "Katso sivun tunnistamista",
     "edgeBadgeAlt": "Hanki Microsoft Edgestä",
-    "edgeStoreNote": "Nyt Microsoft Edge Add-onsissa: asennus yhdellä napsautuksella, ilman kehittäjätilaa.",
+    "edgeStoreNote": "Microsoft Edge: asennus yhdellä napsautuksella virallisesta kaupasta.",
     "heroSource": "Tarkastele lähdekoodia GitHubissa",
     "heroFine": "Chrome, Edge, Brave ja Arc. Ei tiliä. Ei sivulaskuria.",
     "proofOffline": "Toimii oletuksena offline-tilassa",
@@ -159,7 +159,8 @@
     "legalNote": "Käytä vain materiaalia, johon sinulla on kopiointioikeus. PageMuncher ei ohita DRM:ää. Ei yhteyttä Amazoniin, Googleen tai OverDriveen. Ohjelma toimitetaan ”sellaisenaan”; katso {termsLink}.",
     "footerLocal": "Rakennettu selaimesi varten. Säilytetty laitteellasi.",
     "installManualTitle": "Manuaalinen asennus kaikille Chromium-selaimille",
-    "otherBrowsers": "Muut selaimet: lataa ZIP"
+    "otherBrowsers": "Chrome, Brave, Arc tai Vivaldi:",
+    "installStepsLink": "katso asennusohjeet"
   },
   "extract": {
     "title": "PageMuncher Extract — ilmainen paikallinen OCR sekä EPUB- ja PDF-vienti",
