@@ -1,5 +1,5 @@
 // Build-time static HTML and sitemap renderer for all 18 PageMuncher locales.
-import { SITE_LOCALES, SITE_PAGES, SITE_ORIGIN, localePath, localeUrl, EDGE_ADDONS_URL } from './config.mjs';
+import { SITE_LOCALES, SITE_PAGES, SITE_ORIGIN, BING_SITE_VERIFICATION, localePath, localeUrl, EDGE_ADDONS_URL } from './config.mjs';
 import { SUPPORTED_LOCALES } from '../../src/shared/i18n.js';
 
 const GITHUB_URL = 'https://github.com/vinogradovnet/PageMuncher';
@@ -121,6 +121,7 @@ export function renderHomePage({ locale, strings, homeCss, appVersion }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f6f3ec">
 <meta name="description" content="${escapeHtml(h.description)}">
+<meta name="msvalidate.01" content="${BING_SITE_VERIFICATION}">
 <meta property="og:title" content="${escapeHtml(h.title)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:site_name" content="PageMuncher">

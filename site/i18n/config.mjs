@@ -1,6 +1,9 @@
 // Canonical site locale metadata shared by the static site builder, renderer, and tests.
 export const SITE_ORIGIN = 'https://pagemuncher.org';
 
+// Bing Webmaster Tools site ownership verification (public token, must stay in <head>).
+export const BING_SITE_VERIFICATION = 'BD0BB3C4A760A3E0BA64A58260C46B80';
+
 // Microsoft Edge Add-ons product detail page (publisher PageMuncher).
 export const EDGE_ADDONS_URL =
   'https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll';

@@ -153,6 +153,7 @@ test('home pages link Install, put the store first, and carry machine-readable m
     assert.equal(data.inLanguage, loc.code);
     assert.equal(data.offers.price, '0');
     assert.ok(home.includes('<meta name="twitter:card" content="summary_large_image">'), `Large Twitter card for ${loc.code}`);
+    assert.ok(home.includes('<meta name="msvalidate.01" content="BD0BB3C4A760A3E0BA64A58260C46B80">'), `Bing verification tag for ${loc.code}`);
     assert.ok(home.includes('<meta property="og:site_name" content="PageMuncher">'), `og:site_name for ${loc.code}`);
     assert.ok(/OCR/.test(strings.home.title) && strings.home.title.length <= 62, `Title must name OCR and fit 62 chars for ${loc.code}`);
     assert.ok(home.includes(`<span class="hero-kicker mono">${escapeHtml(strings.home.heroKicker)}</span>`), `H1 must start with the descriptive kicker for ${loc.code}`);
