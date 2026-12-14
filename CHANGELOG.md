@@ -4,6 +4,10 @@ All notable changes to PageMuncher are documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- `docs/MICROSOFT_EDGE_ADDONS.md`: the permission justification no longer claims a `downloads` permission.
+- New test: every permission in the manifest must be backed by an API call in `src/`, and `chrome.downloads` must stay out of both.
+
 ## [1.1.7] - 2026-12-14
 
 ### Fixed

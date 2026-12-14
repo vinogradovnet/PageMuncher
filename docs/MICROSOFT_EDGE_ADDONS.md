@@ -43,7 +43,7 @@ Choose **Individual** for an unincorporated developer or **Company** for a regis
 - **storage and unlimitedStorage:** Save the interface language, locally processed books, page images, OCR results, and optional Vision settings in browser storage. Images and OCR output can exceed the default storage quota.
 - **activeTab:** Request temporary access to the active reader tab when the user opens the popup and starts capture, so PageMuncher can read the current page title and detect the reader.
 - **scripting:** Inject the bundled capture script into the active tab after the user explicitly starts capture, including Universal mode on a reader the user has granted access to.
-- **downloads:** Save user-requested TXT, Markdown, searchable PDF, and ZIP exports to the browser's download location.
+- **No `downloads` permission:** exports (TXT, Markdown, searchable PDF, ZIP) are saved through a download link on a blob URL, so the extension does not request `downloads`.
 - **host_permissions for regional read.amazon.com domains:** Detect and capture pages in Kindle Cloud Reader only when the user starts the optional capture flow. PageMuncher does not bypass DRM, download protected book files, or access the user's Amazon account.
 - **optional_host_permissions for https://*/*, localhost, and 127.0.0.1:** Enable Universal mode on another reader only after the user grants access. Localhost and loopback permissions support optional local Ollama or other user-controlled Vision endpoints; no background request is made to these hosts.
 
