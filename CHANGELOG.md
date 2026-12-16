@@ -4,6 +4,16 @@ All notable changes to PageMuncher are documented in this file.
 
 ## [Unreleased]
 
+## [1.1.8] - 2026-12-16
+
+### Fixed
+- Chrome Web Store rejected v1.1.7 (violation Blue Argon: remotely hosted code in a Manifest V3 item). The bundle carried the tesseract.js default `workerPath` on jsDelivr, and the prebuilt worker carried the default `corePath` on jsDelivr. Neither was used at runtime, but both are removed at build time now: an esbuild plugin replaces the tesseract.js browser `defaultOptions` module, and the worker copy drops the `tesseract.js-core` URL. All scripts and WASM ship inside the package.
+- Language models that are not bundled (all except `eng` and `rus`) are still downloaded on demand from jsDelivr as `.traineddata` data files, which the Manifest V3 remote-code rules allow.
+
+### Added
+- `verify-cws.mjs` fails if the store package references remotely hosted code (`.js`, `.mjs`, `.wasm` URLs or CDN hosts); the only allowed CDN reference is the language-data base `@tesseract.js-data`.
+- New test `test/no-remote-code.test.mjs` checks the built extension the same way.
+
 ### Changed
 - `docs/MICROSOFT_EDGE_ADDONS.md`: the permission justification no longer claims a `downloads` permission.
 - New test: every permission in the manifest must be backed by an API call in `src/`, and `chrome.downloads` must stay out of both.

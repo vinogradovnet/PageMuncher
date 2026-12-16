@@ -119,6 +119,46 @@ function renderIconPng(size, inset = 0) {
   ]);
 }
 
+// Chrome Web Store (Blue Argon) rejects packages that contain URLs of remotely
+// hosted code, even dead defaults. tesseract.js ships a jsDelivr workerPath
+// default; replace that module with a local one. studio.js always passes
+// workerPath/corePath from vendor/tesseract.
+const TESSERACT_DEFAULTS_SHIM = `'use strict';
+const defaultOptions = require('../../constants/defaultOptions');
+module.exports = { ...defaultOptions, workerPath: '' };
+`;
+const noRemoteTesseractDefaults = {
+  name: 'no-remote-tesseract-defaults',
+  setup(b) {
+    b.onLoad({ filter: /tesseract\.js[\\/]src[\\/]worker[\\/]browser[\\/]defaultOptions\.js$/ }, (args) => {
+      const original = fs.readFileSync(args.path, 'utf8');
+      if (!original.includes('cdn.jsdelivr.net')) {
+        throw new Error(`tesseract.js defaultOptions changed, review the shim: ${args.path}`);
+      }
+      return { contents: TESSERACT_DEFAULTS_SHIM, loader: 'js', resolveDir: path.dirname(args.path) };
+    });
+  }
+};
+
+// Remove the remote-code default (tesseract.js-core on jsDelivr) from the prebuilt
+// Tesseract worker; studio.js always passes corePath from vendor/tesseract.
+// The language-data default (@tesseract.js-data, .traineddata files) stays: it is
+// data, not code, and is used for languages that are not bundled.
+// Fails the build if the expected strings change after a tesseract.js update.
+const WORKER_REMOTE_CODE_DEFAULT = '"https://cdn.jsdelivr.net/npm/tesseract.js-core@v"';
+const WORKER_LANG_DATA_DEFAULT = '"https://cdn.jsdelivr.net/npm/@tesseract.js-data/"';
+function stripWorkerCdnDefaults(source) {
+  const count = source.split(WORKER_REMOTE_CODE_DEFAULT).length - 1;
+  if (count !== 1) throw new Error(`Expected 1 occurrence of ${WORKER_REMOTE_CODE_DEFAULT} in tesseract worker, found ${count}`);
+  const out = source.replace(WORKER_REMOTE_CODE_DEFAULT, '""');
+  const leftovers = out.split('cdn.jsdelivr.net').length - 1;
+  const dataRefs = out.split(WORKER_LANG_DATA_DEFAULT).length - 1;
+  if (leftovers !== dataRefs || dataRefs !== 1) {
+    throw new Error(`tesseract worker: unexpected cdn.jsdelivr.net references (${leftovers}, language data ${dataRefs})`);
+  }
+  return out;
+}
+
 async function run() {
   fs.rmSync(OUT, { recursive: true, force: true });
   ensureDir(OUT);
@@ -149,7 +189,8 @@ async function run() {
     target: 'chrome120',
     outdir: OUT,
     entryNames: '[name]',
-    minify: false
+    minify: false,
+    plugins: [noRemoteTesseractDefaults]
   });
 
   // Rename service-worker.js -> background.js to match manifest.json
@@ -180,9 +221,10 @@ async function run() {
 
   // 4. Copy offline Tesseract.js worker + LSTM WASM cores + eng/rus traineddata
   const tessOut = path.join(OUT, 'vendor/tesseract');
-  copyFile(
-    path.join(ROOT, 'node_modules/tesseract.js/dist/worker.min.js'),
-    path.join(tessOut, 'worker.min.js')
+  ensureDir(tessOut);
+  fs.writeFileSync(
+    path.join(tessOut, 'worker.min.js'),
+    stripWorkerCdnDefaults(fs.readFileSync(path.join(ROOT, 'node_modules/tesseract.js/dist/worker.min.js'), 'utf8'))
   );
 
   // Note: .wasm.js files inline the WASM binary as base64, so standalone .wasm files are not needed.
