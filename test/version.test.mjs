@@ -42,8 +42,10 @@ test('installation instructions use a build-time version placeholder in every lo
 test('generated extension and website expose the manifest version when built', () => {
   const extensionJs = path.join(ROOT, 'dist/extension/studio.js');
   const siteJs = path.join(ROOT, 'dist/site/extract/studio.js');
-  if (!fs.existsSync(extensionJs) || !fs.existsSync(siteJs)) return;
-  for (const file of [extensionJs, siteJs, path.join(ROOT, 'dist/site/index.html')]) {
+  const indexHtml = path.join(ROOT, 'dist/site/index.html');
+  const files = [extensionJs, siteJs, indexHtml];
+  if (!files.every((f) => fs.existsSync(f))) return;
+  for (const file of files) {
     const content = fs.readFileSync(file, 'utf8');
     assert.ok(content.includes(manifest.version), `${file} must contain ${manifest.version}`);
   }
