@@ -95,7 +95,7 @@ PageMuncher — OCR & Text Extractor for Kindle & Web Readers. Ilmainen, OCR lai
 
 ### Vaihtoehto 1: Valmis ZIP (suositeltu)
 
-1. Lataa `pagemuncher-v1.1.6.zip`-tiedosto [Releases](../../../releases)-osiosta.
+1. Lataa `pagemuncher-v<version>.zip`-tiedosto [Releases](../../../releases)-osiosta.
 2. Pura se pysyvään kansioon (älä poista kansiota — Chrome lataa laajennuksen sieltä).
 3. Avaa `chrome://extensions/`.
 4. Ota **Kehittäjätila (Developer mode)** käyttöön oikeasta yläkulmasta.
@@ -114,7 +114,7 @@ npm test
 npm run pack
 ```
 
-Lataa `dist/extension/`-kansio osoitteessa `chrome://extensions/` kohdalla **Load unpacked**, tai jakele `dist/pagemuncher-v1.1.6.zip`.
+Lataa `dist/extension/`-kansio osoitteessa `chrome://extensions/` kohdalla **Load unpacked**, tai jakele `dist/pagemuncher-v<version>.zip`.
 
 ## Pika-aloitus
 

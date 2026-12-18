@@ -95,7 +95,7 @@ PageMuncher — OCR & Text Extractor for Kindle & Web Readers. Free, local OCR, 
 
 ### Option 1: Prebuilt ZIP (Manual Installation)
 
-1. Download `pagemuncher-v1.1.6.zip` from [Releases](../../releases).
+1. Download `pagemuncher-v<version>.zip` from [Releases](../../releases).
 2. Extract it to a permanent folder (do not delete this folder — Chrome loads the extension from it).
 3. Open `chrome://extensions/`.
 4. Enable **Developer mode** (top right).
@@ -114,7 +114,7 @@ npm test
 npm run pack
 ```
 
-Load `dist/extension/` in `chrome://extensions/` via **Load unpacked**, or distribute `dist/pagemuncher-v1.1.6.zip`.
+Load `dist/extension/` in `chrome://extensions/` via **Load unpacked**, or distribute `dist/pagemuncher-v<version>.zip`.
 
 ## Quick Start
 
