@@ -4,7 +4,7 @@
 
 **Мови:** [English](../README.md) · [Русский](README.ru.md) · [Latviešu](README.lv.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · **Українська** · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.no.md) · [Suomi](README.fi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md)
 
-[![Отримати в Microsoft Edge](../site/assets/edge-badge/uk.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+[![Доступно в Chrome Web Store](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd) [![Отримати в Microsoft Edge](../site/assets/edge-badge/uk.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
 
 [Історія змін](../CHANGELOG.md) · [Участь у розробці](../CONTRIBUTING.md) · [Ліцензії сторонніх компонентів](../THIRD_PARTY_NOTICES.md) · [Ліцензія (MIT)](../LICENSE)
 
@@ -80,6 +80,12 @@ PageMuncher — незалежний проєкт. Він не пов’язан
 - `optional_host_permissions` (`https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`) запитуються лише під час використання Універсального режиму вебчиталок або власного endpoint Vision API.
 
 ## Установлення (Chrome / Edge / Brave / Arc)
+
+### Встановлення з Chrome Web Store
+
+[![Доступно в Chrome Web Store](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd)
+
+Для Chrome, Brave, Arc, Vivaldi та інших браузерів на Chromium. Оновлення встановлюються автоматично.
 
 ### Встановлення з Microsoft Edge Add-ons
 

@@ -8,6 +8,10 @@ export const BING_SITE_VERIFICATION = 'BD0BB3C4A760A3E0BA64A58260C46B80';
 export const EDGE_ADDONS_URL =
   'https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll';
 
+// Chrome Web Store listing (item lmfhdhegccdaenkbejhcccnohbfemfcd).
+export const CHROME_WEB_STORE_URL =
+  'https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd';
+
 export const SITE_LOCALES = [
   { code: 'en', prefix: '', tesseract: 'en', localeFile: 'en', label: 'English', langFull: 'EN / Language', shortCode: 'EN', ogLocale: 'en_US' },
   { code: 'ru', prefix: 'ru', tesseract: 'ru', localeFile: 'rus', label: 'Русский', langFull: 'RU / Язык', shortCode: 'RU', ogLocale: 'ru_RU' },

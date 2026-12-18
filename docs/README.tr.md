@@ -4,7 +4,7 @@
 
 **Diller:** [English](../README.md) · [Русский](README.ru.md) · [Latviešu](README.lv.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Українська](README.uk.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.no.md) · [Suomi](README.fi.md) · **Türkçe** · [日本語](README.ja.md)
 
-[![Microsoft Edge'den edinin](../site/assets/edge-badge/tr.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+[![Chrome Web Store'da mevcut](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd) [![Microsoft Edge'den edinin](../site/assets/edge-badge/tr.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
 
 [Değişiklik Günlüğü](../CHANGELOG.md) · [Katkıda Bulunma](../CONTRIBUTING.md) · [Üçüncü Taraf Bildirimleri](../THIRD_PARTY_NOTICES.md) · [Lisans (MIT)](../LICENSE)
 
@@ -80,6 +80,12 @@ PageMuncher bağımsız bir projedir. Amazon, Google, OverDrive veya diğer site
 - `optional_host_permissions` (`https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`) yalnızca Evrensel Web Okuyucu modunu veya özel bir Vision API endpoint'i kullandığınızda istenir.
 
 ## Kurulum (Chrome / Edge / Brave / Arc)
+
+### Chrome Web Store'dan kurulum
+
+[![Chrome Web Store'da mevcut](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd)
+
+Chrome, Brave, Arc, Vivaldi ve diğer Chromium tarayıcıları için. Güncellemeler otomatik olarak yüklenir.
 
 ### Microsoft Edge Add-ons üzerinden kurulum
 

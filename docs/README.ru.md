@@ -4,7 +4,7 @@
 
 **Языки:** [English](../README.md) · **Русский** · [Latviešu](README.lv.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Українська](README.uk.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.no.md) · [Suomi](README.fi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md)
 
-[![Скачать в Microsoft Edge](../site/assets/edge-badge/ru.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+[![Доступно в Chrome Web Store](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd) [![Скачать в Microsoft Edge](../site/assets/edge-badge/ru.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
 
 [История изменений](../CHANGELOG.md) · [Участие в разработке](../CONTRIBUTING.md) · [Сторонние лицензии](../THIRD_PARTY_NOTICES.md) · [Лицензия (MIT)](../LICENSE)
 
@@ -81,17 +81,19 @@ PageMuncher — независимый проект. Он не связан с A
 
 ## Установка (Chrome / Edge / Brave / Arc)
 
+### Установка из Chrome Web Store
+
+[![Доступно в Chrome Web Store](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd)
+
+Для Chrome, Brave, Arc, Vivaldi и других браузеров на Chromium. Обновления ставятся автоматически.
+
 ### Установка из Microsoft Edge Add-ons
 
 [![Скачать в Microsoft Edge](../site/assets/edge-badge/ru.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
 
 PageMuncher — OCR & Text Extractor for Kindle & Web Readers. Бесплатно, OCR на устройстве, 18 языков, без аккаунта.
 
-### Вариант 1: Chrome Web Store
-
-Если расширение уже опубликовано и доступно в твоём регионе, установи его из официальной карточки Chrome Web Store. Тогда Chrome будет автоматически устанавливать обновления.
-
-### Вариант 2: Готовая сборка ZIP (ручная установка)
+### Вариант 1: Готовая сборка ZIP (ручная установка)
 
 1. Скачай `pagemuncher-v1.1.6.zip` из раздела [Releases](../../../releases).
 2. Распакуй архив в постоянную папку (не удаляй её — браузер читает расширение оттуда).

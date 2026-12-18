@@ -4,7 +4,7 @@
 
 **Kielet:** [English](../README.md) · [Русский](README.ru.md) · [Latviešu](README.lv.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Українська](README.uk.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.no.md) · **Suomi** · [Türkçe](README.tr.md) · [日本語](README.ja.md)
 
-[![Hanki Microsoft Edgestä](../site/assets/edge-badge/fi.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+[![Saatavilla Chrome Web Storesta](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd) [![Hanki Microsoft Edgestä](../site/assets/edge-badge/fi.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
 
 [Muutosloki](../CHANGELOG.md) · [Osallistuminen](../CONTRIBUTING.md) · [Kolmannen osapuolen ilmoitukset](../THIRD_PARTY_NOTICES.md) · [Lisenssi (MIT)](../LICENSE)
 
@@ -80,6 +80,12 @@ PageMuncher on riippumaton projekti. Sillä ei ole yhteyttä Amazoniin, Googleen
 - `optional_host_permissions` (`https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`) pyydetään vain, jos käytät yleistä verkkolukijatilaa tai mukautettua Vision API -endpointia.
 
 ## Asennus (Chrome / Edge / Brave / Arc)
+
+### Asenna Chrome Web Storesta
+
+[![Saatavilla Chrome Web Storesta](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd)
+
+Chromelle, Bravelle, Arcille, Vivaldille ja muille Chromium-selaimille. Päivitykset asentuvat automaattisesti.
 
 ### Asennus Microsoft Edge Add-onsista
 

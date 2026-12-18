@@ -125,7 +125,7 @@ test('home pages link Install, put the store first, and carry machine-readable m
   assert.ok(llms.includes('{version}'), 'llms.txt must keep the version placeholder for the build');
   assert.match(
     fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8'),
-    /### Option 3: Build from Source/,
+    /### Option 2: Build from Source/,
     'README build section must be reachable by the site link'
   );
 
@@ -139,7 +139,7 @@ test('home pages link Install, put the store first, and carry machine-readable m
     assert.ok(storeAt > 0 && stepsAt > storeAt, `Store install must come before manual steps for ${loc.code}`);
     assert.ok(home.includes(strings.home.installManualTitle), `Missing manual install heading for ${loc.code}`);
     assert.ok(
-      home.includes('href="https://github.com/vinogradovnet/PageMuncher#option-3-build-from-source"'),
+      home.includes('href="https://github.com/vinogradovnet/PageMuncher#option-2-build-from-source"'),
       `Build instructions link must point to GitHub for ${loc.code}`
     );
     assert.ok(!home.includes('href="#source"'), `Dead #source link must be gone for ${loc.code}`);

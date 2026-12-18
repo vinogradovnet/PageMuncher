@@ -4,7 +4,7 @@
 
 **Språk:** [English](../README.md) · [Русский](README.ru.md) · [Latviešu](README.lv.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Українська](README.uk.md) · **Svenska** · [Dansk](README.da.md) · [Norsk](README.no.md) · [Suomi](README.fi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md)
 
-[![Hämta från Microsoft Edge](../site/assets/edge-badge/sv.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+[![Finns i Chrome Web Store](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd) [![Hämta från Microsoft Edge](../site/assets/edge-badge/sv.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
 
 [Ändringslogg](../CHANGELOG.md) · [Bidra](../CONTRIBUTING.md) · [Tredjepartslicenser](../THIRD_PARTY_NOTICES.md) · [Licens (MIT)](../LICENSE)
 
@@ -80,6 +80,12 @@ PageMuncher är ett oberoende projekt. Det är inte knutet till, godkänt av ell
 - `optional_host_permissions` (`https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`) begärs endast om du använder Universellt läge för webbäs läsare eller en anpassad Vision API-endpoint.
 
 ## Installation (Chrome / Edge / Brave / Arc)
+
+### Installera från Chrome Web Store
+
+[![Finns i Chrome Web Store](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd)
+
+För Chrome, Brave, Arc, Vivaldi och andra Chromium-webbläsare. Uppdateringar installeras automatiskt.
 
 ### Installation från Microsoft Edge Add-ons
 

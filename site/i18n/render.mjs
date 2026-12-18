@@ -1,11 +1,19 @@
 // Build-time static HTML and sitemap renderer for all 18 PageMuncher locales.
-import { SITE_LOCALES, SITE_PAGES, SITE_ORIGIN, BING_SITE_VERIFICATION, localePath, localeUrl, EDGE_ADDONS_URL } from './config.mjs';
+import { SITE_LOCALES, SITE_PAGES, SITE_ORIGIN, BING_SITE_VERIFICATION, localePath, localeUrl, EDGE_ADDONS_URL, CHROME_WEB_STORE_URL } from './config.mjs';
 import { SUPPORTED_LOCALES } from '../../src/shared/i18n.js';
 
 const GITHUB_URL = 'https://github.com/vinogradovnet/PageMuncher';
 const GITHUB_SVG_18 = '<svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>';
 const GITHUB_SVG_16 = GITHUB_SVG_18.replace('width="18" height="18"', 'width="16" height="16"');
 const GITHUB_SVG_13 = GITHUB_SVG_18.replace('width="18" height="18"', 'width="13" height="13"');
+
+// Official Chrome Web Store badge (496x150 PNG with border, unmodified; Google
+// branding rules allow proportional resizing only). Google ships English artwork only.
+function cwsBadge(alt, { eager = false, extraClass = '' } = {}) {
+  const loading = eager ? 'fetchpriority="high"' : 'loading="lazy"';
+  const cls = extraClass ? `cws-badge ${extraClass}` : 'cws-badge';
+  return `<a class="${cls}" href="${CHROME_WEB_STORE_URL}"><img src="/assets/cws-badge/chrome-web-store.png" alt="${escapeHtml(alt)}" width="165" height="50" ${loading} decoding="async"></a>`;
+}
 
 // Official Microsoft Edge Add-ons badge (1178x312 PNG, unmodified). Microsoft has no
 // Dutch artwork, so the English badge is used on /nl/ with localized alt text.
@@ -89,7 +97,7 @@ export function renderHomePage({ locale, strings, homeCss, appVersion }) {
     installUrl: EDGE_ADDONS_URL,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     license: `${GITHUB_URL}/blob/main/LICENSE`,
-    sameAs: [GITHUB_URL, EDGE_ADDONS_URL],
+    sameAs: [GITHUB_URL, CHROME_WEB_STORE_URL, EDGE_ADDONS_URL],
     description: h.description,
     featureList: [h.proofOffline, h.proofFormats, h.proofLicense]
   });
@@ -170,10 +178,11 @@ ${homeCss.trim()}
       <h1 class="hero-h1"><span class="hero-kicker mono">${escapeHtml(h.heroKicker)}</span><span class="hero-title">${h.heroTitle}</span></h1>
       <p class="hero-copy">${escapeHtml(h.heroCopy)}</p>
       <div class="hero-actions">
+        ${cwsBadge(h.cwsBadgeAlt, { eager: true, extraClass: 'hero-badge' })}
         ${edgeBadge(locale, h.edgeBadgeAlt, { eager: true, extraClass: 'hero-badge' })}
         <a class="button secondary" href="#demo">${escapeHtml(h.tryDemo)}</a>
       </div>
-      <p class="store-copy">${escapeHtml(h.edgeStoreNote)}<br>${escapeHtml(h.otherBrowsers)} <a class="text-link" href="#install">${escapeHtml(h.installStepsLink)} <span aria-hidden="true">↓</span></a></p>
+      <p class="store-copy">${escapeHtml(h.cwsStoreNote)}<br>${escapeHtml(h.edgeStoreNote)} <a class="text-link" href="#install">${escapeHtml(h.installStepsLink)} <span aria-hidden="true">↓</span></a></p>
       <a class="hero-source" href="${GITHUB_URL}"><span>${escapeHtml(h.heroSource)}</span> <span aria-hidden="true">↗</span></a>
       <p class="fine">${escapeHtml(h.heroFine)}</p>
       <div class="hero-proof"><span>${escapeHtml(h.proofOffline)}</span><span>${escapeHtml(h.proofFormats)}</span><span>${escapeHtml(h.proofLicense)}</span></div>
@@ -265,6 +274,10 @@ ${homeCss.trim()}
       <div><h2>${h.installTitle}</h2><p class="section-intro">${escapeHtml(h.installIntro)}</p></div>
     </div>
     <div class="store-install primary">
+      <div><h3>${escapeHtml(h.cwsInstallTitle)}</h3><p>${escapeHtml(h.cwsInstallCopy)}</p></div>
+      ${cwsBadge(h.cwsBadgeAlt)}
+    </div>
+    <div class="store-install primary">
       <div><h3>${escapeHtml(h.edgeInstallTitle)}</h3><p>${escapeHtml(h.edgeInstallCopy)}</p></div>
       ${edgeBadge(locale, h.edgeBadgeAlt)}
     </div>
@@ -274,7 +287,7 @@ ${homeCss.trim()}
       <article class="step"><span class="step-number" aria-hidden="true"></span><h3>${escapeHtml(h.step2Title)}</h3><p>${h.step2Body}</p></article>
       <article class="step"><span class="step-number" aria-hidden="true"></span><h3>${escapeHtml(h.step3Title)}</h3><p>${h.step3Body}</p></article>
     </div>
-    <div class="install-note"><p>${escapeHtml(h.buildNote)}</p><a class="text-link" href="${GITHUB_URL}#option-3-build-from-source">${escapeHtml(h.sourceLink)} <span aria-hidden="true">↗</span></a></div>
+    <div class="install-note"><p>${escapeHtml(h.buildNote)}</p><a class="text-link" href="${GITHUB_URL}#option-2-build-from-source">${escapeHtml(h.sourceLink)} <span aria-hidden="true">↗</span></a></div>
   </div>
 </section>
 <section class="section privacy" id="privacy">

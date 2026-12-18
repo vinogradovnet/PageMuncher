@@ -4,7 +4,7 @@
 
 **Valodas:** [English](../README.md) · [Русский](README.ru.md) · **Latviešu** · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Українська](README.uk.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.no.md) · [Suomi](README.fi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md)
 
-[![Iegūt no Microsoft Edge](../site/assets/edge-badge/lv.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+[![Pieejams Chrome Web Store](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd) [![Iegūt no Microsoft Edge](../site/assets/edge-badge/lv.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
 
 [Izmaiņu žurnāls](../CHANGELOG.md) · [Līdzdalība](../CONTRIBUTING.md) · [Trešo pušu paziņojumi](../THIRD_PARTY_NOTICES.md) · [Licence (MIT)](../LICENSE)
 
@@ -80,6 +80,12 @@ PageMuncher ir neatkarīgs projekts. Tam nav saiknes ar Amazon, Google, OverDriv
 - `optional_host_permissions` (`https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`) tiek pieprasītas tikai tad, ja izmanto Universālā tīmekļa lasītāja režīmu vai pielāgotu Vision API endpoint.
 
 ## Instalācija (Chrome / Edge / Brave / Arc)
+
+### Instalēšana no Chrome Web Store
+
+[![Pieejams Chrome Web Store](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd)
+
+Chrome, Brave, Arc, Vivaldi un citām Chromium pārlūkprogrammām. Atjauninājumi instalējas automātiski.
 
 ### Instalēšana no Microsoft Edge Add-ons
 

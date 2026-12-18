@@ -4,7 +4,7 @@
 
 **Jazyky:** [English](../README.md) · [Русский](README.ru.md) · [Latviešu](README.lv.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · **Čeština** · [Українська](README.uk.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.no.md) · [Suomi](README.fi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md)
 
-[![Získat z Microsoft Edge](../site/assets/edge-badge/cs.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+[![K dispozici v Chrome Web Store](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd) [![Získat z Microsoft Edge](../site/assets/edge-badge/cs.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
 
 [Historie změn](../CHANGELOG.md) · [Příspěvek k vývoji](../CONTRIBUTING.md) · [Licence třetích stran](../THIRD_PARTY_NOTICES.md) · [Licence (MIT)](../LICENSE)
 
@@ -80,6 +80,12 @@ PageMuncher je nezávislý projekt. Není spojen se společnostmi Amazon, Google
 - `optional_host_permissions` (`https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`) se vyžadují pouze při použití Univerzálního režimu webových čteček nebo vlastního endpointu Vision API.
 
 ## Instalace (Chrome / Edge / Brave / Arc)
+
+### Instalace z Chrome Web Store
+
+[![K dispozici v Chrome Web Store](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd)
+
+Pro Chrome, Brave, Arc, Vivaldi a další prohlížeče Chromium. Aktualizace se instalují automaticky.
 
 ### Instalace z Microsoft Edge Add-ons
 

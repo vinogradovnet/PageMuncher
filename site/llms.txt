@@ -3,6 +3,7 @@
 > Free, unlimited, local-first browser extension (Manifest V3) for Microsoft Edge and Chromium browsers. It captures pages in web readers, runs OCR on your device with Tesseract.js, extracts EPUB files, and exports TXT, Markdown, searchable PDF or ZIP. Open source (MIT), interface in 18 languages.
 
 - Website: https://pagemuncher.org/ (English at /, other languages at /<lang>/, for example /ru/ or /lv/)
+- Install from the Chrome Web Store: https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd
 - Install from Microsoft Edge Add-ons: https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll
 - Web OCR Studio without installing: https://pagemuncher.org/extract/
 - Source code: https://github.com/vinogradovnet/PageMuncher
@@ -20,6 +21,7 @@
 
 ## Install
 
-1. Microsoft Edge: open the store page above and click Get.
-2. Other Chromium browsers: download the release ZIP, unpack it to a permanent folder, open chrome://extensions/, enable Developer mode, click Load unpacked and select the folder with manifest.json.
-3. Build from source: https://github.com/vinogradovnet/PageMuncher#option-3-build-from-source
+1. Chrome, Brave, Arc, Vivaldi: open the Chrome Web Store page above and click Add to Chrome.
+2. Microsoft Edge: open the Edge Add-ons page above and click Get.
+3. Other Chromium browsers: download the release ZIP, unpack it to a permanent folder, open chrome://extensions/, enable Developer mode, click Load unpacked and select the folder with manifest.json.
+4. Build from source: https://github.com/vinogradovnet/PageMuncher#option-2-build-from-source

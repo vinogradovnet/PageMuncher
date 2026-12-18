@@ -4,7 +4,7 @@
 
 **Languages:** **English** · [Русский](docs/README.ru.md) · [Latviešu](docs/README.lv.md) · [Deutsch](docs/README.de.md) · [Français](docs/README.fr.md) · [Español](docs/README.es.md) · [Italiano](docs/README.it.md) · [Português](docs/README.pt.md) · [Nederlands](docs/README.nl.md) · [Polski](docs/README.pl.md) · [Čeština](docs/README.cs.md) · [Українська](docs/README.uk.md) · [Svenska](docs/README.sv.md) · [Dansk](docs/README.da.md) · [Norsk](docs/README.no.md) · [Suomi](docs/README.fi.md) · [Türkçe](docs/README.tr.md) · [日本語](docs/README.ja.md)
 
-[![Get it from Microsoft Edge](site/assets/edge-badge/en.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+[![Available in the Chrome Web Store](site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd) [![Get it from Microsoft Edge](site/assets/edge-badge/en.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
 
 [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Third-Party Notices](THIRD_PARTY_NOTICES.md) · [License (MIT)](LICENSE)
 
@@ -81,17 +81,19 @@ PageMuncher is independent and is not affiliated with, endorsed by or authorized
 
 ## Installation (Chrome / Edge / Brave / Arc)
 
+### Install from the Chrome Web Store
+
+[![Available in the Chrome Web Store](site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd)
+
+For Chrome, Brave, Arc, Vivaldi and other Chromium browsers. Updates install automatically.
+
 ### Install from Microsoft Edge Add-ons
 
 [![Get it from Microsoft Edge](site/assets/edge-badge/en.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
 
 PageMuncher — OCR & Text Extractor for Kindle & Web Readers. Free, local OCR, 18 languages, no account.
 
-### Option 1: Chrome Web Store
-
-If the extension is published and available in your region, install it from its official Chrome Web Store listing. Updates are then installed automatically by Chrome.
-
-### Option 2: Prebuilt ZIP (Manual Installation)
+### Option 1: Prebuilt ZIP (Manual Installation)
 
 1. Download `pagemuncher-v1.1.6.zip` from [Releases](../../releases).
 2. Extract it to a permanent folder (do not delete this folder — Chrome loads the extension from it).
@@ -100,7 +102,7 @@ If the extension is published and available in your region, install it from its 
 5. Click **Load unpacked** and select the extracted `pagemuncher/` folder (the one containing `manifest.json`).
 6. Pin **PageMuncher** to your toolbar.
 
-### Option 3: Build from Source
+### Option 2: Build from Source
 
 Requires **Node.js >= 20**.
 

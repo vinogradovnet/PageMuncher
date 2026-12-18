@@ -4,7 +4,7 @@
 
 **Sprachen:** [English](../README.md) · [Русский](README.ru.md) · [Latviešu](README.lv.md) · **Deutsch** · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Українська](README.uk.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.no.md) · [Suomi](README.fi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md)
 
-[![Jetzt bei Microsoft Edge holen](../site/assets/edge-badge/de.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
+[![Verfügbar im Chrome Web Store](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd) [![Jetzt bei Microsoft Edge holen](../site/assets/edge-badge/de.png)](https://microsoftedge.microsoft.com/addons/detail/pagemuncher-%E2%80%94-ocr-text-/bphlkpbicpldmeeekjdkignchhmhofll)
 
 [Changelog](../CHANGELOG.md) · [Mitwirken](../CONTRIBUTING.md) · [Hinweise zu Drittanbietern](../THIRD_PARTY_NOTICES.md) · [Lizenz (MIT)](../LICENSE)
 
@@ -80,6 +80,12 @@ PageMuncher ist unabhängig und steht in keiner Verbindung zu Amazon, Google, Ov
 - `optional_host_permissions` (`https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`) werden nur angefordert, wenn du den universellen Web-Reader-Modus oder einen eigenen Vision-API-endpoint verwendest.
 
 ## Installation (Chrome / Edge / Brave / Arc)
+
+### Installation aus dem Chrome Web Store
+
+[![Verfügbar im Chrome Web Store](../site/assets/cws-badge/chrome-web-store.png)](https://chromewebstore.google.com/detail/pagemuncher-%E2%80%94-ocr-text-ex/lmfhdhegccdaenkbejhcccnohbfemfcd)
+
+Für Chrome, Brave, Arc, Vivaldi und andere Chromium-Browser. Updates werden automatisch installiert.
 
 ### Installation über Microsoft Edge Add-ons
 
