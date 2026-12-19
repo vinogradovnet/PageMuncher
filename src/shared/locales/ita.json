@@ -40,7 +40,10 @@
     "noBooks": "Nessun libro salvato",
     "bookStats": "{count} pagine · OCR {ocr}",
     "deleteAllConfirm": "Cancellare tutti i libri, le catture e i risultati OCR salvati dalla cache del browser?",
-    "language": "Lingua dell’interfaccia"
+    "language": "Lingua dell’interfaccia",
+    "sectionReaderDetected": "Lettore a sezioni rilevato (Cambridge)",
+    "sectionReaderPermission": "Serve l’accesso a cambridge.org per leggere i frame del libro. Fai di nuovo clic su Cattura e consenti.",
+    "sectionReaderMissing": "Nessun lettore di libri trovato in questa pagina. Apri una sezione del libro e riprova."
   },
   "studio": {
     "subtitle": "100 % locale · Illimitato · Gratuito",
@@ -148,7 +151,8 @@
     "stopping": "Interruzione…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} pagine",
-    "done": "PageMuncher completato: +{count} nuove pagine ({status})"
+    "done": "PageMuncher completato: +{count} nuove pagine ({status})",
+    "section_progress": "PageMuncher: sezione {section}, schermata {screen} · +{count}"
   },
   "status": {
     "idle": "inattivo",

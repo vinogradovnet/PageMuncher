@@ -40,7 +40,10 @@
     "noBooks": "Ingen gemte bøger endnu",
     "bookStats": "{count} sider · OCR {ocr}",
     "deleteAllConfirm": "Slet alle gemte bøger, skærmbilleder og OCR-resultater fra browserens cache?",
-    "language": "Grænsefladesprog"
+    "language": "Grænsefladesprog",
+    "sectionReaderDetected": "Afsnitslæser fundet (Cambridge)",
+    "sectionReaderPermission": "Adgang til cambridge.org er nødvendig for at læse bogens rammer. Klik på Optag igen, og tillad det.",
+    "sectionReaderMissing": "Der blev ikke fundet en boglæser på siden. Åbn et afsnit af bogen, og prøv igen."
   },
   "studio": {
     "subtitle": "100 % lokalt · Ubegrænset · Gratis",
@@ -148,7 +151,8 @@
     "stopping": "Stopper…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} sider",
-    "done": "PageMuncher færdig: +{count} nye sider ({status})"
+    "done": "PageMuncher færdig: +{count} nye sider ({status})",
+    "section_progress": "PageMuncher: afsnit {section}, skærm {screen} · +{count}"
   },
   "status": {
     "idle": "inaktiv",

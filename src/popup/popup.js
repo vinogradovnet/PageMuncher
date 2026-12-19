@@ -27,6 +27,11 @@ const els = {
 
 let currentTab = null;
 let isKindle = false;
+let isSectionHost = false;
+// Section readers (Cambridge GO): the book sits in cross-origin nested frames,
+// which activeTab does not cover, so these origins are requested on click.
+const SECTION_READER_ORIGINS = ['https://*.cambridge.org/*'];
+const SECTION_READER_HOST = /(^|\.)cambridge\.org$/i;
 let currentBookId = null;
 let isRunning = false;
 let pollTimer = null;
@@ -128,12 +133,15 @@ async function refreshTabState() {
 
   const host = new URL(currentTab.url).hostname;
   isKindle = /^read\.amazon\./i.test(host);
+  isSectionHost = SECTION_READER_HOST.test(host);
 
   const pong = await pingTab(currentTab.id);
   if (pong?.ok) {
     currentBookId = pong.bookId;
     els.statusDot.className = isKindle ? 'dot kindle' : 'dot universal';
-    els.statusTitle.textContent = isKindle ? t('popup.kindleDetected') : t('popup.webPage', { host });
+    els.statusTitle.textContent = isKindle
+      ? t('popup.kindleDetected')
+      : pong.sectionReader ? t('popup.sectionReaderDetected') : t('popup.webPage', { host });
     const counterPart = pong.counter?.raw ? ` · ${pong.counter.raw}` : '';
     els.statusMeta.textContent = `${pong.bookTitle || host}${counterPart}`;
     if (pong.state?.running) {
@@ -180,10 +188,25 @@ els.btnCapture.addEventListener('click', async () => {
     return;
   }
 
+  // Must run before the first await: permission prompts need the click gesture.
+  const sectionAccess = isSectionHost
+    ? chrome.permissions.request({ origins: SECTION_READER_ORIGINS }).catch(() => false)
+    : Promise.resolve(true);
+  if (isSectionHost && !(await sectionAccess)) {
+    els.liveBox.classList.remove('hidden');
+    els.liveText.textContent = t('popup.sectionReaderPermission');
+    return;
+  }
+
   await savePrefs();
   let pong = await pingTab(currentTab.id);
-  if (!pong?.ok) {
-    const inj = await chrome.runtime.sendMessage({ type: 'INJECT_CONTENT_SCRIPT', tabId: currentTab.id, locale: getLocale() });
+  if (!pong?.ok || (isSectionHost && !pong.sectionReader)) {
+    const inj = await chrome.runtime.sendMessage({
+      type: 'INJECT_CONTENT_SCRIPT',
+      tabId: currentTab.id,
+      locale: getLocale(),
+      allFrames: isSectionHost
+    });
     if (!inj?.ok) {
       els.liveBox.classList.remove('hidden');
       els.liveText.textContent = t('popup.tabError', { error: inj?.error || '' });
@@ -191,13 +214,18 @@ els.btnCapture.addEventListener('click', async () => {
     }
     pong = await pingTab(currentTab.id);
   }
+  if (isSectionHost && !pong?.sectionReader) {
+    els.liveBox.classList.remove('hidden');
+    els.liveText.textContent = t('popup.sectionReaderMissing');
+    return;
+  }
 
   const q = QUALITY_MAP[els.qualityMode.value] || QUALITY_MAP.high;
   await chrome.tabs.sendMessage(currentTab.id, {
     type: 'START_CAPTURE',
     locale: getLocale(),
     options: {
-      mode: isKindle ? 'kindle' : 'universal',
+      mode: isKindle ? 'kindle' : pong?.sectionReader ? 'section-reader' : 'universal',
       maxPages: Number(els.maxPages.value) || 0,
       delayMs: Number(els.delayMs.value) || 900,
       jitterMs: 250,

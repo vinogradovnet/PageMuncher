@@ -40,7 +40,10 @@
     "noBooks": "保存した書籍はまだありません",
     "bookStats": "{count} ページ · OCR {ocr}",
     "deleteAllConfirm": "保存したすべての書籍、スクリーンショット、OCR 結果をブラウザーのキャッシュから削除しますか？",
-    "language": "インターフェースの言語"
+    "language": "インターフェースの言語",
+    "sectionReaderDetected": "セクション型リーダーを検出しました（Cambridge）",
+    "sectionReaderPermission": "本のフレームを読むには cambridge.org へのアクセスが必要です。もう一度キャプチャをクリックして許可してください。",
+    "sectionReaderMissing": "このページに本のリーダーが見つかりません。本のセクションを開いてからもう一度お試しください。"
   },
   "studio": {
     "subtitle": "100% ローカル · 無制限 · 無料",
@@ -148,7 +151,8 @@
     "stopping": "停止中…",
     "counter": "PageMuncher: +{count}（{counter}）",
     "pages": "PageMuncher: +{count} ページ",
-    "done": "PageMuncher 完了: 新規 {count} ページ（{status}）"
+    "done": "PageMuncher 完了: 新規 {count} ページ（{status}）",
+    "section_progress": "PageMuncher: セクション {section}、画面 {screen} · +{count}"
   },
   "status": {
     "idle": "待機中",

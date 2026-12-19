@@ -110,8 +110,10 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
 
         case 'INJECT_CONTENT_SCRIPT': {
           const tabId = msg.tabId;
+          // Section readers keep the book in nested (cross-origin) frames;
+          // frames without host access are skipped by Chrome.
           await chrome.scripting.executeScript({
-            target: { tabId },
+            target: { tabId, allFrames: !!msg.allFrames },
             files: ['content.js']
           });
           sendResponse({ ok: true });
