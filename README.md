@@ -50,6 +50,9 @@ PageMuncher is independent and is not affiliated with, endorsed by or authorized
   - Supports all 20 regional Amazon Kindle Cloud Reader domains.
   - Multi-strategy page-turn probing (keyboard events, pointer clicks, edge clicks) that selects the first strategy producing a pixel-signature change.
   - Waits for `<img>` decoding, deduplicates pages by FNV-1a pixel fingerprint, supports resume via IndexedDB, auto-splits 2-page spreads at the center gutter, supports LTR and RTL (manga/Japanese), and captures native screen-reader text layers when present.
+- **Cambridge GO Reader Auto-Capture (`www.cambridge.org/go/ereader`)**
+  - Scrolls each section with `PageDown` and opens the next one with `ArrowRight` (Next button as fallback); every screen is cut at a text-line or image boundary, so no line is split or repeated.
+  - Pages are screenshots, so the book keeps its layout, figures and tables; text is recognised by OCR in the Studio.
 - **Universal Web Reader Mode**
   - Capture any web reader using keyboard keys (`ArrowRight`, `ArrowLeft`, `PageDown`, `Space`) or a custom CSS selector for the "Next" button.
 - **Built-in Local OCR Studio**

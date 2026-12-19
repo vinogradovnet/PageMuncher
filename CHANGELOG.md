@@ -4,6 +4,16 @@ All notable changes to PageMuncher are documented in this file.
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-19
+
+### Added
+- Capture for section-based web readers, starting with Cambridge GO (Readium). Each section is one long strip inside nested frames; PageMuncher presses PageDown in the section document to scroll it screen by screen and ArrowRight to open the next section (the reader's Next button is the fallback), and stops when the Next button disappears or a section repeats. Each screen is cut at a text-line or image boundary and the scroll position corrected, so no line is split or repeated. Pages are screenshots: the look of the book is kept and text is recognised by OCR in the Studio, as for Kindle.
+- The content script is injected into all frames on section-reader hosts; only the reader frame answers the popup.
+- Headless Chromium test with a fixture that reproduces the Cambridge GO frame structure and key handling, plus container-scroll and document-scroll layouts.
+
+### Changed
+- `host_permissions` include `https://www.cambridge.org/*` and `https://elevate-s3.cambridge.org/*`: the Cambridge reader shows the book in a frame from `elevate-s3.cambridge.org`, which `activeTab` does not cover. Existing installs are asked to accept the new permission on update.
+
 ## [1.1.9] - 2026-12-19
 
 ### Fixed
