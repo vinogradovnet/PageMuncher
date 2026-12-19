@@ -30,22 +30,11 @@ export function buildPlainText(pages, opts = {}) {
     .join('\n\n');
 }
 
-/**
- * Markdown of one page. Section-reader pages carry Markdown built from the
- * reader's DOM (headings, lists, tables, figure links); it is used while the
- * page text is unedited, otherwise the edited plain text wins.
- */
-export function pageMarkdown(p) {
-  const text = (p.ocrText || '').trim();
-  if (p.markdown && (p.ocrText ?? null) === (p.textLayer ?? null)) return p.markdown.trim();
-  return text;
-}
-
 export function buildMarkdown(bookTitle, pages, opts = {}) {
   const { includePageDividers = true } = opts;
   const parts = [`# ${bookTitle || 'Extracted Book'}\n`];
   pages.forEach((p, idx) => {
-    const text = pageMarkdown(p);
+    const text = (p.ocrText || '').trim();
     if (!text) return;
     if (includePageDividers) {
       const label = p.counterText || `Page ${idx + 1}`;
@@ -242,15 +231,6 @@ export async function buildPagesZip(bookTitle, pages, opts = {}) {
     if (combined) {
       zip.file(`${folderName}/${folderName}.txt`, combined);
     }
-  }
-
-  // Section readers: figures and a Markdown book that links to them.
-  const figures = pages.flatMap((p) => (Array.isArray(p.figures) ? p.figures : []));
-  for (const fig of figures) {
-    if (fig.blob && fig.name) zip.file(`${folderName}/images/${fig.name}`, fig.blob);
-  }
-  if (includeText && pages.some((p) => p.markdown)) {
-    zip.file(`${folderName}/${folderName}.md`, buildMarkdown(bookTitle, pages, { includePageDividers: false }));
   }
 
   return zip.generateAsync({ type: 'blob' });

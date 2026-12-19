@@ -2,19 +2,16 @@
 // the book is split into HTML sections. Each section is one long scrolling
 // strip inside iframe.content-sandbox; #next-page-button loads the next one.
 //
-// Hybrid capture, one pass per section:
-//   - screenshots of the strip, screen by screen, cut at text-line and image
-//     boundaries so no line is split and nothing is repeated (PDF, look);
-//   - the section's DOM text as plain text and Markdown with headings, lists
-//     and tables (TXT/MD, search; no OCR needed);
-//   - figures copied from the <img> elements the reader has already loaded.
+// Screenshot capture, like Kindle: the strip is scrolled down screen by
+// screen (Page Down), each screen is cut at a text-line or image boundary so no
+// line is split or repeated, then the next section is opened (the reader's
+// Next button, the same as ArrowRight). Text is recognised later by OCR in the
+// Studio, so the page keeps its look: layout, fonts, figures and tables.
 // Nothing is downloaded from the publisher: only what the reader shows.
 
 const FRAME_SELECTOR = 'iframe.content-sandbox';
 const NEXT_SELECTOR = '#next-page-button';
 const KNOWN_SCROLLER = '#reflow-scrolling-container';
-const BLOCK_SELECTOR = 'h1,h2,h3,h4,h5,h6,p,ul,ol,dl,table,blockquote,pre,figure,hr,img';
-const MIN_FIGURE_SIDE = 64; // smaller images are icons and glyphs
 const SECTION_TIMEOUT_MS = 12000;
 const MIN_CAPTURE_GAP_MS = 650; // captureVisibleTab allows 2 calls per second
 const MAX_SCREENS_PER_SECTION = 400;
@@ -139,59 +136,80 @@ export function frameOffset() {
   });
 }
 
+function cleanText(text) {
+  return String(text || '').replace(/[ \t\u00a0]+/g, ' ').replace(/ *\n */g, '\n').trim();
+}
+
 // ---------------------------------------------------------------------------
-// Geometry. "Viewer" coordinates are this frame's viewport; the section
-// document lives in the content iframe, offset by the iframe's content box.
+// Geometry. "Viewer" coordinates are this frame's viewport. Positions are
+// always measured, never assumed: the reader may scroll an outer container,
+// the section document itself, or move the frame.
 
 function frameContentOrigin(frame) {
   const r = frame.getBoundingClientRect();
   return { x: r.left + frame.clientLeft, y: r.top + frame.clientTop };
 }
 
-function findScroller(frame) {
-  const known = document.querySelector(KNOWN_SCROLLER);
-  if (known && known.contains(frame) && known.scrollHeight > known.clientHeight + 4) return known;
-  for (let el = frame.parentElement; el && el !== document.documentElement; el = el.parentElement) {
-    if (el.scrollHeight > el.clientHeight + 10) return el;
+// Top of the section content, in viewer coordinates.
+function docTop(frame) {
+  const doc = frame.contentDocument;
+  return frameContentOrigin(frame).y + (doc?.documentElement.getBoundingClientRect().top || 0);
+}
+
+// Height of the section's content. scrollHeight is not enough: when the
+// reader sizes the frame to the previous (longer) section, scrollHeight
+// reports the frame height and the tail would be captured as blank screens.
+function contentHeight(doc) {
+  const rootTop = doc.documentElement.getBoundingClientRect().top;
+  let bottom = 0;
+  for (const el of doc.body?.querySelectorAll('*') || []) {
+    const r = el.getBoundingClientRect();
+    if (r.height > 0 && r.width > 0 && r.bottom > bottom) bottom = r.bottom;
   }
-  const outer = document.scrollingElement;
-  if (outer && outer.scrollHeight > outer.clientHeight + 10) return outer;
-  const inner = frame.contentDocument?.scrollingElement;
-  if (inner && inner.scrollHeight > inner.clientHeight + 10) return inner;
-  return known && known.contains(frame) ? known : outer;
+  const scroll = Math.max(doc.documentElement.scrollHeight, doc.body?.scrollHeight || 0);
+  if (!bottom) return scroll;
+  const margin = parseFloat(getComputedStyle(doc.body).marginBottom) || 0;
+  return Math.min(scroll, Math.ceil(bottom - rootTop + margin + 8));
 }
 
-// Top of the scroller's viewport, in viewer coordinates.
-function scrollerViewportTop(scroller, frame) {
-  if (scroller === document.scrollingElement) return 0;
-  if (scroller.ownerDocument === frame.contentDocument) return frameContentOrigin(frame).y;
-  return scroller.getBoundingClientRect().top + scroller.clientTop;
-}
-
-// Visible part of the section, in viewer coordinates.
-function visibleArea(scroller, frame) {
-  const fr = frame.getBoundingClientRect();
-  let top = fr.top + frame.clientTop;
+// Part of the frame that is actually on screen: clipped by every ancestor
+// with overflow other than visible, by the viewport and, via offset, by the
+// top page's scrollbars.
+function visibleArea(frame, offset) {
+  const origin = frameContentOrigin(frame);
+  let top = origin.y;
+  let left = origin.x;
   let bottom = top + frame.clientHeight;
-  let left = fr.left + frame.clientLeft;
   let right = left + frame.clientWidth;
-  if (scroller.ownerDocument === document && scroller !== document.scrollingElement) {
-    const sr = scroller.getBoundingClientRect();
-    top = Math.max(top, sr.top + scroller.clientTop);
-    bottom = Math.min(bottom, sr.top + scroller.clientTop + scroller.clientHeight);
-    left = Math.max(left, sr.left + scroller.clientLeft);
-    right = Math.min(right, sr.left + scroller.clientLeft + scroller.clientWidth);
+  for (let el = frame.parentElement; el && el !== document.documentElement; el = el.parentElement) {
+    const cs = getComputedStyle(el);
+    if (cs.overflowX === 'visible' && cs.overflowY === 'visible') continue;
+    const r = el.getBoundingClientRect();
+    top = Math.max(top, r.top + el.clientTop);
+    left = Math.max(left, r.left + el.clientLeft);
+    bottom = Math.min(bottom, r.top + el.clientTop + el.clientHeight);
+    right = Math.min(right, r.left + el.clientLeft + el.clientWidth);
   }
+  const root = document.documentElement;
   top = Math.max(top, 0);
-  bottom = Math.min(bottom, window.innerHeight);
   left = Math.max(left, 0);
-  right = Math.min(right, window.innerWidth);
+  bottom = Math.min(bottom, root.clientHeight || window.innerHeight);
+  right = Math.min(right, root.clientWidth || window.innerWidth);
+  // the section document's own scrollbars
+  const inner = frame.contentDocument?.documentElement;
+  if (inner) {
+    bottom = Math.min(bottom, origin.y + inner.clientHeight);
+    right = Math.min(right, origin.x + inner.clientWidth);
+  }
+  if (offset) {
+    bottom = Math.min(bottom, offset.clipHeight - offset.y);
+    right = Math.min(right, offset.clipWidth - offset.x);
+  }
   return { top, bottom, left, right };
 }
 
-// Section document rect -> viewer coordinates.
 function toViewer(rect, origin) {
-  return { top: rect.top + origin.y, bottom: rect.bottom + origin.y, left: rect.left + origin.x, right: rect.right + origin.x };
+  return { top: rect.top + origin.y, bottom: rect.bottom + origin.y };
 }
 
 // Where to end the current screen: above the first text line or image that
@@ -216,142 +234,108 @@ function cutPosition(doc, origin, start, bottom) {
   return Math.floor(cut);
 }
 
-function contentBottom(doc, origin) {
-  let bottom = 0;
-  for (const el of doc.body.querySelectorAll('*')) {
-    const r = el.getBoundingClientRect();
-    if (r.height > 0 && r.bottom > bottom) bottom = r.bottom;
-  }
-  if (!bottom) bottom = doc.body.getBoundingClientRect().bottom;
-  return bottom + origin.y;
-}
-
 // ---------------------------------------------------------------------------
-// DOM -> plain text / Markdown.
+// Waiting for the reader: section loaded, layout settled, fade-in finished.
 
-function cleanText(text) {
-  return String(text || '').replace(/[ \t\u00a0]+/g, ' ').replace(/ *\n */g, '\n').trim();
+function effectiveOpacity(el) {
+  let value = 1;
+  for (let node = el; node && node.nodeType === Node.ELEMENT_NODE; node = node.parentElement) {
+    value *= Number(getComputedStyle(node).opacity) || 0;
+  }
+  return value;
 }
 
-function collectBlocks(root) {
-  const blocks = [];
-  const visit = (el) => {
-    for (const child of el.children) {
-      if (child.matches('script,style,template,noscript')) continue;
-      if (!isVisible(child) && child.tagName !== 'IMG') continue;
-      if (child.matches(BLOCK_SELECTOR)) blocks.push(child);
-      else if (child.querySelector(BLOCK_SELECTOR)) visit(child);
-      else if (cleanText(child.innerText)) blocks.push(child);
-    }
-  };
-  if (root) visit(root);
-  return blocks;
+function runningAnimations(doc) {
+  try {
+    return doc.getAnimations().filter((a) => a.playState === 'running' && a.effect?.getComputedTiming().iterations !== Infinity).length;
+  } catch {
+    return 0;
+  }
 }
 
-function inlineMarkdown(node) {
-  let out = '';
-  for (const child of node.childNodes) {
-    if (child.nodeType === Node.TEXT_NODE) {
-      out += child.nodeValue.replace(/\s+/g, ' ');
+async function waitSettled(frame, timeoutMs) {
+  const end = Date.now() + timeoutMs;
+  while (Date.now() < end) {
+    const doc = frame.contentDocument;
+    if (doc && doc.readyState === 'complete' && doc.body) break;
+    await sleep(100);
+  }
+  let doc = frame.contentDocument;
+  while (doc && Date.now() < end && [...doc.images].some((img) => !img.complete)) await sleep(100);
+  let last = '';
+  let stable = 0;
+  while (Date.now() < end) {
+    await nextFrame();
+    doc = frame.contentDocument;
+    if (!doc?.body) {
+      await sleep(100);
       continue;
     }
-    if (child.nodeType !== Node.ELEMENT_NODE) continue;
-    const tag = child.tagName;
-    if (tag === 'BR') {
-      out += '\n';
-    } else if (tag === 'IMG' || tag === 'SCRIPT' || tag === 'STYLE') {
-      // figures are emitted after the block
-    } else if (tag === 'B' || tag === 'STRONG') {
-      const inner = inlineMarkdown(child).trim();
-      if (inner) out += `**${inner}** `;
-    } else if (tag === 'I' || tag === 'EM') {
-      const inner = inlineMarkdown(child).trim();
-      if (inner) out += `*${inner}* `;
-    } else {
-      out += inlineMarkdown(child);
-    }
+    const opacity = Math.min(effectiveOpacity(frame), effectiveOpacity(doc.body));
+    const busy = runningAnimations(document) + runningAnimations(doc);
+    const sig = `${Math.round(frame.getBoundingClientRect().height)}:${contentHeight(doc)}:${Math.round(docTop(frame))}`;
+    if (opacity >= 0.99 && !busy && sig === last) stable++;
+    else stable = 0;
+    last = sig;
+    if (stable >= 3) return true;
+    await sleep(120);
   }
-  return out;
-}
-
-const cellText = (cell) => cleanText(cell.innerText).replace(/\n+/g, ' ').replace(/\|/g, '\\|');
-
-function tableMarkdown(table) {
-  const rows = [...table.rows].map((row) => {
-    const cells = [];
-    for (const cell of row.cells) {
-      cells.push(cellText(cell));
-      for (let i = 1; i < (cell.colSpan || 1); i++) cells.push('');
-    }
-    return cells;
-  }).filter((cells) => cells.length);
-  if (!rows.length) return { md: '', plain: '' };
-  const width = Math.max(...rows.map((r) => r.length));
-  const pad = (r) => [...r, ...Array(width - r.length).fill('')];
-  const line = (r) => `| ${pad(r).join(' | ')} |`;
-  const md = [line(rows[0]), `| ${Array(width).fill('---').join(' | ')} |`, ...rows.slice(1).map(line)].join('\n');
-  const plain = rows.map((r) => r.join('\t')).join('\n');
-  return { md, plain };
-}
-
-function listMarkdown(list, depth = 0) {
-  const lines = [];
-  let n = Number(list.getAttribute('start')) || 1;
-  for (const li of list.children) {
-    if (li.tagName !== 'LI') continue;
-    const marker = list.tagName === 'OL' ? `${n++}.` : '-';
-    const clone = li.cloneNode(true);
-    clone.querySelectorAll('ul,ol').forEach((nested) => nested.remove());
-    lines.push(`${'  '.repeat(depth)}${marker} ${cleanText(inlineMarkdown(clone))}`);
-    for (const nested of li.querySelectorAll(':scope > ul, :scope > ol')) lines.push(...listMarkdown(nested, depth + 1));
-  }
-  return lines;
-}
-
-function blockText(el) {
-  const tag = el.tagName;
-  if (/^H[1-6]$/.test(tag)) {
-    const text = cleanText(el.innerText).replace(/\n+/g, ' ');
-    return { md: text ? `${'#'.repeat(Number(tag[1]))} ${text}` : '', plain: text };
-  }
-  if (tag === 'TABLE') return tableMarkdown(el);
-  if (tag === 'UL' || tag === 'OL') return { md: listMarkdown(el).join('\n'), plain: cleanText(el.innerText) };
-  if (tag === 'PRE') {
-    const text = el.innerText.replace(/\s+$/, '');
-    return { md: text ? `\`\`\`\n${text}\n\`\`\`` : '', plain: text };
-  }
-  if (tag === 'HR') return { md: '---', plain: '' };
-  if (tag === 'IMG') return { md: '', plain: '' };
-  if (tag === 'BLOCKQUOTE' || tag === 'FIGURE') {
-    const inner = collectBlocks(el).map(blockText).filter((b) => b.md || b.plain);
-    const text = inner.length ? inner : [{ md: cleanText(inlineMarkdown(el)), plain: cleanText(el.innerText) }];
-    const md = text.map((b) => b.md).filter(Boolean).join('\n\n');
-    return {
-      md: tag === 'BLOCKQUOTE' ? md.split('\n').map((l) => `> ${l}`).join('\n') : md,
-      plain: text.map((b) => b.plain).filter(Boolean).join('\n')
-    };
-  }
-  return { md: cleanText(inlineMarkdown(el)), plain: cleanText(el.innerText) };
+  return false;
 }
 
 // ---------------------------------------------------------------------------
-// Figures: copy loaded <img> pixels; the reader already downloaded them.
+// Scrolling: try the candidates and keep the one that really moves the text.
 
-function figureImages(block) {
-  const imgs = block.tagName === 'IMG' ? [block] : [...block.querySelectorAll('img')];
-  return imgs.filter((img) => img.complete && img.naturalWidth >= MIN_FIGURE_SIDE && img.naturalHeight >= MIN_FIGURE_SIDE);
+function scrollCandidates(frame, preferred) {
+  const list = [];
+  const add = (el) => {
+    if (el && !list.includes(el)) list.push(el);
+  };
+  add(preferred);
+  add(document.querySelector(KNOWN_SCROLLER));
+  for (let el = frame.parentElement; el; el = el.parentElement) {
+    if (el.scrollHeight > el.clientHeight + 1) add(el);
+  }
+  add(document.scrollingElement);
+  add(frame.contentDocument?.scrollingElement);
+  return list;
 }
 
-function copyImage(img) {
-  try {
-    const canvas = img.ownerDocument.createElement('canvas');
-    canvas.width = img.naturalWidth;
-    canvas.height = img.naturalHeight;
-    canvas.getContext('2d').drawImage(img, 0, 0);
-    return canvas.toDataURL('image/png');
-  } catch {
-    return null; // cross-origin image: the screenshot still shows it
+async function scrollBy(frame, delta, memo) {
+  const before = docTop(frame);
+  for (const el of scrollCandidates(frame, memo.scroller)) {
+    const prev = el.scrollTop;
+    el.scrollTop = prev + delta;
+    await nextFrame();
+    const moved = before - docTop(frame);
+    if (Math.abs(moved) >= 1) {
+      memo.scroller = el;
+      memo.how = el.id ? `#${el.id}` : el === frame.contentDocument?.scrollingElement ? 'section-document' : el.tagName.toLowerCase();
+      return moved;
+    }
+    el.scrollTop = prev;
   }
+  // Last resort: let the browser scroll every ancestor to the next element.
+  const doc = frame.contentDocument;
+  const target = [...doc.body.querySelectorAll('*')].find((el) => {
+    const r = el.getBoundingClientRect();
+    return r.height > 0 && r.top + docTop(frame) - doc.documentElement.getBoundingClientRect().top >= before + delta - 1;
+  });
+  if (target) {
+    target.scrollIntoView({ block: 'start', inline: 'nearest' });
+    await nextFrame();
+    const moved = before - docTop(frame);
+    if (Math.abs(moved) >= 1) {
+      memo.how = 'scrollIntoView';
+      return moved;
+    }
+  }
+  return 0;
+}
+
+async function scrollToSectionTop(frame, memo) {
+  for (const el of scrollCandidates(frame, memo.scroller)) el.scrollTop = 0;
+  await nextFrame();
 }
 
 // ---------------------------------------------------------------------------
@@ -396,24 +380,17 @@ function sectionFile(key) {
   return (key.split('#')[0].split('?')[0].split('/').pop() || 'section').replace(/\.x?html?$/i, '');
 }
 
-async function waitSectionReady(frame, timeoutMs = 4000) {
-  const end = Date.now() + timeoutMs;
-  while (Date.now() < end) {
-    const doc = frame.contentDocument;
-    if (doc && doc.readyState === 'complete' && doc.body) break;
-    await sleep(100);
-  }
-  const doc = frame.contentDocument;
-  while (doc && Date.now() < end && [...doc.images].some((img) => !img.complete)) await sleep(100);
-  await nextFrame();
-  await nextFrame();
-}
-
 function bookInfo() {
   const hash = `${location.hash} ${location.search} ${location.pathname}`;
   const id = hash.match(/book\/(\d+)/)?.[1] || hash.match(/(97[89]\d{10})/)?.[1] || location.pathname;
   const title = cleanText(document.title) || `Cambridge book ${id}`;
   return { id: `section-reader:${location.hostname}:${id}`, title };
+}
+
+// Short diagnostic trail, returned with PING: which element scrolled, how tall
+// each section was, where screens were cut. No book text.
+function trace(state, line) {
+  state.trace = [...(state.trace || []).slice(-299), line];
 }
 
 export async function runSectionReaderCapture({ options, state, t, updateHud, reportStatus, captureFrame }) {
@@ -428,16 +405,16 @@ export async function runSectionReaderCapture({ options, state, t, updateHud, re
   state.bookId = book.id;
   state.bookTitle = book.title;
   state.strategy = 'section-reader';
+  state.trace = [];
   await chrome.runtime.sendMessage({ type: 'CAPTURE_START_BOOK', book: { id: book.id, title: book.title, source: 'section-reader' } });
 
-  const usedFigures = new Map(); // image src -> stored figure name
-  let figureCount = 0;
+  const memo = { scroller: null, how: '' };
   let lastCaptureAt = 0;
   let sectionIndex = 0;
 
   while (!state.stopRequested) {
     const { frame } = findSectionReader() || reader;
-    await waitSectionReady(frame);
+    const settled = await waitSettled(frame, 8000);
     const doc = frame.contentDocument;
     if (!doc?.body) throw new Error('section document is not accessible');
     const key = sectionKey(frame);
@@ -446,63 +423,28 @@ export async function runSectionReaderCapture({ options, state, t, updateHud, re
     const heading = cleanText(doc.querySelector('h1,h2,h3')?.innerText || '').split('\n')[0].slice(0, 80);
     const label = heading || file;
 
-    const scroller = findScroller(frame);
-    scroller.scrollTop = 0;
-    if (doc.scrollingElement && doc.scrollingElement !== scroller) doc.scrollingElement.scrollTop = 0;
-    await nextFrame();
-
-    const blocks = collectBlocks(doc.body);
-    const emitted = new Set();
-    let capturedTo = 0; // section content captured so far, scroller coordinates
+    await scrollToSectionTop(frame, memo);
+    memo.how = '';
+    let capturedTo = 0; // section content captured so far, from the top of the section
     let screen = 0;
+    let stuck = false;
+    let unreachable = 0;
 
     while (!state.stopRequested && screen < MAX_SCREENS_PER_SECTION) {
       await nextFrame();
       const offset = await frameOffset();
-      const origin = frameContentOrigin(frame);
-      const area = visibleArea(scroller, frame);
-      if (offset) {
-        // parts of this frame hidden behind the top page's scrollbars or edges
-        area.bottom = Math.min(area.bottom, offset.clipHeight - offset.y);
-        area.right = Math.min(area.right, offset.clipWidth - offset.x);
-      }
-      const viewTop = scrollerViewportTop(scroller, frame);
-      const toContent = (y) => y - viewTop + scroller.scrollTop;
-      const fromContent = (y) => y + viewTop - scroller.scrollTop;
-      const end = contentBottom(doc, origin);
-      const start = Math.max(area.top, fromContent(capturedTo));
-      const atEnd = scroller.scrollTop + scroller.clientHeight >= scroller.scrollHeight - 2;
-      let cut = atEnd ? Math.min(area.bottom, Math.ceil(end)) : cutPosition(doc, origin, start, area.bottom);
-      if (cut > end) cut = Math.ceil(end);
+      const area = visibleArea(frame, offset);
+      const top = docTop(frame);
+      const height = contentHeight(doc);
+      const contentEnd = top + height;
+      const start = Math.max(area.top, top + capturedTo);
+      const limit = Math.min(area.bottom, contentEnd);
+      const lastScreen = contentEnd <= area.bottom + 1;
+      if (screen === 0) trace(state, `${file}: settled=${settled} height=${height} area=${Math.round(area.top)}-${Math.round(area.bottom)}`);
 
-      if (cut - start >= 8) {
-        // text of the blocks that start on this screen (all that remain on the last one)
-        const isLast = atEnd || cut >= end - 1;
-        const screenBlocks = blocks.filter((b) => !emitted.has(b) && (isLast || toViewer(b.getBoundingClientRect(), origin).top < cut));
-        const md = [];
-        const plain = [];
-        const figures = [];
-        for (const block of screenBlocks) {
-          emitted.add(block);
-          const text = blockText(block);
-          if (text.md) md.push(text.md);
-          if (text.plain) plain.push(text.plain);
-          for (const img of figureImages(block)) {
-            const src = img.currentSrc || img.src;
-            const alt = cleanText(img.alt);
-            let name = usedFigures.get(src);
-            if (!name) {
-              const pixels = copyImage(img);
-              if (!pixels) continue;
-              name = `figure_${String(++figureCount).padStart(4, '0')}.png`;
-              usedFigures.set(src, name);
-              figures.push({ name, alt, width: img.naturalWidth, height: img.naturalHeight, dataUrl: pixels });
-            }
-            md.push(`![${alt.replace(/[[\]]/g, '')}](images/${name})`);
-            plain.push(alt ? `[Figure: ${alt}]` : '[Figure]');
-          }
-        }
-
+      if (limit - start >= 8) {
+        const origin = frameContentOrigin(frame);
+        const cut = lastScreen ? Math.ceil(limit) : cutPosition(doc, origin, start, area.bottom);
         const wait = MIN_CAPTURE_GAP_MS - (Date.now() - lastCaptureAt);
         if (wait > 0) await sleep(wait);
         const shot = await captureFrame();
@@ -521,34 +463,39 @@ export async function runSectionReaderCapture({ options, state, t, updateHud, re
             mime: page.mime || 'image/png',
             width: page.width,
             height: page.height,
-            signature: `sr:${file}:${Math.round(toContent(start))}:${page.width}x${page.height}`,
-            counterText: `${label} · ${screen}`,
-            textLayer: plain.join('\n\n') || null,
-            markdown: md.join('\n\n') || null,
-            figures: figures.length ? figures : null
+            signature: `sr:${file}:${Math.round(start - top)}:${page.width}x${page.height}`,
+            counterText: `${label} · ${screen}`
           }
         });
-        if (res?.ok && !res.duplicate) state.capturedCount++;
         if (!res?.ok) throw new Error(res?.error || 'page was not saved');
+        if (!res.duplicate) state.capturedCount++;
         updateHud(t('hud.section_progress', { section: sectionIndex, screen, count: state.capturedCount }));
         reportStatus();
         if (maxPages > 0 && state.capturedCount >= maxPages) {
           state.lastStatus = 'limit_reached';
           return;
         }
+        capturedTo = cut - top;
       }
 
-      capturedTo = toContent(cut);
-      if (atEnd || cut >= end - 1) break;
-      const before = scroller.scrollTop;
-      scroller.scrollTop = capturedTo - (area.top - viewTop);
-      await sleep(120);
-      if (scroller.scrollTop === before) break; // cannot scroll further
+      if (lastScreen || capturedTo >= height - 1) break;
+      // Page Down: bring the first uncaptured line to the top of the visible area.
+      const delta = top + capturedTo - area.top;
+      const moved = await scrollBy(frame, delta, memo);
+      if (moved < 1) {
+        // Nothing scrolls: at the very end the rest may sit under the page's
+        // own scrollbars; anything larger means scrolling does not work here.
+        unreachable = Math.round(height - capturedTo);
+        stuck = unreachable > 40;
+        break;
+      }
+      await sleep(150);
     }
+    trace(state, `${file}: screens=${screen} captured=${Math.round(capturedTo)}/${contentHeight(doc)} scroll=${memo.how || '-'}${unreachable ? ` unreachable=${unreachable}` : ''}${stuck ? ' STUCK' : ''}`);
 
     if (state.stopRequested) break;
 
-    // next section
+    // next section (the reader's Next button = ArrowRight)
     const next = document.querySelector(NEXT_SELECTOR);
     if (!isVisible(next)) {
       state.lastStatus = 'completed';

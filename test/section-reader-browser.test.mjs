@@ -1,5 +1,5 @@
-// End-to-end check of the section-reader (Cambridge GO / Readium) hybrid mode
-// in a real Chromium. The fixture mirrors the structure found on Cambridge GO:
+// End-to-end check of the section-reader (Cambridge GO / Readium) screenshot
+// mode in a real Chromium. The fixture mirrors the structure found on Cambridge GO:
 // top page -> cross-origin viewer frame -> #reflow-scrolling-container
 // (overflow hidden) -> iframe.content-sandbox sized to its section, plus
 // #next-page-button that loads the next section and hides on the last one.
@@ -122,26 +122,35 @@ ${PARAGRAPHS.slice(28).map((p) => `<p>${p}</p>`).join('\n')}`,
 };
 const ORDER = Object.keys(SECTIONS);
 
-const VIEWER = `<!doctype html><html><head><style>
+// layout 'outer': the frame grows to its section and a container scrolls (as
+// found on Cambridge GO); layout 'inner': fixed frame, the section scrolls.
+// Both fade the section in after loading.
+const viewer = (layout) => `<!doctype html><html><head><style>
 html,body{margin:0;height:100%;overflow:hidden;font:16px sans-serif}
 #bar{height:40px;background:#eee}
 #reflow-scrolling-container{position:absolute;top:40px;bottom:0;left:0;right:0;overflow:hidden}
-iframe.content-sandbox{border:0;width:100%;display:block}
+iframe.content-sandbox{border:0;width:100%;display:block;opacity:0;transition:opacity .6s}
+iframe.content-sandbox.shown{opacity:1}
 #next-page-button{position:absolute;right:4px;top:4px}
 </style></head><body>
 <div id="bar"><button id="next-page-button">Next</button></div>
 <div id="reflow-scrolling-container"><iframe class="content-sandbox" src="ch01.xhtml"></iframe></div>
 <script>
+const layout = ${JSON.stringify(layout)};
 const order = ${JSON.stringify(ORDER)};
 const frame = document.querySelector('iframe.content-sandbox');
 const next = document.querySelector('#next-page-button');
 const scroller = document.querySelector('#reflow-scrolling-container');
 let index = 0;
 frame.addEventListener('load', () => {
-  frame.style.height = frame.contentDocument.documentElement.scrollHeight + 'px';
+  frame.classList.remove('shown');
+  frame.style.height = layout === 'outer'
+    ? frame.contentDocument.documentElement.scrollHeight + 'px'
+    : scroller.clientHeight + 'px';
   scroller.scrollTop = 0;
   next.style.display = index >= order.length - 1 ? 'none' : '';
   location.hash = 'book/151/' + order[index];
+  setTimeout(() => frame.classList.add('shown'), 200);
 });
 next.addEventListener('click', () => {
   if (index >= order.length - 1) return;
@@ -150,7 +159,7 @@ next.addEventListener('click', () => {
 });
 </script></body></html>`;
 
-test('section reader: hybrid capture of a Readium-like reader in nested cross-origin frames', { timeout: 180_000 }, async (t) => {
+for (const layout of ['outer', 'inner']) test(`section reader (${layout} scroll): screenshots of every screen of every section`, { timeout: 180_000 }, async (t) => {
   const chrome = findChrome();
   if (!chrome) return t.skip('no Chromium found (set PAGEMUNCHER_CHROME)');
   if (!fs.existsSync(path.join(OUT, 'content.js'))) return t.skip('run npm run build first');
@@ -174,7 +183,7 @@ test('section reader: hybrid capture of a Readium-like reader in nested cross-or
       res.end(body);
     };
     if (name === 'top.html') return send('text/html', `<!doctype html><title>Test Book</title><body style="margin:0"><iframe src="http://localhost:${port}/viewer.html" style="border:0;width:100vw;height:100vh"></iframe></body>`);
-    if (name === 'viewer.html') return send('text/html', VIEWER);
+    if (name === 'viewer.html') return send('text/html', viewer(layout));
     if (SECTIONS[name]) return send('text/html', `<!doctype html><html><head><style>body{margin:16px;font:16px/1.5 serif}</style></head><body>${SECTIONS[name]}</body></html>`);
     if (name === 'figure.bmp') return send('image/bmp', figure);
     if (name === 'icon.bmp') return send('image/bmp', icon);
@@ -256,9 +265,7 @@ test('section reader: hybrid capture of a Readium-like reader in nested cross-or
           .sort((a, b) => a.index - b.index)
           .map((p) => ({
             index: p.index, width: p.width, height: p.height, mime: p.mime, size: p.blob?.size || 0,
-            counterText: p.counterText, textLayer: p.textLayer, ocrText: p.ocrText, ocrEngine: p.ocrEngine,
-            markdown: p.markdown,
-            figures: (p.figures || []).map((f) => ({ name: f.name, alt: f.alt, width: f.width, height: f.height, size: f.blob?.size || 0 }))
+            counterText: p.counterText, ocrText: p.ocrText, textLayer: p.textLayer
           })));
         req.onerror = () => reject(req.error);
       };
@@ -280,46 +287,43 @@ test('section reader: hybrid capture of a Readium-like reader in nested cross-or
           };
         };
       })`);
-      fs.mkdirSync(process.env.PM_DUMP, { recursive: true });
-      for (const d of dump) fs.writeFileSync(path.join(process.env.PM_DUMP, d.name), Buffer.from(d.b64, 'base64'));
-      fs.writeFileSync(path.join(process.env.PM_DUMP, 'pages.json'), JSON.stringify(pages, null, 1));
+      const dir = path.join(process.env.PM_DUMP, layout);
+      fs.rmSync(dir, { recursive: true, force: true });
+      fs.mkdirSync(dir, { recursive: true });
+      for (const d of dump) fs.writeFileSync(path.join(dir, d.name), Buffer.from(d.b64, 'base64'));
+      fs.writeFileSync(path.join(dir, 'pages.json'), JSON.stringify({ pages, trace: final.trace }, null, 1));
     }
 
     const chapterOne = pages.filter((p) => /^Chapter One · /.test(p.counterText));
     assert.ok(chapterOne.length >= 3, `chapter one is split into screens (got ${chapterOne.length})`);
-    assert.ok(pages.some((p) => /^Chapter Two · 1$/.test(p.counterText)), 'chapter two captured');
-    assert.ok(pages.some((p) => /^Acknowledgements · 1$/.test(p.counterText)), 'last section captured');
+    // short sections: exactly one screen, no blank tail screens
+    assert.deepEqual(pages.filter((p) => /^Chapter Two/.test(p.counterText)).map((p) => p.counterText), ['Chapter Two · 1']);
+    assert.deepEqual(pages.filter((p) => /^Acknowledgements/.test(p.counterText)).map((p) => p.counterText), ['Acknowledgements · 1']);
 
     for (const p of pages) {
       assert.ok(p.size > 1000 && p.width > 300 && p.height > 8, `screenshot stored for ${p.counterText}`);
       assert.ok(p.height <= 700 * 2, `screen fits the viewport: ${p.counterText}`);
-      assert.equal(p.ocrEngine, 'text-layer', 'DOM text replaces OCR');
+      assert.equal(p.textLayer, null, 'no DOM text: OCR runs in the Studio');
+      assert.equal(p.ocrText, null, 'no DOM text: OCR runs in the Studio');
     }
 
-    // Every paragraph exactly once, in order: no lost or repeated text at screen cuts.
-    const allText = pages.map((p) => p.textLayer || '').join('\n');
-    let last = -1;
-    for (const para of PARAGRAPHS) {
-      const count = allText.split(para).length - 1;
-      assert.equal(count, 1, `"${para.slice(0, 13)}" appears once (got ${count})`);
-      const at = allText.indexOf(para);
-      assert.ok(at > last, `"${para.slice(0, 13)}" is in order`);
-      last = at;
+    // Each section captured to its end, by a scroll that really moved the text.
+    const done = (final.trace || []).filter((line) => / screens=/.test(line));
+    assert.equal(done.length, 3, final.trace?.join('\n'));
+    for (const line of done) {
+      assert.doesNotMatch(line, /STUCK/, line);
+      const [, got, total] = line.match(/captured=(\d+)\/(\d+)/);
+      // the fixture's top page has scrollbars (~15 px) that hide the very end
+      assert.ok(Number(got) >= Number(total) - 20, line);
     }
+    for (const line of (final.trace || []).filter((l) => /settled=/.test(l))) assert.match(line, /settled=true/, line);
 
-    const md = pages.map((p) => p.markdown || '').join('\n\n');
-    assert.match(md, /^# Chapter One$/m);
-    assert.match(md, /^## Acknowledgements$/m);
-    assert.match(md, /^- Second \*\*bold\*\* point$/m);
-    assert.match(md, /^\| Word \| Meaning \|$/m);
-    assert.match(md, /^\| cloud \| water \\\| vapour \|$/m);
-    assert.match(md, /!\[Diagram of the water cycle\]\(images\/figure_0001\.png\)/);
-    assert.match(allText, /\[Figure: Diagram of the water cycle\]/);
-
-    const figures = pages.flatMap((p) => p.figures);
-    assert.equal(figures.length, 1, 'one figure; the 16 px icon is skipped');
-    assert.deepEqual([figures[0].width, figures[0].height], [200, 100]);
-    assert.ok(figures[0].size > 500, 'figure pixels stored');
+    // Screens of a section stack to the section height: nothing lost or repeated.
+    const ch1 = done.find((l) => l.startsWith('ch01'));
+    const ch1Height = Number(ch1.match(/captured=\d+\/(\d+)/)[1]);
+    const stacked = chapterOne.reduce((n, p) => n + p.height, 0); // headless: devicePixelRatio 1
+    const ch1Captured = Number(ch1.match(/captured=(\d+)/)[1]);
+    assert.ok(Math.abs(stacked - ch1Captured) <= chapterOne.length * 2 + 2, `stacked ${Math.round(stacked)} vs captured ${ch1Captured} of ${ch1Height}`);
   } finally {
     for (const s of sessions) s.close();
     const exited = new Promise((r) => browser.once('exit', r));

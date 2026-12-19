@@ -121,14 +121,6 @@ export async function hasSignature(bookId, signature) {
 export async function addPage(bookId, pageData) {
   const db = await openDb();
   const blob = pageData.blob || (pageData.dataUrl ? await dataUrlToBlob(pageData.dataUrl) : null);
-  // Figures copied from the reader's <img> elements (section readers). Convert
-  // before the transaction opens: awaiting non-IDB work would commit it.
-  const figures = [];
-  for (const fig of Array.isArray(pageData.figures) ? pageData.figures : []) {
-    const figBlob = fig.blob || (fig.dataUrl ? await dataUrlToBlob(fig.dataUrl) : null);
-    if (!figBlob || !fig.name) continue;
-    figures.push({ name: String(fig.name), alt: fig.alt || '', width: fig.width || 0, height: fig.height || 0, blob: figBlob });
-  }
 
   const tx = db.transaction(['books', 'pages'], 'readwrite');
   const pagesStore = tx.objectStore('pages');
@@ -161,8 +153,6 @@ export async function addPage(bookId, pageData) {
     filename: pageData.filename || `page_${String(nextIndex).padStart(4, '0')}.jpg`,
     counterText: pageData.counterText || null,
     textLayer: pageData.textLayer || null,
-    markdown: pageData.markdown || null,
-    figures: figures.length ? figures : null,
     ocrText: pageData.ocrText ?? (pageData.textLayer || null),
     ocrWords: pageData.ocrWords || null,
     ocrConfidence: pageData.ocrConfidence ?? (pageData.textLayer ? 100 : null),
