@@ -140,6 +140,32 @@ const noRemoteTesseractDefaults = {
   }
 };
 
+// The content script runs in web pages, which cannot fetch chrome-extension://
+// files that are not web-accessible. Compile the strings it uses (hud, status)
+// of every UI locale into content.js instead of fetching locales/*.json.
+const CONTENT_LOCALE_SECTIONS = ['hud', 'status'];
+const contentLocales = {
+  name: 'content-locales',
+  setup(b) {
+    b.onResolve({ filter: /^pagemuncher:content-locales$/ }, (args) => ({ path: args.path, namespace: 'pagemuncher' }));
+    b.onLoad({ filter: /.*/, namespace: 'pagemuncher' }, () => {
+      const dir = path.join(ROOT, 'src/shared/locales');
+      const table = {};
+      for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
+        const base = path.basename(file, '.json');
+        const code = base === 'rus' ? 'ru' : base;
+        const data = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
+        table[code] = {};
+        for (const section of CONTENT_LOCALE_SECTIONS) {
+          if (!data[section]) throw new Error(`locales/${file}: missing section "${section}" used by content.js`);
+          table[code][section] = data[section];
+        }
+      }
+      return { contents: `export default ${JSON.stringify(table)};`, loader: 'js' };
+    });
+  }
+};
+
 // Remove the remote-code default (tesseract.js-core on jsDelivr) from the prebuilt
 // Tesseract worker; studio.js always passes corePath from vendor/tesseract.
 // The language-data default (@tesseract.js-data, .traineddata files) stays: it is
@@ -174,7 +200,8 @@ async function run() {
     format: 'iife',
     target: 'chrome120',
     outfile: path.join(OUT, 'content.js'),
-    minify: false
+    minify: false,
+    plugins: [contentLocales]
   });
 
   await build({

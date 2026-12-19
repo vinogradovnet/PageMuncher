@@ -40,6 +40,13 @@ export function toBcp47(code) {
 }
 
 const cache = new Map();
+// Locales compiled into a bundle (the content script): web pages cannot fetch
+// chrome-extension:// files that are not web-accessible, so these never use fetch.
+const bundled = new Map();
+
+export function registerBundledLocales(table) {
+  for (const [code, data] of Object.entries(table || {})) bundled.set(code, data);
+}
 let messages = {};
 let locale = 'en';
 let storageArea = null;
@@ -80,6 +87,7 @@ export function normalizeLocale(value) {
 }
 
 export async function loadLocale(code) {
+  if (bundled.has(code)) return bundled.get(code);
   if (cache.has(code)) return cache.get(code);
   const fileCode = code === 'ru' ? 'rus' : code;
   const localeUrl = assetUrl(`locales/${fileCode}.json`);
