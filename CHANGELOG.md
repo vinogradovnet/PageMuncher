@@ -4,6 +4,15 @@ All notable changes to PageMuncher are documented in this file.
 
 ## [Unreleased]
 
+## [1.1.9] - 2026-12-19
+
+### Fixed
+- Capture did not start on Kindle Cloud Reader: the content script fetched `chrome-extension://<id>/locales/*.json`, which a web page cannot load because the files are not web-accessible. Chrome returned `chrome-extension://invalid/` and the capture loop stopped with `TypeError: Failed to fetch`. The HUD and status strings of all 18 UI locales are now compiled into `content.js` at build time, so the content script fetches nothing from the extension and no new manifest entries are needed.
+- Errors that stop a capture are shown in the on-page HUD instead of failing silently.
+
+### Added
+- Headless Chromium test that loads the built extension, starts a capture on a local page and fails on any `chrome-extension://` fetch from the page.
+
 ## [1.1.8] - 2026-12-16
 
 ### Fixed
