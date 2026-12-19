@@ -3,7 +3,7 @@
 
 import { nextPageControl, RENDERER_SELECTOR } from './dom.js';
 
-function sendKey(target, keyName) {
+export function sendKey(target, keyName) {
   const keyMap = {
     ArrowRight: { key: 'ArrowRight', code: 'ArrowRight', keyCode: 39, which: 39 },
     ArrowLeft: { key: 'ArrowLeft', code: 'ArrowLeft', keyCode: 37, which: 37 },

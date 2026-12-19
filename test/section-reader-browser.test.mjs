@@ -28,6 +28,7 @@ function findChrome() {
   return null;
 }
 
+const ch1Line = (lines) => lines.find((l) => l.startsWith('ch01')) || '';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function waitFor(fn, timeoutMs, label) {
@@ -122,9 +123,13 @@ ${PARAGRAPHS.slice(28).map((p) => `<p>${p}</p>`).join('\n')}`,
 };
 const ORDER = Object.keys(SECTIONS);
 
-// layout 'outer': the frame grows to its section and a container scrolls (as
-// found on Cambridge GO); layout 'inner': fixed frame, the section scrolls.
-// Both fade the section in after loading.
+// layout 'cambridge': as measured live on Cambridge GO: the section document
+// wraps its content in #reflow-scrolling-container and only reacts to keys
+// dispatched to the section document: PageDown scrolls one whole screen,
+// ArrowRight opens the next section (the Next button still works).
+// layout 'outer': the frame grows to its section and a viewer container
+// scrolls; layout 'inner': fixed frame, the section document scrolls; no keys.
+// All fade the section in after loading.
 const viewer = (layout) => `<!doctype html><html><head><style>
 html,body{margin:0;height:100%;overflow:hidden;font:16px sans-serif}
 #bar{height:40px;background:#eee}
@@ -142,24 +147,40 @@ const frame = document.querySelector('iframe.content-sandbox');
 const next = document.querySelector('#next-page-button');
 const scroller = document.querySelector('#reflow-scrolling-container');
 let index = 0;
+function nextSection() {
+  if (index >= order.length - 1) return;
+  index++;
+  setTimeout(() => { frame.src = order[index]; }, 150);
+}
 frame.addEventListener('load', () => {
   frame.classList.remove('shown');
+  const doc = frame.contentDocument;
+  if (layout === 'cambridge') {
+    const box = doc.createElement('div');
+    box.id = 'reflow-scrolling-container';
+    box.style.cssText = 'height:' + scroller.clientHeight + 'px;overflow:hidden';
+    while (doc.body.firstChild) box.appendChild(doc.body.firstChild);
+    doc.body.appendChild(box);
+    doc.body.style.margin = '0';
+    box.style.padding = '16px';
+    box.style.boxSizing = 'border-box';
+    doc.addEventListener('keydown', (e) => {
+      if (e.key === 'PageDown') { box.scrollTop += box.clientHeight; e.preventDefault(); }
+      if (e.key === 'ArrowRight') { nextSection(); e.preventDefault(); }
+    });
+  }
   frame.style.height = layout === 'outer'
-    ? frame.contentDocument.documentElement.scrollHeight + 'px'
+    ? doc.documentElement.scrollHeight + 'px'
     : scroller.clientHeight + 'px';
   scroller.scrollTop = 0;
   next.style.display = index >= order.length - 1 ? 'none' : '';
   location.hash = 'book/151/' + order[index];
   setTimeout(() => frame.classList.add('shown'), 200);
 });
-next.addEventListener('click', () => {
-  if (index >= order.length - 1) return;
-  index++;
-  setTimeout(() => { frame.src = order[index]; }, 150);
-});
+next.addEventListener('click', nextSection);
 </script></body></html>`;
 
-for (const layout of ['outer', 'inner']) test(`section reader (${layout} scroll): screenshots of every screen of every section`, { timeout: 180_000 }, async (t) => {
+for (const layout of ['cambridge', 'outer', 'inner']) test(`section reader (${layout} scroll): screenshots of every screen of every section`, { timeout: 180_000 }, async (t) => {
   const chrome = findChrome();
   if (!chrome) return t.skip('no Chromium found (set PAGEMUNCHER_CHROME)');
   if (!fs.existsSync(path.join(OUT, 'content.js'))) return t.skip('run npm run build first');
@@ -317,6 +338,15 @@ for (const layout of ['outer', 'inner']) test(`section reader (${layout} scroll)
       assert.ok(Number(got) >= Number(total) - 20, line);
     }
     for (const line of (final.trace || []).filter((l) => /settled=/.test(l))) assert.match(line, /settled=true/, line);
+
+    // two keys where the reader supports them, fallbacks elsewhere
+    const turns = (final.trace || []).filter((l) => / next=/.test(l));
+    assert.equal(turns.length, 2, final.trace?.join('\n'));
+    for (const line of turns) assert.match(line, layout === 'cambridge' ? /next=ArrowRight/ : /next=button/, line);
+    if (layout === 'cambridge') {
+      assert.match(ch1Line(done), /scroll=#reflow-scrolling-container/);
+      assert.match(ch1Line(done), /pagedown=[1-9]/);
+    }
 
     // Screens of a section stack to the section height: nothing lost or repeated.
     const ch1 = done.find((l) => l.startsWith('ch01'));

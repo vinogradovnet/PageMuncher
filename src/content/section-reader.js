@@ -1,11 +1,16 @@
+import { sendKey } from './turning.js';
+
 // Section readers (Cambridge GO and other Readium-based web readers):
 // the book is split into HTML sections. Each section is one long scrolling
 // strip inside iframe.content-sandbox; #next-page-button loads the next one.
 //
-// Screenshot capture, like Kindle: the strip is scrolled down screen by
-// screen (Page Down), each screen is cut at a text-line or image boundary so no
-// line is split or repeated, then the next section is opened (the reader's
-// Next button, the same as ArrowRight). Text is recognised later by OCR in the
+// Screenshot capture with two keys, like a reader: PageDown scrolls the
+// section screen by screen, ArrowRight opens the next section. On Cambridge GO
+// the keys only work when dispatched to the section document (the reader's
+// own handlers scroll #reflow-scrolling-container inside it); measured live.
+// Each screen is cut at a text-line or image boundary and the scroll position
+// corrected, so no line is split or repeated. Fallbacks: scrollTop when
+// PageDown does not move, the Next button when ArrowRight does not turn. Text is recognised later by OCR in the
 // Studio, so the page keeps its look: layout, fonts, figures and tables.
 // Nothing is downloaded from the publisher: only what the reader shows.
 
@@ -339,6 +344,102 @@ async function scrollToSectionTop(frame, memo) {
 }
 
 // ---------------------------------------------------------------------------
+// Scroll models. "inner": a scrollable element inside the section document
+// (Cambridge GO: #reflow-scrolling-container; plain readers: the document
+// itself). "outer": the frame is as tall as its section and something in the
+// viewer scrolls (handled by the measured candidates above).
+
+function innerScroller(doc) {
+  let best = null;
+  for (const el of [doc.scrollingElement, ...doc.querySelectorAll('*')]) {
+    if (el && el.scrollHeight > el.clientHeight + 4 && el.clientHeight > 40 && (!best || el.scrollHeight > best.scrollHeight)) best = el;
+  }
+  return best;
+}
+
+async function waitFor(fn, timeoutMs, stepMs = 50) {
+  const end = Date.now() + timeoutMs;
+  while (Date.now() < end) {
+    if (fn()) return true;
+    await sleep(stepMs);
+  }
+  return !!fn();
+}
+
+async function waitStill(read, timeoutMs = 1500) {
+  let last = read();
+  let still = 0;
+  const end = Date.now() + timeoutMs;
+  while (Date.now() < end && still < 3) {
+    await nextFrame();
+    const now = read();
+    still = now === last ? still + 1 : 0;
+    last = now;
+  }
+}
+
+function makeModel(frame, doc, memo) {
+  const S = innerScroller(doc);
+  if (S) {
+    const viewTop = () => {
+      const origin = frameContentOrigin(frame);
+      if (S === doc.scrollingElement) return origin.y;
+      return origin.y + S.getBoundingClientRect().top + S.clientTop;
+    };
+    return {
+      kind: S === doc.scrollingElement ? 'section-document' : (S.id ? `#${S.id}` : S.tagName.toLowerCase()),
+      clip(area) {
+        if (S === doc.scrollingElement) return area;
+        const origin = frameContentOrigin(frame);
+        const r = S.getBoundingClientRect();
+        return {
+          top: Math.max(area.top, origin.y + r.top + S.clientTop),
+          bottom: Math.min(area.bottom, origin.y + r.top + S.clientTop + S.clientHeight),
+          left: Math.max(area.left, origin.x + r.left + S.clientLeft),
+          right: Math.min(area.right, origin.x + r.left + S.clientLeft + S.clientWidth)
+        };
+      },
+      top: () => viewTop() - S.scrollTop,
+      height: () => S.scrollHeight,
+      async reset() {
+        S.scrollTop = 0;
+        await nextFrame();
+      },
+      // Page Down, then put the first uncaptured line exactly at the top.
+      async advance(delta) {
+        const before = S.scrollTop;
+        const desired = before + delta;
+        if (memo.pageDown !== false) {
+          sendKey(doc, 'PageDown');
+          const moved = await waitFor(() => S.scrollTop !== before, memo.pageDown ? 1500 : 700);
+          if (moved) await waitStill(() => S.scrollTop);
+          if (memo.pageDown === undefined) memo.pageDown = moved;
+          if (moved) memo.keyScrolls++;
+        }
+        if (S.scrollTop === before || S.scrollTop > desired + 1) {
+          if (S.scrollTop !== before) memo.corrections++;
+          else memo.scrollTopMoves++;
+          S.scrollTop = desired;
+          await nextFrame();
+        }
+        return S.scrollTop - before;
+      }
+    };
+  }
+  return {
+    kind: 'outer',
+    clip: (area) => area,
+    top: () => docTop(frame),
+    height: () => contentHeight(doc),
+    reset: () => scrollToSectionTop(frame, memo),
+    async advance(delta) {
+      memo.scrollTopMoves++;
+      return scrollBy(frame, delta, memo);
+    }
+  };
+}
+
+// ---------------------------------------------------------------------------
 // Screenshot crop.
 
 async function cropScreenshot(dataUrl, area, offset, quality, lossless) {
@@ -387,10 +488,21 @@ function bookInfo() {
   return { id: `section-reader:${location.hostname}:${id}`, title };
 }
 
-// Short diagnostic trail, returned with PING: which element scrolled, how tall
-// each section was, where screens were cut. No book text.
+// Short diagnostic trail, returned with PING: how the section scrolled and
+// turned, its height, the screens. No book text.
 function trace(state, line) {
   state.trace = [...(state.trace || []).slice(-299), line];
+}
+
+async function waitSectionChange(key, timeoutMs, state) {
+  const end = Date.now() + timeoutMs;
+  while (Date.now() < end && !state.stopRequested) {
+    await sleep(100);
+    const current = findSectionReader()?.frame;
+    const k = current ? sectionKey(current) : '';
+    if (k && k !== key && current.contentDocument?.readyState !== 'loading') return true;
+  }
+  return false;
 }
 
 export async function runSectionReaderCapture({ options, state, t, updateHud, reportStatus, captureFrame }) {
@@ -408,7 +520,9 @@ export async function runSectionReaderCapture({ options, state, t, updateHud, re
   state.trace = [];
   await chrome.runtime.sendMessage({ type: 'CAPTURE_START_BOOK', book: { id: book.id, title: book.title, source: 'section-reader' } });
 
-  const memo = { scroller: null, how: '' };
+  // learned once per run: does PageDown / ArrowRight work on this reader?
+  const memo = { scroller: null, how: '', pageDown: undefined, arrow: undefined };
+  const visited = new Set();
   let lastCaptureAt = 0;
   let sectionIndex = 0;
 
@@ -419,28 +533,36 @@ export async function runSectionReaderCapture({ options, state, t, updateHud, re
     if (!doc?.body) throw new Error('section document is not accessible');
     const key = sectionKey(frame);
     const file = sectionFile(key);
+    if (visited.has(key)) {
+      // the reader went back or loops: stop instead of capturing twice
+      trace(state, `${file}: already captured, stop`);
+      state.lastStatus = 'completed';
+      return;
+    }
+    visited.add(key);
     sectionIndex++;
     const heading = cleanText(doc.querySelector('h1,h2,h3')?.innerText || '').split('\n')[0].slice(0, 80);
     const label = heading || file;
 
-    await scrollToSectionTop(frame, memo);
-    memo.how = '';
+    const model = makeModel(frame, doc, memo);
+    Object.assign(memo, { keyScrolls: 0, corrections: 0, scrollTopMoves: 0 });
+    await model.reset();
     let capturedTo = 0; // section content captured so far, from the top of the section
     let screen = 0;
-    let stuck = false;
     let unreachable = 0;
+    let stuck = false;
 
     while (!state.stopRequested && screen < MAX_SCREENS_PER_SECTION) {
       await nextFrame();
       const offset = await frameOffset();
-      const area = visibleArea(frame, offset);
-      const top = docTop(frame);
-      const height = contentHeight(doc);
+      const area = model.clip(visibleArea(frame, offset));
+      const top = model.top();
+      const height = model.height();
       const contentEnd = top + height;
       const start = Math.max(area.top, top + capturedTo);
       const limit = Math.min(area.bottom, contentEnd);
       const lastScreen = contentEnd <= area.bottom + 1;
-      if (screen === 0) trace(state, `${file}: settled=${settled} height=${height} area=${Math.round(area.top)}-${Math.round(area.bottom)}`);
+      if (screen === 0) trace(state, `${file}: settled=${settled} scroller=${model.kind} height=${height} area=${Math.round(area.top)}-${Math.round(area.bottom)}`);
 
       if (limit - start >= 8) {
         const origin = frameContentOrigin(frame);
@@ -479,9 +601,8 @@ export async function runSectionReaderCapture({ options, state, t, updateHud, re
       }
 
       if (lastScreen || capturedTo >= height - 1) break;
-      // Page Down: bring the first uncaptured line to the top of the visible area.
       const delta = top + capturedTo - area.top;
-      const moved = await scrollBy(frame, delta, memo);
+      const moved = await model.advance(delta);
       if (moved < 1) {
         // Nothing scrolls: at the very end the rest may sit under the page's
         // own scrollbars; anything larger means scrolling does not work here.
@@ -489,32 +610,33 @@ export async function runSectionReaderCapture({ options, state, t, updateHud, re
         stuck = unreachable > 40;
         break;
       }
-      await sleep(150);
+      await sleep(120);
     }
-    trace(state, `${file}: screens=${screen} captured=${Math.round(capturedTo)}/${contentHeight(doc)} scroll=${memo.how || '-'}${unreachable ? ` unreachable=${unreachable}` : ''}${stuck ? ' STUCK' : ''}`);
+    trace(state, `${file}: screens=${screen} captured=${Math.round(capturedTo)}/${model.height()} scroll=${model.kind === 'outer' ? (memo.how || '-') : model.kind} pagedown=${memo.keyScrolls} corrected=${memo.corrections} scrolltop=${memo.scrollTopMoves}${unreachable ? ` unreachable=${unreachable}` : ''}${stuck ? ' STUCK' : ''}`);
 
     if (state.stopRequested) break;
 
-    // next section (the reader's Next button = ArrowRight)
+    // Next section: ArrowRight to the section document, the Next button as fallback.
     const next = document.querySelector(NEXT_SELECTOR);
     if (!isVisible(next)) {
       state.lastStatus = 'completed';
       return;
     }
     await sleep(delayMs);
-    next.click();
-    const deadline = Date.now() + SECTION_TIMEOUT_MS;
-    let moved = false;
-    while (Date.now() < deadline && !state.stopRequested) {
-      await sleep(100);
-      const current = findSectionReader()?.frame;
-      const k = current ? sectionKey(current) : '';
-      if (k && k !== key && current.contentDocument?.readyState !== 'loading') {
-        moved = true;
-        break;
-      }
+    let turned = false;
+    let how = 'button';
+    if (memo.arrow !== false) {
+      sendKey(frame.contentDocument || doc, 'ArrowRight');
+      turned = await waitSectionChange(key, memo.arrow ? SECTION_TIMEOUT_MS : 3000, state);
+      if (memo.arrow === undefined) memo.arrow = turned;
+      if (turned) how = 'ArrowRight';
     }
-    if (!moved && !state.stopRequested) {
+    if (!turned && !state.stopRequested) {
+      next.click();
+      turned = await waitSectionChange(key, SECTION_TIMEOUT_MS, state);
+    }
+    trace(state, `${file}: next=${turned ? how : 'failed'}`);
+    if (!turned && !state.stopRequested) {
       state.lastStatus = 'turn_failed';
       return;
     }
