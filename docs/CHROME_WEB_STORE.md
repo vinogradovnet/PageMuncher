@@ -34,7 +34,7 @@ The generated package includes `LICENSE.txt`, `THIRD_PARTY_NOTICES.txt` and the 
 
 ## Permissions justification
 
-Explain each requested permission by its user-facing feature. Keep declarations aligned with the manifest and code. Host access to Amazon reader domains is for the optional capture feature; do not describe the extension as downloading protected book files or bypassing DRM.
+Explain each requested permission by its user-facing feature. Keep declarations aligned with the manifest and code. Host access to Amazon reader domains and to the two Cambridge GO hosts (`www.cambridge.org` and `elevate-s3.cambridge.org`, where the reader frame lives) is for the optional capture feature; do not describe the extension as downloading protected book files or bypassing DRM.
 
 ## Review notes
 

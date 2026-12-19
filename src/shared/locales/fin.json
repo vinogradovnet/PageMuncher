@@ -42,7 +42,6 @@
     "deleteAllConfirm": "Poistetaanko kaikki tallennetut kirjat, kuvakaappaukset ja OCR-tulokset selaimen välimuistista?",
     "language": "Käyttöliittymän kieli",
     "sectionReaderDetected": "Osiolukija tunnistettu (Cambridge)",
-    "sectionReaderPermission": "Kirjan kehysten lukemiseen tarvitaan pääsy cambridge.org-sivustoon. Napsauta Kaappaa uudelleen ja salli.",
     "sectionReaderMissing": "Sivulta ei löytynyt kirjanlukijaa. Avaa kirjan osio ja yritä uudelleen."
   },
   "studio": {

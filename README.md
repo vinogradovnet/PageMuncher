@@ -76,7 +76,7 @@ PageMuncher is independent and is not affiliated with, endorsed by or authorized
 - External network requests happen **only** when you explicitly:
   1. Select one of the 16 non-bundled OCR languages (downloads the Tesseract `.traineddata.gz` once and caches it locally).
   2. Enable the optional BYOK Vision AI re-read (sends only the flagged page image to the endpoint you configure — or stays 100% local with Ollama).
-- `host_permissions` cover the 20 `read.amazon.*` domains for Kindle Cloud Reader capture.
+- `host_permissions` cover the 20 `read.amazon.*` domains for Kindle Cloud Reader capture and two Cambridge GO hosts (`www.cambridge.org`, `elevate-s3.cambridge.org`): the Cambridge reader shows the book in a frame from `elevate-s3.cambridge.org`, which the click-time `activeTab` grant does not cover.
 - `optional_host_permissions` (`https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`) are requested only if you use Universal Web Reader mode or a custom Vision API endpoint.
 
 ## Installation (Chrome / Edge / Brave / Arc)

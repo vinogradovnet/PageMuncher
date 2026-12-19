@@ -28,9 +28,9 @@ const els = {
 let currentTab = null;
 let isKindle = false;
 let isSectionHost = false;
-// Section readers (Cambridge GO): the book sits in cross-origin nested frames,
-// which activeTab does not cover, so these origins are requested on click.
-const SECTION_READER_ORIGINS = ['https://*.cambridge.org/*'];
+// Section readers (Cambridge GO): the book sits in a cross-origin nested frame
+// (elevate-s3.cambridge.org), which activeTab does not cover; both hosts are in
+// host_permissions, so no prompt at capture time.
 const SECTION_READER_HOST = /(^|\.)cambridge\.org$/i;
 let currentBookId = null;
 let isRunning = false;
@@ -185,16 +185,6 @@ els.btnCapture.addEventListener('click', async () => {
     await chrome.tabs.sendMessage(currentTab.id, { type: 'STOP_CAPTURE', locale: getLocale() }).catch(() => {});
     updateRunButton(false);
     els.liveText.textContent = t('popup.stopping');
-    return;
-  }
-
-  // Must run before the first await: permission prompts need the click gesture.
-  const sectionAccess = isSectionHost
-    ? chrome.permissions.request({ origins: SECTION_READER_ORIGINS }).catch(() => false)
-    : Promise.resolve(true);
-  if (isSectionHost && !(await sectionAccess)) {
-    els.liveBox.classList.remove('hidden');
-    els.liveText.textContent = t('popup.sectionReaderPermission');
     return;
   }
 

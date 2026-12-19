@@ -42,7 +42,6 @@
     "deleteAllConfirm": "Slette alle lagrede bøker, skjermbilder og OCR-resultater fra nettleserens hurtigbuffer?",
     "language": "Grensesnittspråk",
     "sectionReaderDetected": "Seksjonsleser funnet (Cambridge)",
-    "sectionReaderPermission": "Tilgang til cambridge.org trengs for å lese bokens rammer. Klikk Fang igjen og tillat det.",
     "sectionReaderMissing": "Fant ingen bokleser på siden. Åpne en seksjon av boken og prøv igjen."
   },
   "studio": {

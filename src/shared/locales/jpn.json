@@ -42,7 +42,6 @@
     "deleteAllConfirm": "保存したすべての書籍、スクリーンショット、OCR 結果をブラウザーのキャッシュから削除しますか？",
     "language": "インターフェースの言語",
     "sectionReaderDetected": "セクション型リーダーを検出しました（Cambridge）",
-    "sectionReaderPermission": "本のフレームを読むには cambridge.org へのアクセスが必要です。もう一度キャプチャをクリックして許可してください。",
     "sectionReaderMissing": "このページに本のリーダーが見つかりません。本のセクションを開いてからもう一度お試しください。"
   },
   "studio": {

@@ -42,7 +42,6 @@
     "deleteAllConfirm": "Smazat všechny uložené knihy, snímky a výsledky OCR z mezipaměti prohlížeče?",
     "language": "Jazyk rozhraní",
     "sectionReaderDetected": "Rozpoznána čtečka po oddílech (Cambridge)",
-    "sectionReaderPermission": "Ke čtení rámců knihy je potřeba přístup k cambridge.org. Klikněte znovu na Zachytit a povolte jej.",
     "sectionReaderMissing": "Na této stránce nebyla nalezena čtečka knihy. Otevřete oddíl knihy a zkuste to znovu."
   },
   "studio": {

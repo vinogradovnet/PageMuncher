@@ -42,7 +42,6 @@
     "deleteAllConfirm": "¿Borrar todos los libros, capturas y resultados OCR guardados de la caché del navegador?",
     "language": "Idioma de la interfaz",
     "sectionReaderDetected": "Lector por secciones detectado (Cambridge)",
-    "sectionReaderPermission": "Se necesita acceso a cambridge.org para leer los marcos del libro. Pulse Capturar de nuevo y permítalo.",
     "sectionReaderMissing": "No se encontró un lector de libros en esta página. Abra una sección del libro e inténtelo de nuevo."
   },
   "studio": {

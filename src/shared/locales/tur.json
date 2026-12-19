@@ -42,7 +42,6 @@
     "deleteAllConfirm": "Kaydedilen tüm kitaplar, ekran görüntüleri ve OCR sonuçları tarayıcı önbelleğinden silinsin mi?",
     "language": "Arayüz dili",
     "sectionReaderDetected": "Bölümlü okuyucu algılandı (Cambridge)",
-    "sectionReaderPermission": "Kitap çerçevelerini okumak için cambridge.org erişimi gerekiyor. Yakala’ya yeniden tıklayın ve izin verin.",
     "sectionReaderMissing": "Bu sayfada kitap okuyucu bulunamadı. Kitabın bir bölümünü açıp yeniden deneyin."
   },
   "studio": {

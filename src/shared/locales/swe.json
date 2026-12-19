@@ -42,7 +42,6 @@
     "deleteAllConfirm": "Ta bort alla sparade böcker, skärmbilder och OCR-resultat från webbläsarens cache?",
     "language": "Gränssnittsspråk",
     "sectionReaderDetected": "Avsnittsläsare hittad (Cambridge)",
-    "sectionReaderPermission": "Åtkomst till cambridge.org behövs för att läsa bokens ramar. Klicka på Fånga igen och tillåt det.",
     "sectionReaderMissing": "Ingen bokläsare hittades på sidan. Öppna ett avsnitt i boken och försök igen."
   },
   "studio": {

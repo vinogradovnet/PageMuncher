@@ -45,6 +45,7 @@ Choose **Individual** for an unincorporated developer or **Company** for a regis
 - **scripting:** Inject the bundled capture script into the active tab after the user explicitly starts capture, including Universal mode on a reader the user has granted access to.
 - **No `downloads` permission:** exports (TXT, Markdown, searchable PDF, ZIP) are saved through a download link on a blob URL, so the extension does not request `downloads`.
 - **host_permissions for regional read.amazon.com domains:** Detect and capture pages in Kindle Cloud Reader only when the user starts the optional capture flow. PageMuncher does not bypass DRM, download protected book files, or access the user's Amazon account.
+- **host_permissions for www.cambridge.org and elevate-s3.cambridge.org:** Capture the Cambridge GO web reader only when the user starts the optional capture flow. The reader page is on www.cambridge.org and shows the book in a frame from elevate-s3.cambridge.org; activeTab does not cover that frame. PageMuncher scrolls the reader and takes screenshots of what it shows; it does not download book files or access the user's account.
 - **optional_host_permissions for https://*/*, localhost, and 127.0.0.1:** Enable Universal mode on another reader only after the user grants access. Localhost and loopback permissions support optional local Ollama or other user-controlled Vision endpoints; no background request is made to these hosts.
 
 Request only permissions actually present in the uploaded manifest. Remove unused declarations before uploading a new package.

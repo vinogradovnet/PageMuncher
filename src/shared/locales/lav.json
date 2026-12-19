@@ -42,7 +42,6 @@
     "deleteAllConfirm": "Dzēst visas saglabātās grāmatas, ekrānuzņēmumus un OCR rezultātus no pārlūka kešatmiņas?",
     "language": "Saskarnes valoda",
     "sectionReaderDetected": "Atrasts sadaļu lasītājs (Cambridge)",
-    "sectionReaderPermission": "Lai lasītu grāmatas rāmjus, vajadzīga piekļuve cambridge.org. Vēlreiz nospiediet uztveršanu un atļaujiet.",
     "sectionReaderMissing": "Grāmatas lasītājs šajā lapā nav atrasts. Atveriet grāmatas sadaļu un mēģiniet vēlreiz."
   },
   "studio": {

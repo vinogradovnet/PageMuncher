@@ -42,7 +42,6 @@
     "deleteAllConfirm": "Delete all saved books, screenshots and OCR results from browser cache?",
     "language": "Interface language",
     "sectionReaderDetected": "Section reader detected (Cambridge)",
-    "sectionReaderPermission": "Access to cambridge.org is needed to read the book frames. Click Capture again and allow it.",
     "sectionReaderMissing": "Book reader not found on this page. Open a book section and try again."
   },
   "studio": {

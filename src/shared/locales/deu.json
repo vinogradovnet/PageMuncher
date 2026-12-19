@@ -42,7 +42,6 @@
     "deleteAllConfirm": "Alle gespeicherten Bücher, Screenshots und OCR-Ergebnisse aus dem Browser-Cache löschen?",
     "language": "Sprache der Oberfläche",
     "sectionReaderDetected": "Abschnitts-Reader erkannt (Cambridge)",
-    "sectionReaderPermission": "Zugriff auf cambridge.org ist nötig, um die Buch-Frames zu lesen. Erneut auf Aufnahme klicken und erlauben.",
     "sectionReaderMissing": "Kein Buch-Reader auf dieser Seite gefunden. Öffnen Sie einen Buchabschnitt und versuchen Sie es erneut."
   },
   "studio": {
