@@ -40,7 +40,9 @@
     "noBooks": "Сохранённых книг пока нет",
     "bookStats": "{count} стр. · OCR {ocr}",
     "deleteAllConfirm": "Удалить все сохранённые книги, скриншоты и результаты OCR из кэша браузера?",
-    "language": "Язык интерфейса"
+    "language": "Язык интерфейса",
+    "sectionReaderDetected": "Обнаружен ридер по разделам (Cambridge)",
+    "sectionReaderMissing": "Ридер книги на странице не найден. Откройте раздел книги и попробуйте снова."
   },
   "studio": {
     "subtitle": "100% локально · Без ограничений · Бесплатно",
@@ -148,7 +150,8 @@
     "stopping": "Остановка…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} стр.",
-    "done": "PageMuncher завершён: +{count} новых стр. ({status})"
+    "done": "PageMuncher завершён: +{count} новых стр. ({status})",
+    "section_progress": "PageMuncher: раздел {section}, экран {screen} · +{count}"
   },
   "status": {
     "idle": "ожидание",

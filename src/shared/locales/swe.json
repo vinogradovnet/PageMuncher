@@ -40,7 +40,9 @@
     "noBooks": "Inga sparade böcker ännu",
     "bookStats": "{count} sidor · OCR {ocr}",
     "deleteAllConfirm": "Ta bort alla sparade böcker, skärmbilder och OCR-resultat från webbläsarens cache?",
-    "language": "Gränssnittsspråk"
+    "language": "Gränssnittsspråk",
+    "sectionReaderDetected": "Avsnittsläsare hittad (Cambridge)",
+    "sectionReaderMissing": "Ingen bokläsare hittades på sidan. Öppna ett avsnitt i boken och försök igen."
   },
   "studio": {
     "subtitle": "100 % lokalt · Obegränsat · Gratis",
@@ -148,7 +150,8 @@
     "stopping": "Stoppar…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} sidor",
-    "done": "PageMuncher klart: +{count} nya sidor ({status})"
+    "done": "PageMuncher klart: +{count} nya sidor ({status})",
+    "section_progress": "PageMuncher: avsnitt {section}, skärm {screen} · +{count}"
   },
   "status": {
     "idle": "inaktiv",

@@ -40,7 +40,9 @@
     "noBooks": "Noch keine gespeicherten Bücher",
     "bookStats": "{count} Seiten · OCR {ocr}",
     "deleteAllConfirm": "Alle gespeicherten Bücher, Screenshots und OCR-Ergebnisse aus dem Browser-Cache löschen?",
-    "language": "Sprache der Oberfläche"
+    "language": "Sprache der Oberfläche",
+    "sectionReaderDetected": "Abschnitts-Reader erkannt (Cambridge)",
+    "sectionReaderMissing": "Kein Buch-Reader auf dieser Seite gefunden. Öffnen Sie einen Buchabschnitt und versuchen Sie es erneut."
   },
   "studio": {
     "subtitle": "100 % lokal · Unbegrenzt · Kostenlos",
@@ -148,7 +150,8 @@
     "stopping": "Wird gestoppt…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} Seiten",
-    "done": "PageMuncher fertig: +{count} neue Seiten ({status})"
+    "done": "PageMuncher fertig: +{count} neue Seiten ({status})",
+    "section_progress": "PageMuncher: Abschnitt {section}, Bildschirm {screen} · +{count}"
   },
   "status": {
     "idle": "inaktiv",

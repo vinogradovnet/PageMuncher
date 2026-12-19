@@ -40,7 +40,9 @@
     "noBooks": "Nog geen opgeslagen boeken",
     "bookStats": "{count} pagina's · OCR {ocr}",
     "deleteAllConfirm": "Alle opgeslagen boeken, screenshots en OCR-resultaten uit de browsercache verwijderen?",
-    "language": "Interfacetaal"
+    "language": "Interfacetaal",
+    "sectionReaderDetected": "Sectielezer gedetecteerd (Cambridge)",
+    "sectionReaderMissing": "Geen boeklezer gevonden op deze pagina. Open een boeksectie en probeer het opnieuw."
   },
   "studio": {
     "subtitle": "100% lokaal · Onbeperkt · Gratis",
@@ -148,7 +150,8 @@
     "stopping": "Stoppen…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} pagina's",
-    "done": "PageMuncher voltooid: +{count} nieuwe pagina's ({status})"
+    "done": "PageMuncher voltooid: +{count} nieuwe pagina's ({status})",
+    "section_progress": "PageMuncher: sectie {section}, scherm {screen} · +{count}"
   },
   "status": {
     "idle": "inactief",

@@ -40,7 +40,9 @@
     "noBooks": "Ingen lagrede bøker ennå",
     "bookStats": "{count} sider · OCR {ocr}",
     "deleteAllConfirm": "Slette alle lagrede bøker, skjermbilder og OCR-resultater fra nettleserens hurtigbuffer?",
-    "language": "Grensesnittspråk"
+    "language": "Grensesnittspråk",
+    "sectionReaderDetected": "Seksjonsleser funnet (Cambridge)",
+    "sectionReaderMissing": "Fant ingen bokleser på siden. Åpne en seksjon av boken og prøv igjen."
   },
   "studio": {
     "subtitle": "100 % lokalt · Ubegrenset · Gratis",
@@ -148,7 +150,8 @@
     "stopping": "Stopper…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} sider",
-    "done": "PageMuncher ferdig: +{count} nye sider ({status})"
+    "done": "PageMuncher ferdig: +{count} nye sider ({status})",
+    "section_progress": "PageMuncher: seksjon {section}, skjerm {screen} · +{count}"
   },
   "status": {
     "idle": "inaktiv",

@@ -40,7 +40,9 @@
     "noBooks": "No saved books yet",
     "bookStats": "{count} pages · OCR {ocr}",
     "deleteAllConfirm": "Delete all saved books, screenshots and OCR results from browser cache?",
-    "language": "Interface language"
+    "language": "Interface language",
+    "sectionReaderDetected": "Section reader detected (Cambridge)",
+    "sectionReaderMissing": "Book reader not found on this page. Open a book section and try again."
   },
   "studio": {
     "subtitle": "100% Local · Unlimited · Free",
@@ -148,7 +150,8 @@
     "stopping": "Stopping…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} pages",
-    "done": "PageMuncher done: +{count} new pages ({status})"
+    "done": "PageMuncher done: +{count} new pages ({status})",
+    "section_progress": "PageMuncher: section {section}, screen {screen} · +{count}"
   },
   "status": {
     "idle": "idle",

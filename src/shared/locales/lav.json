@@ -40,7 +40,9 @@
     "noBooks": "Vēl nav saglabātu grāmatu",
     "bookStats": "{count} lapas · OCR {ocr}",
     "deleteAllConfirm": "Dzēst visas saglabātās grāmatas, ekrānuzņēmumus un OCR rezultātus no pārlūka kešatmiņas?",
-    "language": "Saskarnes valoda"
+    "language": "Saskarnes valoda",
+    "sectionReaderDetected": "Atrasts sadaļu lasītājs (Cambridge)",
+    "sectionReaderMissing": "Grāmatas lasītājs šajā lapā nav atrasts. Atveriet grāmatas sadaļu un mēģiniet vēlreiz."
   },
   "studio": {
     "subtitle": "100% lokāli · Neierobežoti · Bezmaksas",
@@ -148,7 +150,8 @@
     "stopping": "Aptur…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} lapas",
-    "done": "PageMuncher pabeigts: +{count} jaunas lapas ({status})"
+    "done": "PageMuncher pabeigts: +{count} jaunas lapas ({status})",
+    "section_progress": "PageMuncher: sadaļa {section}, ekrāns {screen} · +{count}"
   },
   "status": {
     "idle": "neaktīvs",

@@ -40,7 +40,9 @@
     "noBooks": "Aún no hay libros guardados",
     "bookStats": "{count} páginas · OCR {ocr}",
     "deleteAllConfirm": "¿Borrar todos los libros, capturas y resultados OCR guardados de la caché del navegador?",
-    "language": "Idioma de la interfaz"
+    "language": "Idioma de la interfaz",
+    "sectionReaderDetected": "Lector por secciones detectado (Cambridge)",
+    "sectionReaderMissing": "No se encontró un lector de libros en esta página. Abra una sección del libro e inténtelo de nuevo."
   },
   "studio": {
     "subtitle": "100 % local · Sin límite · Gratuito",
@@ -148,7 +150,8 @@
     "stopping": "Deteniendo…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} páginas",
-    "done": "PageMuncher finalizado: +{count} páginas nuevas ({status})"
+    "done": "PageMuncher finalizado: +{count} páginas nuevas ({status})",
+    "section_progress": "PageMuncher: sección {section}, pantalla {screen} · +{count}"
   },
   "status": {
     "idle": "inactivo",

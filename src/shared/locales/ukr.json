@@ -40,7 +40,9 @@
     "noBooks": "Збережених книг ще немає",
     "bookStats": "{count} сторінок · OCR {ocr}",
     "deleteAllConfirm": "Видалити всі збережені книги, знімки та результати OCR із кешу браузера?",
-    "language": "Мова інтерфейсу"
+    "language": "Мова інтерфейсу",
+    "sectionReaderDetected": "Виявлено рідер за розділами (Cambridge)",
+    "sectionReaderMissing": "Рідер книги на сторінці не знайдено. Відкрийте розділ книги й спробуйте знову."
   },
   "studio": {
     "subtitle": "100% локально · Без обмежень · Безкоштовно",
@@ -148,7 +150,8 @@
     "stopping": "Зупинення…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} сторінок",
-    "done": "PageMuncher завершено: +{count} нових сторінок ({status})"
+    "done": "PageMuncher завершено: +{count} нових сторінок ({status})",
+    "section_progress": "PageMuncher: розділ {section}, екран {screen} · +{count}"
   },
   "status": {
     "idle": "бездіяльність",

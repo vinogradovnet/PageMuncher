@@ -40,7 +40,9 @@
     "noBooks": "Henüz kaydedilmiş kitap yok",
     "bookStats": "{count} sayfa · OCR {ocr}",
     "deleteAllConfirm": "Kaydedilen tüm kitaplar, ekran görüntüleri ve OCR sonuçları tarayıcı önbelleğinden silinsin mi?",
-    "language": "Arayüz dili"
+    "language": "Arayüz dili",
+    "sectionReaderDetected": "Bölümlü okuyucu algılandı (Cambridge)",
+    "sectionReaderMissing": "Bu sayfada kitap okuyucu bulunamadı. Kitabın bir bölümünü açıp yeniden deneyin."
   },
   "studio": {
     "subtitle": "%100 Yerel · Sınırsız · Ücretsiz",
@@ -148,7 +150,8 @@
     "stopping": "Durduruluyor…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} sayfa",
-    "done": "PageMuncher tamamlandı: +{count} yeni sayfa ({status})"
+    "done": "PageMuncher tamamlandı: +{count} yeni sayfa ({status})",
+    "section_progress": "PageMuncher: bölüm {section}, ekran {screen} · +{count}"
   },
   "status": {
     "idle": "boşta",

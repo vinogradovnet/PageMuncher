@@ -40,7 +40,9 @@
     "noBooks": "Zatím žádné uložené knihy",
     "bookStats": "{count} stran · OCR {ocr}",
     "deleteAllConfirm": "Smazat všechny uložené knihy, snímky a výsledky OCR z mezipaměti prohlížeče?",
-    "language": "Jazyk rozhraní"
+    "language": "Jazyk rozhraní",
+    "sectionReaderDetected": "Rozpoznána čtečka po oddílech (Cambridge)",
+    "sectionReaderMissing": "Na této stránce nebyla nalezena čtečka knihy. Otevřete oddíl knihy a zkuste to znovu."
   },
   "studio": {
     "subtitle": "100% místně · Neomezeně · Zdarma",
@@ -148,7 +150,8 @@
     "stopping": "Zastavování…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} stran",
-    "done": "PageMuncher dokončen: +{count} nových stran ({status})"
+    "done": "PageMuncher dokončen: +{count} nových stran ({status})",
+    "section_progress": "PageMuncher: oddíl {section}, obrazovka {screen} · +{count}"
   },
   "status": {
     "idle": "nečinný",

@@ -40,7 +40,9 @@
     "noBooks": "Nie ma jeszcze zapisanych książek",
     "bookStats": "Strony: {count} · OCR {ocr}",
     "deleteAllConfirm": "Usunąć wszystkie zapisane książki, zrzuty ekranu i wyniki OCR z pamięci podręcznej przeglądarki?",
-    "language": "Język interfejsu"
+    "language": "Język interfejsu",
+    "sectionReaderDetected": "Wykryto czytnik sekcji (Cambridge)",
+    "sectionReaderMissing": "Nie znaleziono czytnika książki na tej stronie. Otwórz sekcję książki i spróbuj ponownie."
   },
   "studio": {
     "subtitle": "100% lokalnie · Bez ograniczeń · Bezpłatnie",
@@ -148,7 +150,8 @@
     "stopping": "Zatrzymywanie…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} stron",
-    "done": "PageMuncher zakończony: +{count} nowych stron ({status})"
+    "done": "PageMuncher zakończony: +{count} nowych stron ({status})",
+    "section_progress": "PageMuncher: sekcja {section}, ekran {screen} · +{count}"
   },
   "status": {
     "idle": "bezczynny",

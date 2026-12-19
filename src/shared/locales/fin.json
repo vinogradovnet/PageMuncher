@@ -40,7 +40,9 @@
     "noBooks": "Ei vielä tallennettuja kirjoja",
     "bookStats": "{count} sivua · OCR {ocr}",
     "deleteAllConfirm": "Poistetaanko kaikki tallennetut kirjat, kuvakaappaukset ja OCR-tulokset selaimen välimuistista?",
-    "language": "Käyttöliittymän kieli"
+    "language": "Käyttöliittymän kieli",
+    "sectionReaderDetected": "Osiolukija tunnistettu (Cambridge)",
+    "sectionReaderMissing": "Sivulta ei löytynyt kirjanlukijaa. Avaa kirjan osio ja yritä uudelleen."
   },
   "studio": {
     "subtitle": "100 % paikallisesti · Rajaton · Ilmainen",
@@ -148,7 +150,8 @@
     "stopping": "Pysäytetään…",
     "counter": "PageMuncher: +{count} ({counter})",
     "pages": "PageMuncher: +{count} sivua",
-    "done": "PageMuncher valmis: +{count} uutta sivua ({status})"
+    "done": "PageMuncher valmis: +{count} uutta sivua ({status})",
+    "section_progress": "PageMuncher: osio {section}, näyttö {screen} · +{count}"
   },
   "status": {
     "idle": "valmiustilassa",

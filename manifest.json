@@ -37,7 +37,9 @@
     "https://read.amazon.pl/*",
     "https://read.amazon.sa/*",
     "https://read.amazon.se/*",
-    "https://read.amazon.sg/*"
+    "https://read.amazon.sg/*",
+    "https://www.cambridge.org/*",
+    "https://elevate-s3.cambridge.org/*"
   ],
   "optional_host_permissions": [
     "https://*/*",

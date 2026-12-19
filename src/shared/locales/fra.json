@@ -40,7 +40,9 @@
     "noBooks": "Aucun livre enregistré",
     "bookStats": "{count} pages · OCR {ocr}",
     "deleteAllConfirm": "Supprimer tous les livres, captures et résultats OCR enregistrés du cache du navigateur ?",
-    "language": "Langue de l’interface"
+    "language": "Langue de l’interface",
+    "sectionReaderDetected": "Lecteur par sections détecté (Cambridge)",
+    "sectionReaderMissing": "Aucun lecteur de livre trouvé sur cette page. Ouvrez une section du livre et réessayez."
   },
   "studio": {
     "subtitle": "100 % local · Illimité · Gratuit",
@@ -148,7 +150,8 @@
     "stopping": "Arrêt…",
     "counter": "PageMuncher : +{count} ({counter})",
     "pages": "PageMuncher : +{count} pages",
-    "done": "PageMuncher terminé : +{count} nouvelles pages ({status})"
+    "done": "PageMuncher terminé : +{count} nouvelles pages ({status})",
+    "section_progress": "PageMuncher : section {section}, écran {screen} · +{count}"
   },
   "status": {
     "idle": "inactif",
