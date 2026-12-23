@@ -332,7 +332,7 @@ ${homeCss.trim()}
     <div class="footer-top">
       <div class="footer-brand"><a class="brand" href="${homeHref}"><span class="brand-mark" aria-hidden="true"></span>PageMuncher</a><p>${escapeHtml(h.footerTag)}</p></div>
       <nav class="footer-links" aria-label="${escapeHtml(h.footerNav)}">
-        <div><h2>${escapeHtml(h.footerProduct)}</h2><a href="${extractHref}">${escapeHtml(h.openStudio)}</a><a href="${GITHUB_URL}/releases">${escapeHtml(h.releases)}</a><a href="#install">${escapeHtml(h.install)}</a><a href="${EDGE_ADDONS_URL}">${escapeHtml(h.edgeBadgeAlt)}</a></div>
+        <div><h2>${escapeHtml(h.footerProduct)}</h2><a href="${extractHref}">${escapeHtml(h.openStudio)}</a><a href="${GITHUB_URL}/releases">${escapeHtml(h.releases)}</a><a href="#install">${escapeHtml(h.install)}</a><a href="${CHROME_WEB_STORE_URL}">${escapeHtml(h.cwsBadgeAlt)}</a><a href="${EDGE_ADDONS_URL}">${escapeHtml(h.edgeBadgeAlt)}</a></div>
         <div><h2>${escapeHtml(h.footerProject)}</h2><a href="${GITHUB_URL}">${escapeHtml(h.sourceCode)}</a><a href="${GITHUB_URL}/blob/main/LICENSE">${escapeHtml(h.license)}</a><a href="${GITHUB_URL}/blob/main/THIRD_PARTY_NOTICES.md">${escapeHtml(h.notices)}</a></div>
         <div><h2>${escapeHtml(h.footerLegal)}</h2><a href="${privacyHref}">${escapeHtml(h.footerPrivacyLink)}</a><a href="${termsHref}">${escapeHtml(h.termsLink)}</a><a href="#faq">${escapeHtml(h.fairUse)}</a></div>
       </nav>

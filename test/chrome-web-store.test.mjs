@@ -58,4 +58,7 @@ test('built home page renders the CWS badge twice, before Edge', (t) => {
   const html = fs.readFileSync(home, 'utf8');
   assert.equal(html.split('class="cws-badge').length - 1, 2);
   assert.ok(html.indexOf(`href="${CHROME_WEB_STORE_URL}"`) < html.indexOf(`href="${EDGE_ADDONS_URL}"`));
+  const footer = html.slice(html.lastIndexOf('<footer'));
+  assert.ok(footer.includes(`href="${CHROME_WEB_STORE_URL}"`), 'footer links to the Chrome Web Store');
+  assert.ok(footer.includes(`href="${EDGE_ADDONS_URL}"`), 'footer links to Edge Add-ons');
 });
